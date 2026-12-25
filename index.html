@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股量化气象站 · 2026-12-25 客观盘面体温</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; background: #F4F6F9; color: #0F172A; line-height: 1.6; }
+  .topbar { background: #14233C; border-bottom: 4px solid #D4A359; padding: 22px 20px; color: #fff; }
+  .container { max-width: 960px; margin: 0 auto; }
+  .top-flex { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .title { font-size: 22px; font-weight: 800; }
+  .sub { font-size: 13px; color: #94A3B8; margin-top: 4px; }
+  .badge { background: #1E293B; border: 1px solid #D4A359; color: #D4A359; padding: 5px 14px; border-radius: 20px; font-size: 12px; font-weight: 700; }
+  .main { padding: 20px; }
+  .token-box { background: linear-gradient(135deg, #14233C 0%, #1E3254 100%); border: 2px solid #D4A359; border-radius: 16px; padding: 20px; color: #fff; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+  .token-code { font-family: Consolas, monospace; background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 8px; font-size: 15px; font-weight: 700; color: #FDE68A; margin-top: 6px; display: inline-block; }
+  .copy-btn { background: #D4A359; color: #14233C; border: none; padding: 12px 22px; border-radius: 10px; font-size: 14px; font-weight: 800; cursor: pointer; }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .idx-card { background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 16px; }
+  .idx-name { font-size: 13px; color: #64748B; font-weight: 600; }
+  .idx-val { font-size: 24px; font-weight: 800; margin: 4px 0 8px; }
+  .idx-chg { display: inline-block; padding: 2px 10px; border-radius: 6px; font-size: 13px; font-weight: 700; }
+  .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 16px; padding: 20px; margin-bottom: 20px; }
+  .sec-hdr { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 800; margin-bottom: 14px; }
+  .pill { background: #1E293B; color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .weather-banner { background: #FEF2F2; border: 1px solid #E2E8F0; border-radius: 12px; padding: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+  .status-tag { background: #fff; color: #DC2626; padding: 6px 14px; border-radius: 8px; font-weight: 800; font-size: 14px; }
+  .note-box { background: #F8FAFC; border-left: 4px solid #14233C; padding: 14px 16px; border-radius: 8px; margin-bottom: 12px; }
+  .note-box.amber { background: #FFFBEB; border-left-color: #D97706; }
+  .footer { text-align: center; font-size: 12px; color: #64748B; padding: 20px 10px 40px; }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container top-flex">
+      <div>
+        <div class="title">A股量化择时气象站 · 宏观与宽基体温</div>
+        <div class="sub">最近刷新：2026-12-25 13:13:04（午盘快报） · 核心宽基 890 只客观统计</div>
+      </div>
+      <div class="badge">V69.0 公开脱敏版</div>
+    </div>
+  </div>
+  <div class="container main">
+    <div class="token-box">
+      <div>
+        <div style="font-size:13px;color:#CBD5E1;">📋 配套「双舱火控台」每日同步参数（复制后粘贴进本地工具即可自动刷新红绿灯）</div>
+        <div class="token-code" id="weatherToken">2026-12-25|Bear|S1|1.15|0.90|50%|0%</div>
+      </div>
+      <button class="copy-btn" id="copyBtn" onclick="copyToken()">一键复制今日气象码</button>
+    </div>
+    <div class="grid-4">
+        <div class="idx-card">
+          <div class="idx-name">上证指数</div>
+          <div class="idx-val">3567.91</div>
+          <span class="idx-chg" style="color:#16A34A;background:#F0FDF4;">-0.44%</span>
+        </div>
+        <div class="idx-card">
+          <div class="idx-name">深证成指</div>
+          <div class="idx-val">10347.46</div>
+          <span class="idx-chg" style="color:#16A34A;background:#F0FDF4;">-1.25%</span>
+        </div>
+        <div class="idx-card">
+          <div class="idx-name">创业板指</div>
+          <div class="idx-val">2199.89</div>
+          <span class="idx-chg" style="color:#16A34A;background:#F0FDF4;">-1.70%</span>
+        </div>
+        <div class="idx-card">
+          <div class="idx-name">沪深300</div>
+          <div class="idx-val">3911.36</div>
+          <span class="idx-chg" style="color:#16A34A;background:#F0FDF4;">-0.46%</span>
+        </div></div>
+    <div class="card">
+      <div class="sec-hdr"><span class="pill">01</span>今日市场天气与双舱总控</div>
+      <div class="weather-banner">
+        <div>
+          <div style="font-size:20px;font-weight:800;">🟠 S1 预览（Bear熊市降级锁 · 仅观察不开新仓）</div>
+          <div style="font-size:13px;color:#475569;margin-top:4px;">宏观底色：🍂秋季滞胀 · 💧 宽货币托底(低利率) · 三棒亮灯：1/2 / 1/3 / 0/3（共 2/8）</div>
+        </div>
+        <div class="status-tag">🛑 0% 锁仓休眠 · 仅观察不开新仓</div>
+      </div>
+      <div class="note-box"><strong>盘面体温速读：</strong>今日盘面整体偏冷，红盘率仅38.3%，中位涨幅为负，量能相对温和。三棒地基仅1/2达标，冰点1/3达标，反转0/3未达标，整体处于降温与筑底交织的区间。</div>
+      <div class="note-box amber"><strong>双舱纪律参考：</strong>右侧二号舱维持休眠锁仓，仅观察不开新仓，不主动开火。左侧网格保持纪律，逢低分批低吸、控制仓位，不追高、不重仓押注，等待情绪转暖再行加仓。（左侧上限 50% / 补仓×1.15 / 止盈×0.90；右侧开火 0%）</div>
+    </div>
+  </div>
+  <div class="footer">声明：本站全部数据均基于公开市场行情与统计局宏观数据由程序客观统计，不含任何个股推荐，不构成投资建议，决策需独立。</div>
+  <script>
+    function copyToken() {
+      navigator.clipboard.writeText(document.getElementById('weatherToken').innerText.trim()).then(() => {
+        const btn = document.getElementById('copyBtn');
+        btn.innerText = '✅ 已复制气象码！';
+        setTimeout(() => btn.innerText = '一键复制今日气象码', 2000);
+      });
+    }
+  </script>
+</body>
+</html>
