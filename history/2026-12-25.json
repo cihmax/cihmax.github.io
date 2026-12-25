@@ -1,0 +1,155 @@
+{
+  "date_str": "2026-12-25",
+  "latest_session": "close",
+  "weather_code": "S1",
+  "regime_code": "Bear",
+  "is_locked": true,
+  "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%",
+  "left_buy_mult": "1.15",
+  "left_sell_mult": "0.90",
+  "left_max_pos": "50%",
+  "right_max_pos": "0%",
+  "est_amount": "5,567",
+  "prev_est_amount": 0,
+  "sessions": {
+    "midday": null,
+    "late": {
+      "session_key": "late",
+      "session_label": "尾盘快报",
+      "run_time": "2026-12-25 15:37:15",
+      "pool_size": "885",
+      "weather_code": "S1",
+      "weather_short": "S1 预览 · 寻底防守",
+      "weather_desc": "S1 预览 · Bear熊市降级锁（仅观察不开新仓）",
+      "regime_code": "Bear",
+      "is_locked": true,
+      "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%",
+      "indices": [
+        {
+          "name": "上证指数",
+          "val": "3557.74",
+          "chg": "-0.72%"
+        },
+        {
+          "name": "深证成指",
+          "val": "10310.05",
+          "chg": "-1.60%"
+        },
+        {
+          "name": "创业板指",
+          "val": "2189.33",
+          "chg": "-2.18%"
+        },
+        {
+          "name": "沪深300",
+          "val": "3902.84",
+          "chg": "-0.68%"
+        }
+      ],
+      "red_ratio": "32.0%",
+      "median_chg": "-0.88%",
+      "est_amount": "5,567",
+      "vol_trend_note": "",
+      "baton_mode": "8项实时预览",
+      "baton1_lit": "0/2",
+      "baton2_lit": "1/3",
+      "baton3_lit": "0/3",
+      "baton_total_lit": "1/8",
+      "baton_details": [
+        "一棒地基(0/2)：高换手>5% 4.6%[未达标] | 60日净新高 -8.7%[未达标]",
+        "二棒极值(1/3)：情绪60水位 30.3%[未达标] | 定价权C 9.8[已达标] | P20分位 39.5%[未达标]",
+        "三棒反转(0/3)：量能宽度 43.7%[未达标] | 中期MCL -38.4[未达标] | TRIN 1.17[未达标]"
+      ],
+      "pb_val": "3.20x",
+      "p60_val": "34.1%",
+      "p250_val": "22.1%",
+      "macro_season": "🍂 秋季·滞胀承压",
+      "macro_liq": "💧 宽货币托底(低利率)",
+      "ai_engine": "DeepSeek-Flash (官方API)",
+      "title": "三棒只亮1/8，熊市锁仓别手痒",
+      "card_pulse": "红盘率32.0%，折算成交5567亿，三棒仅亮1/8，情绪未至冰点，地基与反转全未达标。",
+      "card_action": "二号舱休眠锁，右侧不开新仓只观察；左侧网格按节奏分批，不抢反弹不追跌。",
+      "body_takeaway": "指数全绿，核心池红盘率32.0%，中位涨幅-0.88%，成交5567亿。三棒只亮1/8，定价权C是唯一亮点，其余全未达标。熊市锁仓期，手痒是最大成本，等信号不猜底。"
+    },
+    "close": {
+      "session_key": "close",
+      "session_label": "盘后定稿",
+      "run_time": "2026-12-25 16:40:00",
+      "pool_size": "885",
+      "weather_code": "S1",
+      "weather_short": "S1 定稿 · 寻底防守",
+      "weather_desc": "S1 盘后定稿 · Bear冰水熊市锁仓（双空共振防守）",
+      "regime_code": "Bear",
+      "is_locked": true,
+      "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%",
+      "indices": [
+        {
+          "name": "上证指数",
+          "val": "3557.74",
+          "chg": "-0.72%"
+        },
+        {
+          "name": "深证成指",
+          "val": "10310.05",
+          "chg": "-1.60%"
+        },
+        {
+          "name": "创业板指",
+          "val": "2189.33",
+          "chg": "-2.18%"
+        },
+        {
+          "name": "沪深300",
+          "val": "3902.84",
+          "chg": "-0.68%"
+        }
+      ],
+      "red_ratio": "26%",
+      "median_chg": "-1.57%",
+      "est_amount": "5,567",
+      "vol_trend_note": "",
+      "etf_idx": "82.41",
+      "baton_mode": "10项全量收盘体检",
+      "baton1_lit": "1/4",
+      "baton2_lit": "0/3",
+      "baton3_lit": "0/3",
+      "baton_total_lit": "1/10",
+      "width_pct": "43.7%",
+      "mcl_val": "-38.4",
+      "trin_val": "1.19",
+      "trin_diff": "-3.6%",
+      "net_high": "-8.7%",
+      "turn5": "4.6%",
+      "basis_val": "-22.9%",
+      "pb_val": "3.20x",
+      "iv_val": "18.0%",
+      "cvar_cap": "69%",
+      "tail_risk": "-2.90%",
+      "mom_tier": "0/4档",
+      "mom_detail": "20日↓/60日↓/120日↓/250日↓",
+      "grid_mode": "⚪ 震荡均衡巡航",
+      "macro_season": "🍂 秋季·滞胀承压 (增长↓/通胀↑)",
+      "macro_liq": "💧 宽货币托底(低利率)",
+      "macro_warn": "⚠️估值实体背离(PB 3.20x vs PMI 49.4)",
+      "margin_date": "2026-12-24",
+      "margin_bal": "21,846亿",
+      "margin_5d": "-0.9%",
+      "margin_heat": "0.73x",
+      "margin_state": "⚖️杠杆平稳",
+      "ledger_line": "已结案:10笔(均-4.64%) | 持仓中:26笔(浮盈胜率50%/均+1.16%) | 待成交:17笔",
+      "deltas": [
+        "全池红盘率：56% → 26%（-30个百分点）",
+        "三棒全量体检：4/10 → 1/10（-3项）",
+        "中期宽度与趋势：宽度 47.5% → 43.7% | MCL -8.5 → -38.4",
+        "动量与筹码反差：动量 1/4档 → 0/4档 | 宽基ETF加仓指 81.55 → 82.41（+0.86）"
+      ],
+      "ai_engine": "DeepSeek-V4-Pro (Low Think)",
+      "title": "12.25复盘｜散户在抖长钱在捡",
+      "opening_hook": "今天盘面冷得挺直观，手里票飘绿的多。但翻到资金那页，这冷热差让复盘变得有点意思。",
+      "sec1_plain": "二棒还掐在0，说明底下没到真正的极寒冰点，现在是半山腰往下滑。急吼吼抄底，大概率接的是下跌途中的筹码。",
+      "sec2_divergence": "散户在抖，长线ETF的手却挺稳。滞胀底色下杠杆没慌，宽基加仓指逆势抬，这背离说明有人不急着等最低点。",
+      "closing_mindset": "别让今天的绿盘替你决定仓位。关了软件去泡杯热的，等它自己把位置走清楚，比手痒乱动强。",
+      "pinned_question": "今天这波下跌，你是想割还是想抄？"
+    }
+  }
+}

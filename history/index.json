@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-12-25 16:40:00",
+  "days": [
+    {
+      "date": "2026-12-25",
+      "weather_code": "S1",
+      "regime_code": "Bear",
+      "is_locked": true,
+      "red_ratio": "26%",
+      "median_chg": "-1.57%",
+      "baton_total_lit": "1/10",
+      "etf_idx": "82.41",
+      "title": "12.25复盘｜散户在抖长钱在捡",
+      "sessions": [
+        "late",
+        "close"
+      ]
+    }
+  ]
+}

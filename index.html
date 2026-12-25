@@ -2,97 +2,1331 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A股量化气象站 · 2026-12-25 客观盘面体温</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>A股双舱量化气象站 · 盘面体温、复盘日历与战法体系</title>
+<meta name="description" content="每日三更（午盘11:32 / 尾盘14:45 / 盘后定稿）A股量化宽基客观体检、历史复盘日历与左右双舱交易纪律体系。">
 <style>
+  :root {
+    --navy-950: #09111F;
+    --navy-900: #0E1B31;
+    --navy-800: #162947;
+    --gold-500: #C99A4E;
+    --gold-400: #DFB772;
+    --gold-100: #FBF4E6;
+    --bg: #F5F7FA;
+    --surface: #FFFFFF;
+    --surface-subtle: #F8FAFC;
+    --ink-900: #0F172A;
+    --ink-700: #334155;
+    --ink-500: #64748B;
+    --ink-400: #94A3B8;
+    --border: #E5E9F2;
+    --border-strong: #CBD5E1;
+    --red-600: #DC2626;
+    --red-50: #FEF2F2;
+    --red-200: #FECACA;
+    --green-600: #059669;
+    --green-50: #ECFDF5;
+    --green-200: #A7F3D0;
+    --amber-600: #D97706;
+    --amber-50: #FFFBEB;
+    --amber-200: #FDE68A;
+    --blue-600: #2563EB;
+    --blue-50: #EFF6FF;
+    --radius-lg: 18px;
+    --radius-md: 12px;
+    --radius-sm: 8px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, .04), 0 4px 12px -4px rgba(15, 23, 42, .05);
+    --shadow-md: 0 4px 20px -4px rgba(15, 23, 42, .08), 0 1px 3px rgba(15, 23, 42, .04);
+    --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, monospace;
+  }
+
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; background: #F4F6F9; color: #0F172A; line-height: 1.6; }
-  .topbar { background: #14233C; border-bottom: 4px solid #D4A359; padding: 22px 20px; color: #fff; }
-  .container { max-width: 960px; margin: 0 auto; }
-  .top-flex { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-  .title { font-size: 22px; font-weight: 800; }
-  .sub { font-size: 13px; color: #94A3B8; margin-top: 4px; }
-  .badge { background: #1E293B; border: 1px solid #D4A359; color: #D4A359; padding: 5px 14px; border-radius: 20px; font-size: 12px; font-weight: 700; }
-  .main { padding: 20px; }
-  .token-box { background: linear-gradient(135deg, #14233C 0%, #1E3254 100%); border: 2px solid #D4A359; border-radius: 16px; padding: 20px; color: #fff; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
-  .token-code { font-family: Consolas, monospace; background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 8px; font-size: 15px; font-weight: 700; color: #FDE68A; margin-top: 6px; display: inline-block; }
-  .copy-btn { background: #D4A359; color: #14233C; border: none; padding: 12px 22px; border-radius: 10px; font-size: 14px; font-weight: 800; cursor: pointer; }
-  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 20px; }
-  .idx-card { background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 16px; }
-  .idx-name { font-size: 13px; color: #64748B; font-weight: 600; }
-  .idx-val { font-size: 24px; font-weight: 800; margin: 4px 0 8px; }
-  .idx-chg { display: inline-block; padding: 2px 10px; border-radius: 6px; font-size: 13px; font-weight: 700; }
-  .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 16px; padding: 20px; margin-bottom: 20px; }
-  .sec-hdr { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 800; margin-bottom: 14px; }
-  .pill { background: #1E293B; color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
-  .weather-banner { background: #FEF2F2; border: 1px solid #E2E8F0; border-radius: 12px; padding: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
-  .status-tag { background: #fff; color: #DC2626; padding: 6px 14px; border-radius: 8px; font-weight: 800; font-size: 14px; }
-  .note-box { background: #F8FAFC; border-left: 4px solid #14233C; padding: 14px 16px; border-radius: 8px; margin-bottom: 12px; }
-  .note-box.amber { background: #FFFBEB; border-left-color: #D97706; }
-  .footer { text-align: center; font-size: 12px; color: #64748B; padding: 20px 10px 40px; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--bg);
+    color: var(--ink-900);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .tnum { font-variant-numeric: tabular-nums; }
+
+  /* Top Sticky Navigation */
+  .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10, 19, 36, 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(201, 154, 78, 0.28);
+  }
+  .nav-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #fff;
+    text-decoration: none;
+  }
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #1A2F52, #0B1528);
+    border: 1px solid rgba(201, 154, 78, 0.55);
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    font-size: 14px;
+    color: var(--gold-400);
+    letter-spacing: -0.5px;
+  }
+  .brand-title { font-size: 16px; font-weight: 800; letter-spacing: 0.2px; line-height: 1.2; }
+  .brand-sub { font-size: 11.5px; color: #94A3B8; margin-top: 2px; }
+
+  .nav-tabs {
+    display: flex;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .nav-tab {
+    border: none;
+    background: transparent;
+    color: #CBD5E1;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 7px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all .2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .nav-tab:hover { color: #fff; background: rgba(255, 255, 255, 0.08); }
+  .nav-tab.active {
+    background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+    color: var(--navy-950);
+    box-shadow: 0 2px 10px rgba(201, 154, 78, 0.35);
+  }
+
+  .live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #E2E8F0;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+  .live-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #10B981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+  }
+
+  /* Main Container */
+  .container { max-width: 1080px; margin: 0 auto; padding: 24px 20px 64px; }
+  .tab-panel { display: none; animation: fadeUp .25s ease; }
+  .tab-panel.active { display: block; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Executive Hero Card */
+  .hero-deck {
+    background: radial-gradient(120% 140% at 100% 0%, rgba(201, 154, 78, 0.18) 0%, rgba(14, 27, 49, 0) 55%),
+                linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 55%, var(--navy-800) 100%);
+    border-radius: var(--radius-lg);
+    padding: 26px 28px;
+    color: #fff;
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(201, 154, 78, 0.28);
+    margin-bottom: 18px;
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  .weather-head { display: flex; align-items: center; gap: 18px; }
+  .weather-emblem {
+    width: 74px;
+    height: 74px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1.5px solid rgba(223, 183, 114, 0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .weather-emblem .code { font-size: 30px; font-weight: 900; color: var(--gold-400); line-height: 1; }
+  .weather-emblem .reg { font-size: 11px; color: #94A3B8; font-weight: 700; margin-top: 4px; letter-spacing: 0.6px; }
+  .hero-meta-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+  .session-chip {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: rgba(201, 154, 78, 0.2);
+    color: var(--gold-400);
+    border: 1px solid rgba(201, 154, 78, 0.4);
+  }
+  .lock-chip {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+  .lock-chip.locked { background: rgba(220, 38, 38, 0.22); color: #FCA5A5; border: 1px solid rgba(248, 113, 113, 0.4); }
+  .lock-chip.open { background: rgba(16, 185, 129, 0.22); color: #6EE7B7; border: 1px solid rgba(52, 211, 153, 0.4); }
+  .hero-title { font-size: 21px; font-weight: 800; line-height: 1.3; margin-bottom: 6px; }
+  .hero-sub { font-size: 13px; color: #94A3B8; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .hero-learn-link {
+    color: var(--gold-400);
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(223, 183, 114, 0.5);
+  }
+  .hero-learn-link:hover { color: #fff; border-bottom-color: #fff; }
+
+  /* Token Dock */
+  .token-dock {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .token-label { font-size: 12px; color: #CBD5E1; display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .token-value {
+    font-family: var(--font-mono);
+    font-size: 14px;
+    font-weight: 700;
+    color: #FDE68A;
+    background: rgba(9, 17, 31, 0.65);
+    border: 1px solid rgba(201, 154, 78, 0.35);
+    border-radius: 9px;
+    padding: 9px 12px;
+    word-break: break-all;
+    margin-bottom: 10px;
+  }
+  .token-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .token-params { font-size: 12px; color: #94A3B8; }
+  .btn-gold {
+    background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+    color: var(--navy-950);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-gold:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(201, 154, 78, 0.35); }
+
+  /* 3-Session Discipline Timeline */
+  .discipline-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px 22px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 18px;
+  }
+  .discipline-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .discipline-title { font-size: 14.5px; font-weight: 800; color: var(--ink-900); display: flex; align-items: center; gap: 8px; }
+  .discipline-note { font-size: 12.5px; color: var(--ink-500); }
+  .stepper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .step-btn {
+    text-align: left;
+    background: var(--surface-subtle);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all .18s ease;
+    position: relative;
+  }
+  .step-btn:hover:not(:disabled) { border-color: var(--gold-500); background: #fff; }
+  .step-btn.active {
+    background: #fff;
+    border-color: var(--navy-900);
+    box-shadow: 0 4px 14px -4px rgba(14, 27, 49, 0.14);
+  }
+  .step-btn:disabled { opacity: 0.56; cursor: not-allowed; }
+  .step-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+  .step-time { font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--ink-500); }
+  .step-status { font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 999px; }
+  .step-status.done { background: var(--green-50); color: var(--green-600); }
+  .step-status.wait { background: #F1F5F9; color: var(--ink-400); }
+  .step-name { font-size: 14px; font-weight: 800; color: var(--ink-900); }
+  .step-desc { font-size: 12px; color: var(--ink-500); margin-top: 2px; }
+
+  /* Indices 4-Grid */
+  .indices-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .idx-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 15px 18px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+  }
+  .idx-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--bar-color, #CBD5E1);
+  }
+  .idx-name { font-size: 12.5px; color: var(--ink-500); font-weight: 600; }
+  .idx-val { font-size: 23px; font-weight: 800; margin: 4px 0 6px; letter-spacing: -0.4px; }
+  .idx-chg { display: inline-block; font-size: 12.5px; font-weight: 700; padding: 2px 9px; border-radius: 6px; }
+  .up { color: var(--red-600); background: var(--red-50); }
+  .down { color: var(--green-600); background: var(--green-50); }
+
+  /* Generic Section Cards */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 22px 24px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 18px;
+  }
+  .sec-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .sec-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 800; }
+  .sec-num {
+    background: var(--navy-900);
+    color: var(--gold-400);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+  .sec-badge { font-size: 12px; color: var(--ink-500); background: var(--surface-subtle); border: 1px solid var(--border); padding: 3px 10px; border-radius: 999px; font-weight: 600; }
+
+  /* Telemetry KPI Strip */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .kpi-box {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .kpi-lbl { font-size: 12px; color: var(--ink-500); font-weight: 600; }
+  .kpi-val { font-size: 22px; font-weight: 800; margin: 4px 0 4px; color: var(--ink-900); }
+  .kpi-sub { font-size: 11.5px; color: var(--ink-500); }
+  .mini-bar { height: 6px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin-top: 8px; position: relative; }
+  .mini-bar-fill { height: 100%; border-radius: 999px; transition: width .35s ease; }
+  .mini-bar-mark { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--navy-900); opacity: 0.55; }
+
+  /* 3-Baton Progress Row */
+  .baton-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 16px; }
+  .baton-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+  .baton-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .baton-name { font-size: 13.5px; font-weight: 700; color: var(--ink-700); }
+  .baton-score { font-family: var(--font-mono); font-size: 15px; font-weight: 800; color: var(--ink-900); }
+  .baton-track { height: 8px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin-bottom: 8px; }
+  .baton-fill { height: 100%; border-radius: 999px; transition: width .4s ease; }
+  .baton-hint { font-size: 12px; color: var(--ink-500); }
+
+  /* Macro & Metrics Pills */
+  .meta-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; border-top: 1px dashed var(--border); }
+  .mpill {
+    font-size: 12.5px;
+    color: var(--ink-700);
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 11px;
+    font-weight: 600;
+  }
+  .mpill.warn { background: var(--amber-50); border-color: var(--amber-200); color: #92400E; }
+
+  /* DeepSeek Editorial Review */
+  .review-headline { font-size: 19px; font-weight: 800; color: var(--ink-900); margin-bottom: 8px; }
+  .review-hook {
+    font-size: 14.5px;
+    color: var(--ink-700);
+    background: linear-gradient(90deg, var(--gold-100), #FFFFFF);
+    border-left: 3.5px solid var(--gold-500);
+    padding: 12px 16px;
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 16px;
+  }
+  .delta-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 16px; }
+  .delta-pill {
+    font-size: 12.5px;
+    font-weight: 600;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 8px 12px;
+    color: var(--ink-700);
+  }
+  .review-blocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+  .rblock {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 15px 16px;
+  }
+  .rblock h4 { font-size: 13.5px; font-weight: 800; color: var(--navy-900); margin-bottom: 6px; }
+  .rblock p { font-size: 13.5px; color: var(--ink-700); line-height: 1.65; }
+  .mindset-bar {
+    background: var(--navy-900);
+    color: #E2E8F0;
+    border-radius: 12px;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13.5px;
+  }
+  .mindset-bar strong { color: var(--gold-400); }
+
+  /* Calendar View */
+  .cal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .cal-nav { display: flex; align-items: center; gap: 8px; }
+  .cal-btn {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border-strong);
+    color: var(--ink-700);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .cal-btn:hover { background: var(--navy-900); color: #fff; border-color: var(--navy-900); }
+  .cal-month-label { font-size: 18px; font-weight: 800; min-width: 118px; text-align: center; }
+  .cal-stats { display: flex; gap: 8px; flex-wrap: wrap; }
+  .stat-chip { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+  .stat-s1 { background: var(--amber-50); color: var(--amber-600); border: 1px solid var(--amber-200); }
+  .stat-s2 { background: var(--blue-50); color: var(--blue-600); border: 1px solid #BFDBFE; }
+  .stat-s3 { background: var(--red-50); color: var(--red-600); border: 1px solid var(--red-200); }
+
+  .cal-weekdays { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin-bottom: 8px; text-align: center; font-size: 12px; font-weight: 700; color: var(--ink-500); }
+  .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+  .cal-cell {
+    min-height: 78px;
+    border-radius: 11px;
+    border: 1px solid var(--border);
+    background: var(--surface-subtle);
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all .16s ease;
+  }
+  .cal-cell.empty { background: transparent; border-color: transparent; }
+  .cal-cell.has-data { background: #fff; cursor: pointer; }
+  .cal-cell.has-data:hover { transform: translateY(-2px); border-color: var(--gold-500); box-shadow: var(--shadow-sm); }
+  .cal-cell.selected { border: 2px solid var(--navy-900); background: #FAFBFD; box-shadow: var(--shadow-md); }
+  .cal-day-num { font-family: var(--font-mono); font-size: 13px; font-weight: 700; color: var(--ink-500); display: flex; justify-content: space-between; align-items: center; }
+  .cal-cell.has-data .cal-day-num { color: var(--ink-900); }
+  .cal-badge { display: inline-block; font-size: 11px; font-weight: 800; padding: 1px 6px; border-radius: 5px; margin-top: 4px; width: fit-content; }
+  .cal-badge.S1 { background: var(--amber-50); color: var(--amber-600); }
+  .cal-badge.S2 { background: var(--blue-50); color: var(--blue-600); }
+  .cal-badge.S3 { background: var(--red-50); color: var(--red-600); }
+  .cal-red-txt { font-size: 11px; font-weight: 700; color: var(--ink-500); margin-top: 2px; }
+
+  /* Strategy Academy */
+  .academy-nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .chap-pill {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--ink-700);
+    cursor: pointer;
+    transition: all .18s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .chap-pill:hover { border-color: var(--gold-500); color: var(--ink-900); }
+  .chap-pill.active { background: var(--navy-900); color: #fff; border-color: var(--navy-900); }
+  .chap-pill.active span { color: var(--gold-400); }
+
+  .guide-article {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 24px;
+  }
+  .guide-hero {
+    background: linear-gradient(135deg, var(--navy-950), var(--navy-800));
+    color: #fff;
+    padding: 24px 28px;
+    border-bottom: 3px solid var(--gold-500);
+  }
+  .guide-hero.emerald { border-bottom-color: var(--green-600); }
+  .guide-hero.crimson { border-bottom-color: var(--red-600); }
+  .guide-tag { font-size: 12px; font-weight: 700; color: var(--gold-400); letter-spacing: 0.4px; margin-bottom: 6px; }
+  .guide-h2 { font-size: 22px; font-weight: 800; line-height: 1.3; margin-bottom: 6px; }
+  .guide-sub { font-size: 13.5px; color: #94A3B8; }
+  .guide-body { padding: 24px 28px; }
+  .guide-lead { font-size: 14.5px; color: var(--ink-700); margin-bottom: 20px; line-height: 1.75; }
+  .diagram-frame {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 22px;
+    overflow-x: auto;
+  }
+  .diagram-frame svg { width: 100%; height: auto; display: block; min-width: 560px; }
+  .guide-sections { display: grid; gap: 14px; margin-bottom: 20px; }
+  .gsec { background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+  .gsec h3 { font-size: 15px; font-weight: 800; color: var(--ink-900); margin-bottom: 8px; }
+  .gsec ul { list-style: none; display: grid; gap: 6px; }
+  .gsec li { font-size: 13.8px; color: var(--ink-700); padding-left: 16px; position: relative; }
+  .gsec li::before { content: "•"; position: absolute; left: 2px; color: var(--gold-500); font-weight: 900; }
+  .tool-callout {
+    background: linear-gradient(135deg, #0E1B31, #1A2F52);
+    color: #E2E8F0;
+    border-radius: 12px;
+    padding: 16px 20px;
+    border: 1px solid rgba(201, 154, 78, 0.4);
+  }
+  .tool-callout .tc-badge {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 800;
+    background: rgba(201, 154, 78, 0.22);
+    color: var(--gold-400);
+    padding: 2px 9px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+  }
+  .tool-callout p { font-size: 13.5px; line-height: 1.65; }
+
+  /* Footer */
+  .footer {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 20px 20px 44px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--ink-500);
+    border-top: 1px solid var(--border);
+  }
+
+  /* Responsive */
+  @media (max-width: 860px) {
+    .hero-deck { grid-template-columns: 1fr; padding: 20px; }
+    .indices-grid, .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .baton-grid, .review-blocks { grid-template-columns: 1fr; }
+    .delta-strip { grid-template-columns: 1fr; }
+    .stepper { grid-template-columns: 1fr; }
+    .live-pill { display: none; }
+    .cal-cell { min-height: 62px; padding: 5px; }
+    .guide-body { padding: 18px; }
+    .guide-hero { padding: 20px 18px; }
+  }
 </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="container top-flex">
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a class="brand" href="#today" onclick="switchTab('today');return false;">
+      <div class="brand-mark">Q69</div>
       <div>
-        <div class="title">A股量化择时气象站 · 宏观与宽基体温</div>
-        <div class="sub">最近刷新：2026-12-25 13:13:04（午盘快报） · 核心宽基 890 只客观统计</div>
+        <div class="brand-title">A股双舱量化气象站</div>
+        <div class="brand-sub">客观宽基体温 · 三更纪律 · 双舱战法</div>
       </div>
-      <div class="badge">V69.0 公开脱敏版</div>
+    </a>
+    <nav class="nav-tabs" role="tablist">
+      <button class="nav-tab active" data-tab="today" onclick="switchTab('today')">📡 今日气象</button>
+      <button class="nav-tab" data-tab="calendar" onclick="switchTab('calendar')">📅 复盘日历</button>
+      <button class="nav-tab" data-tab="academy" onclick="switchTab('academy')">📘 双舱战法</button>
+    </nav>
+    <div class="live-pill tnum" id="navLivePill">
+      <span class="live-dot"></span>
+      <span id="navLiveText">加载最新状态...</span>
     </div>
   </div>
-  <div class="container main">
-    <div class="token-box">
-      <div>
-        <div style="font-size:13px;color:#CBD5E1;">📋 配套「双舱火控台」每日同步参数（复制后粘贴进本地工具即可自动刷新红绿灯）</div>
-        <div class="token-code" id="weatherToken">2026-12-25|Bear|S1|1.15|0.90|50%|0%</div>
-      </div>
-      <button class="copy-btn" id="copyBtn" onclick="copyToken()">一键复制今日气象码</button>
-    </div>
-    <div class="grid-4">
-        <div class="idx-card">
-          <div class="idx-name">上证指数</div>
-          <div class="idx-val">3567.91</div>
-          <span class="idx-chg" style="color:#16A34A;background:#F0FDF4;">-0.44%</span>
-        </div>
-        <div class="idx-card">
-          <div class="idx-name">深证成指</div>
-          <div class="idx-val">10347.46</div>
-          <span class="idx-chg" style="color:#16A34A;background:#F0FDF4;">-1.25%</span>
-        </div>
-        <div class="idx-card">
-          <div class="idx-name">创业板指</div>
-          <div class="idx-val">2199.89</div>
-          <span class="idx-chg" style="color:#16A34A;background:#F0FDF4;">-1.70%</span>
-        </div>
-        <div class="idx-card">
-          <div class="idx-name">沪深300</div>
-          <div class="idx-val">3911.36</div>
-          <span class="idx-chg" style="color:#16A34A;background:#F0FDF4;">-0.46%</span>
-        </div></div>
+</header>
+
+<main class="container">
+  <!-- TAB 1: TODAY'S WEATHER -->
+  <section id="panel-today" class="tab-panel active">
+    <div id="todayRoot"></div>
+  </section>
+
+  <!-- TAB 2: REVIEW CALENDAR -->
+  <section id="panel-calendar" class="tab-panel">
     <div class="card">
-      <div class="sec-hdr"><span class="pill">01</span>今日市场天气与双舱总控</div>
-      <div class="weather-banner">
-        <div>
-          <div style="font-size:20px;font-weight:800;">🟠 S1 预览（Bear熊市降级锁 · 仅观察不开新仓）</div>
-          <div style="font-size:13px;color:#475569;margin-top:4px;">宏观底色：🍂秋季滞胀 · 💧 宽货币托底(低利率) · 三棒亮灯：1/2 / 1/3 / 0/3（共 2/8）</div>
+      <div class="cal-header">
+        <div class="cal-nav">
+          <button class="cal-btn" onclick="shiftMonth(-1)">← 上月</button>
+          <div class="cal-month-label tnum" id="calMonthLabel">2026年12月</div>
+          <button class="cal-btn" onclick="shiftMonth(1)">下月 →</button>
+          <button class="cal-btn" onclick="jumpLatestMonth()">最新</button>
         </div>
-        <div class="status-tag">🛑 0% 锁仓休眠 · 仅观察不开新仓</div>
+        <div class="cal-stats" id="calMonthStats"></div>
       </div>
-      <div class="note-box"><strong>盘面体温速读：</strong>今日盘面整体偏冷，红盘率仅38.3%，中位涨幅为负，量能相对温和。三棒地基仅1/2达标，冰点1/3达标，反转0/3未达标，整体处于降温与筑底交织的区间。</div>
-      <div class="note-box amber"><strong>双舱纪律参考：</strong>右侧二号舱维持休眠锁仓，仅观察不开新仓，不主动开火。左侧网格保持纪律，逢低分批低吸、控制仓位，不追高、不重仓押注，等待情绪转暖再行加仓。（左侧上限 50% / 补仓×1.15 / 止盈×0.90；右侧开火 0%）</div>
+      <div class="cal-weekdays">
+        <div>一</div><div>二</div><div>三</div><div>四</div><div>五</div><div>六</div><div>日</div>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
     </div>
-  </div>
-  <div class="footer">声明：本站全部数据均基于公开市场行情与统计局宏观数据由程序客观统计，不含任何个股推荐，不构成投资建议，决策需独立。</div>
-  <script>
-    function copyToken() {
-      navigator.clipboard.writeText(document.getElementById('weatherToken').innerText.trim()).then(() => {
-        const btn = document.getElementById('copyBtn');
-        btn.innerText = '✅ 已复制气象码！';
-        setTimeout(() => btn.innerText = '一键复制今日气象码', 2000);
-      });
+    <div id="calDetailRoot"></div>
+  </section>
+
+  <!-- TAB 3: DUAL-CABIN STRATEGY ACADEMY -->
+  <section id="panel-academy" class="tab-panel">
+    <div class="academy-nav" id="academyNav"></div>
+    <div id="academyRoot"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  声明：本站全部数据均基于公开市场行情与国家统计局客观数据由程序自动统计，不含任何个股推荐，不构成投资建议。市场有风险，决策需独立。
+</footer>
+
+<script>
+const FALLBACK_BUNDLE = {"latest": {"date_str": "2026-12-25", "run_time": "2026-12-25 16:40:00", "session_tag": "盘后定稿", "session_key": "close", "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "weather_code": "S1", "regime_code": "Bear", "est_amount": "5,567", "prev_est_amount": 0, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "12.25复盘｜散户在抖长钱在捡"}, "historyIndex": {"updated_at": "2026-12-25 16:40:00", "days": [{"date": "2026-12-25", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "12.25复盘｜散户在抖长钱在捡", "sessions": ["late", "close"]}]}, "daySeed": {"date_str": "2026-12-25", "latest_session": "close", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "left_buy_mult": "1.15", "left_sell_mult": "0.90", "left_max_pos": "50%", "right_max_pos": "0%", "est_amount": "5,567", "prev_est_amount": 0, "sessions": {"midday": null, "late": {"session_key": "late", "session_label": "尾盘快报", "run_time": "2026-12-25 15:37:15", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 预览 · 寻底防守", "weather_desc": "S1 预览 · Bear熊市降级锁（仅观察不开新仓）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "32.0%", "median_chg": "-0.88%", "est_amount": "5,567", "vol_trend_note": "", "baton_mode": "8项实时预览", "baton1_lit": "0/2", "baton2_lit": "1/3", "baton3_lit": "0/3", "baton_total_lit": "1/8", "baton_details": ["一棒地基(0/2)：高换手>5% 4.6%[未达标] | 60日净新高 -8.7%[未达标]", "二棒极值(1/3)：情绪60水位 30.3%[未达标] | 定价权C 9.8[已达标] | P20分位 39.5%[未达标]", "三棒反转(0/3)：量能宽度 43.7%[未达标] | 中期MCL -38.4[未达标] | TRIN 1.17[未达标]"], "pb_val": "3.20x", "p60_val": "34.1%", "p250_val": "22.1%", "macro_season": "🍂 秋季·滞胀承压", "macro_liq": "💧 宽货币托底(低利率)", "ai_engine": "DeepSeek-Flash (官方API)", "title": "三棒只亮1/8，熊市锁仓别手痒", "card_pulse": "红盘率32.0%，折算成交5567亿，三棒仅亮1/8，情绪未至冰点，地基与反转全未达标。", "card_action": "二号舱休眠锁，右侧不开新仓只观察；左侧网格按节奏分批，不抢反弹不追跌。", "body_takeaway": "指数全绿，核心池红盘率32.0%，中位涨幅-0.88%，成交5567亿。三棒只亮1/8，定价权C是唯一亮点，其余全未达标。熊市锁仓期，手痒是最大成本，等信号不猜底。"}, "close": {"session_key": "close", "session_label": "盘后定稿", "run_time": "2026-12-25 16:40:00", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 定稿 · 寻底防守", "weather_desc": "S1 盘后定稿 · Bear冰水熊市锁仓（双空共振防守）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "26%", "median_chg": "-1.57%", "est_amount": "5,567", "vol_trend_note": "", "etf_idx": "82.41", "baton_mode": "10项全量收盘体检", "baton1_lit": "1/4", "baton2_lit": "0/3", "baton3_lit": "0/3", "baton_total_lit": "1/10", "width_pct": "43.7%", "mcl_val": "-38.4", "trin_val": "1.19", "trin_diff": "-3.6%", "net_high": "-8.7%", "turn5": "4.6%", "basis_val": "-22.9%", "pb_val": "3.20x", "iv_val": "18.0%", "cvar_cap": "69%", "tail_risk": "-2.90%", "mom_tier": "0/4档", "mom_detail": "20日↓/60日↓/120日↓/250日↓", "grid_mode": "⚪ 震荡均衡巡航", "macro_season": "🍂 秋季·滞胀承压 (增长↓/通胀↑)", "macro_liq": "💧 宽货币托底(低利率)", "macro_warn": "⚠️估值实体背离(PB 3.20x vs PMI 49.4)", "margin_date": "2026-12-24", "margin_bal": "21,846亿", "margin_5d": "-0.9%", "margin_heat": "0.73x", "margin_state": "⚖️杠杆平稳", "ledger_line": "已结案:10笔(均-4.64%) | 持仓中:26笔(浮盈胜率50%/均+1.16%) | 待成交:17笔", "deltas": ["全池红盘率：56% → 26%（-30个百分点）", "三棒全量体检：4/10 → 1/10（-3项）", "中期宽度与趋势：宽度 47.5% → 43.7% | MCL -8.5 → -38.4", "动量与筹码反差：动量 1/4档 → 0/4档 | 宽基ETF加仓指 81.55 → 82.41（+0.86）"], "ai_engine": "DeepSeek-V4-Pro (Low Think)", "title": "12.25复盘｜散户在抖长钱在捡", "opening_hook": "今天盘面冷得挺直观，手里票飘绿的多。但翻到资金那页，这冷热差让复盘变得有点意思。", "sec1_plain": "二棒还掐在0，说明底下没到真正的极寒冰点，现在是半山腰往下滑。急吼吼抄底，大概率接的是下跌途中的筹码。", "sec2_divergence": "散户在抖，长线ETF的手却挺稳。滞胀底色下杠杆没慌，宽基加仓指逆势抬，这背离说明有人不急着等最低点。", "closing_mindset": "别让今天的绿盘替你决定仓位。关了软件去泡杯热的，等它自己把位置走清楚，比手痒乱动强。", "pinned_question": "今天这波下跌，你是想割还是想抄？"}}}, "guides": {"version": "V69.5", "updated_at": "2026-12-25", "disclaimer": "内容为纯交易纪律与仓位数学框架分享，仅作个人量化复盘交流，不构成任何投资建议，市场有风险，决策需独立。", "articles": [{"id": "master-blueprint", "chapter": "01", "tag": "置顶 ① · 系统总纲", "title": "普通人怎么搭一套自己的双舱交易系统？", "subtitle": "先看天吃饭 → 再双舱物理隔离 → 最后机械挂单，把情绪锁进笼子", "read_time": "3 分钟精读", "accent": "gold", "lead": "在市场里待久了就会发现，真正能让人长期稳住心态的，不是预测明天涨跌的水晶球，而是一套写死在纸上、经得起震荡考验的【交易纪律与仓位图纸】。把反复打磨 60 多个版本的本地量化体系，拆成零代码也能直接照抄的三层闭环。", "diagram_id": "diagram-blueprint", "sections": [{"heading": "第一层：先看「天气开关」，决定今天出不出门", "points": ["根据大盘体制与【底部地基、短期冰点、右侧反转】三组客观指标，每天定调为 S1（寻底防守）/ S2（磨底试水）/ S3（右侧进攻）。", "天气不对（Bear 熊市或 S1），管住手就是赚，绝不拿真金白银去赌小概率逆势突破。"]}, {"heading": "第二层：资金物理隔离，严禁左右串台", "points": ["🕸️ 左侧低吸舱：专吃好资产恐慌错杀的均值回归，靠「左五右三」U 型控仓 + 60 日区间 4:6 鱼脖子埋伏单，越跌越从容。", "🛸 右侧趋势舱：专吃资金共振的主升浪，靠「熊市 0% 锁仓」+「4 槽等权分仓」+「券商云端三件套」，截断亏损、让利润奔跑。", "⚠️ 散户深度套牢的最大元凶，就是拿右侧追高的短线票去做左侧死扛补仓——两条线的资金与纪律必须彻底物理隔离。"]}, {"heading": "第三层：盘后冷静算账，盘中机械执行", "points": ["收盘后用图纸算好精确股数、埋伏价与止损止盈线，直接填进券商条件单。", "盘中少看一眼分时，少犯十次多巴胺驱动的情绪错。"]}], "tool_callout": {"badge": "零代码落地 · 本地双舱火控工具", "text": "搭配本站每日刷新的【双舱气象码】，支持一键复制粘贴联动：自动刷新全盘红绿灯开关、左侧防守步长与右侧锁仓状态；填入预算与自选标的区间，1 秒生成 100 股取整手数、4:6 埋伏价、阶梯网格表与云端三件套点位。"}}, {"id": "left-cabin", "chapter": "02", "tag": "置顶 ② · 左侧低吸法则", "title": "告别一买就套：我的「左五右三」网格打法", "subtitle": "拒绝半山腰打光子弹，用 60 日区间尺与动态止盈越跌越从容", "read_time": "4 分钟精读", "accent": "emerald", "lead": "做左侧低吸最怕什么？不是买完又跌了，而是【在半山腰就把子弹打光】，真跌到黄金坑时只剩满仓干瞪眼。这套左侧 4 步法无需代码，套到你自己看好的核心宽基 ETF 或高股息稳健资产上就能直接用。", "diagram_id": "diagram-left", "sections": [{"heading": "铁律 1：选对土壤，从根源防归零", "points": ["✅ 允许做左侧：核心宽基 ETF（自带新陈代谢永不退市）、高股息稳健资产、基本面扎实的行业龙头。", "🚫 严禁左侧补仓：纯题材情绪妖股、ST / 退市风险股、成交冷清的僵尸小票（无业绩支撑，越补越深无底洞）。"]}, {"heading": "铁律 2：「左五右三」U 型控仓模型", "points": ["下跌寻底途中（左侧绿柱区），最多只动用左侧预算的 5 份资金，总仓位上限死死压在 ≤50%，绝不在半山腰打满仓。", "永远留出 ≥3 份压舱石现金（右侧红柱区），留给大盘真正企稳放量反转时再顺势加码。手里有现金，市场砸盘时你才不会慌。"]}, {"heading": "铁律 3：用「60 日区间尺」画 4:6 鱼脖子埋伏单", "points": ["公式：区间坐标 = (现价 − 60日最低价) ÷ (60日最高价 − 60日最低价) × 100%。", "只在 0%～15% 的深坑警戒区内挂埋伏单，高于 15% 一律管住手不追高。", "单笔计划资金按【4 成 : 6 成】拆成两档限价单：一档挂强承接支撑位（4 成防踏空），二档挂更深黄金坑（6 成大幅拉低均价），挂完关软件让价格自己跌下来成交。"]}, {"heading": "铁律 4：看大盘脸色切换「止盈节奏」", "points": ["弱势 / S1 防守期：启动「脉冲防守」（补仓步长×1.15 防接飞刀，止盈步长×0.90），每反弹一格就【全额高抛】落袋，不断磨低底仓成本。", "共振见底转强后：切换为【买二卖一】留半仓模式，一边做 T 降本，一边留足筹码吃后续主升浪。", "参考步长：低波稳健型（跌2.5%/涨2.5%+）、中波均衡型（跌3.0%/涨3.2%+）、高波弹性型（跌4.0%/涨4.5%+）。"]}], "tool_callout": {"badge": "避坑打卡", "text": "以前做网格或抄底时，最容易踩的两个坑：一是半山腰买成满仓，二是弱市反弹一格没舍得卖又坐过山车。把 S1 脉冲防守系数写死在规则里，就能专治这两种心态。"}}, {"id": "right-cabin", "chapter": "03", "tag": "置顶 ③ · 右侧趋势法则", "title": "熊市躲坑秘籍：4 槽等权分仓 + 云端三件套", "subtitle": "单笔最大伤害锁死在 1.75%，截断亏损、让利润奔跑", "read_time": "4 分钟精读", "accent": "crimson", "lead": "做趋势交易的人，十个里有九个亏在两件事：一是熊市管不住手，专吃假突破闷棍；二是赚 5% 慌着跑、亏 15% 舍不得割，硬把短线熬成长线股东。右侧体系的核心就八个字：截断亏损，让利润奔跑。", "diagram_id": "diagram-right", "sections": [{"heading": "第一关：生死总闸门（Bear / S1 强制 0% 锁仓）", "points": ["只要大盘处于 Bear 熊市或 S1 寻底天气，右侧舱直接亮红灯【0% 锁仓休眠】，图形再漂亮也只放观察池，严禁开新仓。", "这一条纪律就能直接躲掉全年 80% 以上的普跌大面；等非熊市 + S2/S3 转强再按规则顺风开火。"]}, {"heading": "第二关：心态不崩的底层数学——1.75% 铁律", "points": ["4 槽等权分仓：把右侧专用预算严格均分成 4 份（每槽上限 25%），分散在不同赛道，最多同时持 4 只。", "底层风控公式：单槽 25% × 硬止损 -7% = 1.75%！哪怕某笔看走眼触发止损，对右侧总资金的最大伤害死死锁在 1.75% 以内。亏得起才敢严格执行纪律，就算极端连损 3 笔总回撤也仅约 5%，抓住 1 笔 +20% 就能全数赚回。"]}, {"heading": "第三关：隔夜限价 + 券商云端三件套（30 秒设完解放双眼）", "points": ["🎯 买点红线（T+1 隔夜限价 ≤+3%）：盘后挂好次日限价单，次日高开超 +3% 说明盈亏比已坏，直接放弃绝不追高。", "🛑 下轨硬止损（-7%）：跌破买入价 7% 自动市价出局，绝不幻想、绝不补仓摊平。", "🛡️ 中轨保本开关（摸 +8%）：浮盈一触及 +8%，立刻把止损线上移至成本价附近，瞬间变身“最差不亏钱”的不败单。", "🔥 上轨止盈与时间换仓（+20% / 回撤 8% 移盈）：拿住趋势主升浪；若买入后 3～4 个交易日横盘滞涨（≤+0.5%），主动换仓绝不耗时间成本。"]}], "tool_callout": {"badge": "纪律自测 · 四条红线", "text": "对照四条铁律自检最容易破戒的一条：A. 熊市管不住手 ｜ B. 追高超 +3% ｜ C. 跌破 -7% 舍不得割 ｜ D. 赚一点就拿不住。成交后 30 秒把条件单交由券商服务器托管，彻底剔除盘中人性弱点。"}}]}};
+
+const STATE = {
+  latest: FALLBACK_BUNDLE.latest,
+  historyIndex: FALLBACK_BUNDLE.historyIndex,
+  guides: FALLBACK_BUNDLE.guides,
+  dayCache: { [FALLBACK_BUNDLE.daySeed.date_str]: FALLBACK_BUNDLE.daySeed },
+  activeDate: FALLBACK_BUNDLE.daySeed.date_str,
+  activeSession: FALLBACK_BUNDLE.daySeed.latest_session || 'close',
+  calYear: 2026,
+  calMonth: 12,
+  calSelectedDate: FALLBACK_BUNDLE.daySeed.date_str,
+  calSelectedSession: FALLBACK_BUNDLE.daySeed.latest_session || 'close',
+  activeChapter: 'all'
+};
+
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function parseRatio(litStr) {
+  if (!litStr || !litStr.includes('/')) return 0;
+  const [a, b] = litStr.split('/').map(Number);
+  if (!b || a <= 0) return 0;
+  return Math.max(8, Math.min(100, Math.round((a / b) * 100)));
+}
+
+async function fetchJson(url) {
+  try {
+    const sep = url.includes('?') ? '&' : '?';
+    const r = await fetch(url + sep + 't=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
+    if (!r.ok) return null;
+    return await r.json();
+  } catch (e) {
+    return null;
+  }
+}
+
+async function loadDayArchive(dateStr) {
+  if (STATE.dayCache[dateStr]) return STATE.dayCache[dateStr];
+  const d = await fetchJson('history/' + dateStr + '.json');
+  if (d) {
+    STATE.dayCache[dateStr] = d;
+    return d;
+  }
+  return null;
+}
+
+function switchTab(tab, chapterId) {
+  document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + tab));
+  if (tab === 'calendar') {
+    renderCalendar();
+    renderCalendarDetail();
+  }
+  if (tab === 'academy') {
+    if (chapterId) {
+      STATE.activeChapter = chapterId;
+      renderAcademy();
     }
-  </script>
+  }
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function copyToken(tokenText, btnEl) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(tokenText).then(() => flashCopy(btnEl));
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = tokenText;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    flashCopy(btnEl);
+  }
+}
+
+function flashCopy(btn) {
+  const old = btn.innerText;
+  btn.innerText = '✅ 已复制气象码';
+  setTimeout(() => btn.innerText = old, 1800);
+}
+
+function getBestSessionKey(dayObj, preferred) {
+  const s = dayObj.sessions || {};
+  if (preferred && s[preferred]) return preferred;
+  if (dayObj.latest_session && s[dayObj.latest_session]) return dayObj.latest_session;
+  for (const k of ['close', 'late', 'midday']) {
+    if (s[k]) return k;
+  }
+  return 'close';
+}
+
+function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
+  const el = document.getElementById(containerId);
+  if (!dayObj) {
+    el.innerHTML = '<div class="card">暂无当日归档数据。</div>';
+    return;
+  }
+  const sKey = getBestSessionKey(dayObj, sessionKey);
+  const s = (dayObj.sessions && dayObj.sessions[sKey]) || {};
+  const isLocked = s.is_locked !== undefined ? s.is_locked : dayObj.is_locked;
+  const token = s.weather_token || dayObj.weather_token || '';
+  const indices = s.indices || [];
+  const isClose = (sKey === 'close');
+
+  const sessMeta = [
+    { key: 'midday', clock: '11:32', title: '午盘快报', desc: '云端雷达 · 8项实时预览' },
+    { key: 'late',   clock: '14:45', title: '尾盘定调', desc: '云端雷达 · 收盘前风控预判' },
+    { key: 'close',  clock: '16:30+', title: '盘后定稿', desc: '本地全量 · 10项三棒 + V4-Pro深评' }
+  ];
+
+  const stepperHtml = sessMeta.map(m => {
+    const data = dayObj.sessions && dayObj.sessions[m.key];
+    const has = !!data;
+    const isAct = (m.key === sKey);
+    const fnCall = isArchiveMode
+      ? `selectCalSession('${dayObj.date_str}','${m.key}')`
+      : `selectTodaySession('${m.key}')`;
+    const timeLabel = has && data.run_time ? data.run_time.slice(11, 16) : m.clock;
+    return `
+      <button class="step-btn ${isAct ? 'active' : ''}" ${has ? '' : 'disabled'} onclick="${fnCall}">
+        <div class="step-row">
+          <span class="step-time">${esc(timeLabel)}</span>
+          <span class="step-status ${has ? 'done' : 'wait'}">${has ? '✓ 已发布' : '待刷新'}</span>
+        </div>
+        <div class="step-name">${m.title}</div>
+        <div class="step-desc">${has ? esc(data.ai_engine || m.desc) : m.desc}</div>
+      </button>`;
+  }).join('');
+
+  const idxHtml = indices.map(idx => {
+    const isUp = !String(idx.chg || '').startsWith('-');
+    const cls = isUp ? 'up' : 'down';
+    const barCol = isUp ? 'var(--red-600)' : 'var(--green-600)';
+    return `
+      <div class="idx-card" style="--bar-color:${barCol}">
+        <div class="idx-name">${esc(idx.name)}</div>
+        <div class="idx-val tnum">${esc(idx.val)}</div>
+        <span class="idx-chg tnum ${cls}">${esc(idx.chg)}</span>
+      </div>`;
+  }).join('');
+
+  const redNum = parseFloat(String(s.red_ratio || '0').replace('%', '')) || 0;
+  const etfNum = parseFloat(s.etf_idx || '0') || 0;
+  const fourthKpi = isClose && s.etf_idx
+    ? `<div class="kpi-box">
+         <div class="kpi-lbl">宽基 ETF 加仓指（≥70加仓区）</div>
+         <div class="kpi-val tnum" style="color:${etfNum >= 70 ? 'var(--red-600)' : 'var(--ink-900)'}">${esc(s.etf_idx)}</div>
+         <div class="kpi-sub">${etfNum >= 70 ? '大资金稳在 70 以上加仓区' : '中性观望区间'}</div>
+         <div class="mini-bar">
+           <div class="mini-bar-fill" style="width:${Math.min(100, etfNum)}%;background:${etfNum >= 70 ? 'var(--red-600)' : 'var(--gold-500)'}"></div>
+           <div class="mini-bar-mark" style="left:70%"></div>
+         </div>
+       </div>`
+    : `<div class="kpi-box">
+         <div class="kpi-lbl">等权估值 PB / 年线 P250</div>
+         <div class="kpi-val tnum">${esc(s.pb_val || '--')}</div>
+         <div class="kpi-sub">P60 ${esc(s.p60_val || '--')} · 年线P250 ${esc(s.p250_val || '--')}</div>
+       </div>`;
+
+  const b1p = parseRatio(s.baton1_lit);
+  const b2p = parseRatio(s.baton2_lit);
+  const b3p = parseRatio(s.baton3_lit);
+
+  const metaPills = [];
+  if (s.macro_season) metaPills.push(`<span class="mpill">${esc(s.macro_season)}</span>`);
+  if (s.macro_liq) metaPills.push(`<span class="mpill">${esc(s.macro_liq)}</span>`);
+  if (s.margin_bal) metaPills.push(`<span class="mpill tnum">两融[${esc(s.margin_date || '')}] ${esc(s.margin_bal)} (${esc(s.margin_5d || '')} · 买热${esc(s.margin_heat || '')})</span>`);
+  if (s.mom_tier) metaPills.push(`<span class="mpill tnum">多周期动量 ${esc(s.mom_tier)} (${esc(s.mom_detail || '')})</span>`);
+  if (s.basis_val && !String(s.basis_val).includes('未采集')) metaPills.push(`<span class="mpill tnum">期指基差 ${esc(s.basis_val)}</span>`);
+  if (s.iv_val) metaPills.push(`<span class="mpill tnum">波指 IV ${esc(s.iv_val)}</span>`);
+  if (s.cvar_cap) metaPills.push(`<span class="mpill tnum">左侧 CVaR 上限 ${esc(s.cvar_cap)}</span>`);
+  if (s.macro_warn) metaPills.push(`<span class="mpill warn">${esc(s.macro_warn)}</span>`);
+
+  // Review Section (Close rich layout vs Intraday compact layout)
+  let reviewHtml = '';
+  if (isClose) {
+    const deltaHtml = (s.deltas && s.deltas.length)
+      ? `<div class="delta-strip">${s.deltas.map(d => `<div class="delta-pill tnum">🔄 ${esc(d)}</div>`).join('')}</div>`
+      : '';
+    reviewHtml = `
+      <div class="card">
+        <div class="sec-hdr">
+          <div class="sec-title"><span class="sec-num">02</span>盘后深度复盘 · ${esc(s.title || dayObj.date_str)}</div>
+          <span class="sec-badge">🤖 ${esc(s.ai_engine || 'DeepSeek-V4-Pro')}</span>
+        </div>
+        ${s.opening_hook ? `<div class="review-hook">${esc(s.opening_hook)}</div>` : ''}
+        ${deltaHtml}
+        <div class="review-blocks">
+          <div class="rblock">
+            <h4>1️⃣ 见底了吗？（宽度 ${esc(s.width_pct || '--')} / MCL ${esc(s.mcl_val || '--')}）</h4>
+            <p>${esc(s.sec1_plain || '')}</p>
+          </div>
+          <div class="rblock">
+            <h4>2️⃣ 宏观与大资金分歧（ETF指 ${esc(s.etf_idx || '--')}）</h4>
+            <p>${esc(s.sec2_divergence || '')}</p>
+          </div>
+          <div class="rblock">
+            <h4>3️⃣ 双舱执行纪律与公开追踪</h4>
+            <p><strong>右侧：</strong>${isLocked ? '继续 0% 熊市锁仓，严禁开新仓' : '按 4 槽规则控险试水'}。<br>
+               <strong>左侧：</strong>上限 ${esc(dayObj.left_max_pos || '50%')}（补×${esc(dayObj.left_buy_mult || '1.15')} / 盈×${esc(dayObj.left_sell_mult || '0.90')}）。<br>
+               ${s.ledger_line ? `<span style="color:var(--ink-500);font-size:12.5px;">账本：${esc(s.ledger_line)}</span>` : ''}
+            </p>
+          </div>
+        </div>
+        <div class="mindset-bar">
+          <div><strong>主理人心态：</strong>${esc(s.closing_mindset || '')}</div>
+          <a class="hero-learn-link" onclick="switchTab('academy','right-cabin')">学习双舱风控纪律 →</a>
+        </div>
+      </div>`;
+  } else {
+    reviewHtml = `
+      <div class="card">
+        <div class="sec-hdr">
+          <div class="sec-title"><span class="sec-num">02</span>${esc(s.session_label || '实时快报')}速读 · ${esc(s.title || '')}</div>
+          <span class="sec-badge">🤖 ${esc(s.ai_engine || 'DeepSeek-Flash')}</span>
+        </div>
+        <div class="review-blocks" style="grid-template-columns:repeat(2,1fr);">
+          <div class="rblock">
+            <h4>盘面体温解读</h4>
+            <p>${esc(s.card_pulse || '')}</p>
+          </div>
+          <div class="rblock" style="background:var(--amber-50);border-color:var(--amber-200);">
+            <h4>双舱执行纪律</h4>
+            <p>${esc(s.card_action || '')}</p>
+          </div>
+        </div>
+        ${s.body_takeaway ? `<div class="mindset-bar"><div><strong>实时观察：</strong>${esc(s.body_takeaway)}</div><a class="hero-learn-link" onclick="switchTab('academy','master-blueprint')">看懂天气开关与双舱隔离 →</a></div>` : ''}
+      </div>`;
+  }
+
+  const learnChapter = isLocked ? 'right-cabin' : 'left-cabin';
+  const learnText = isLocked ? '为什么 Bear/S1 强制 0% 锁仓？看右侧法则 →' : '看左五右三控仓与 4 槽规则 →';
+
+  el.innerHTML = `
+    <div class="hero-deck">
+      <div>
+        <div class="weather-head">
+          <div class="weather-emblem">
+            <div class="code tnum">${esc(s.weather_code || dayObj.weather_code)}</div>
+            <div class="reg">${esc(s.regime_code || dayObj.regime_code)}</div>
+          </div>
+          <div>
+            <div class="hero-meta-row">
+              <span class="session-chip">${esc(dayObj.date_str)} · ${esc(s.session_label || '盘后定稿')}</span>
+              <span class="lock-chip ${isLocked ? 'locked' : 'open'}">${isLocked ? '🛑 右侧 0% 锁仓休眠' : '🟢 允许右侧 4 槽开火'}</span>
+            </div>
+            <div class="hero-title">${esc(s.weather_desc || s.weather_short || '')}</div>
+            <div class="hero-sub tnum">
+              <span>刷新：${esc(s.run_time || '')}</span>
+              <span>· 核心宽基 ${esc(s.pool_size || '885')} 只</span>
+              <a class="hero-learn-link" onclick="switchTab('academy','${learnChapter}')">${learnText}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="token-dock">
+        <div class="token-label">
+          <span>🔑 配套「本地双舱火控台」每日同步码</span>
+          <span style="color:var(--gold-400);font-weight:700;">一键联动</span>
+        </div>
+        <div class="token-value tnum">${esc(token)}</div>
+        <div class="token-actions">
+          <div class="token-params tnum">左侧上限 ${esc(dayObj.left_max_pos || '50%')} · 补×${esc(dayObj.left_buy_mult || '1.15')} · 盈×${esc(dayObj.left_sell_mult || '0.90')} · 右侧 ${esc(dayObj.right_max_pos || '0%')}</div>
+          <button class="btn-gold" onclick="copyToken('${esc(token)}', this)">复制气象码</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="discipline-card">
+      <div class="discipline-top">
+        <div class="discipline-title">⏱️ 每日三更纪律公示（点击切换回看同日盘面演变）</div>
+        <div class="discipline-note">固定时点机械化采样 · 拒绝盘中盯盘情绪化决策</div>
+      </div>
+      <div class="stepper">${stepperHtml}</div>
+    </div>
+
+    ${idxHtml ? `<div class="indices-grid">${idxHtml}</div>` : ''}
+
+    <div class="card">
+      <div class="sec-hdr">
+        <div class="sec-title"><span class="sec-num">01</span>核心宽基池体温 &amp; 三棒共振进度（共 ${esc(s.baton_total_lit || '--')}）</div>
+        <span class="sec-badge">${esc(s.baton_mode || '')}</span>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-lbl">全池红盘率</div>
+          <div class="kpi-val tnum" style="color:${redNum >= 50 ? 'var(--red-600)' : 'var(--green-600)'}">${esc(s.red_ratio || '--')}</div>
+          <div class="mini-bar"><div class="mini-bar-fill" style="width:${Math.min(100, redNum)}%;background:${redNum >= 50 ? 'var(--red-600)' : 'var(--green-600)'}"></div></div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-lbl">${isClose ? '等权体感涨跌' : '中位涨跌幅'}</div>
+          <div class="kpi-val tnum" style="color:${String(s.median_chg || '').startsWith('-') ? 'var(--green-600)' : 'var(--red-600)'}">${esc(s.median_chg || '--')}</div>
+          <div class="kpi-sub">${isClose ? '885 只等权收盘体感' : '全池实时涨跌中位数'}</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-lbl">全天成交额（折算/实际）</div>
+          <div class="kpi-val tnum">${esc(s.est_amount || dayObj.est_amount || '--')} 亿</div>
+          <div class="kpi-sub">${esc(s.vol_trend_note || '核心宽基池汇总成交')}</div>
+        </div>
+        ${fourthKpi}
+      </div>
+
+      <div class="baton-grid">
+        <div class="baton-item">
+          <div class="baton-top"><span class="baton-name">一棒 · 底部地基</span><span class="baton-score tnum">${esc(s.baton1_lit || '--')}</span></div>
+          <div class="baton-track"><div class="baton-fill" style="width:${b1p}%;background:var(--navy-900)"></div></div>
+          <div class="baton-hint">估值 PB ${esc(s.pb_val || '--')} · 换手>5% ${esc(s.turn5 || '--')}</div>
+        </div>
+        <div class="baton-item">
+          <div class="baton-top"><span class="baton-name">二棒 · 左侧极值</span><span class="baton-score tnum">${esc(s.baton2_lit || '--')}</span></div>
+          <div class="baton-track"><div class="baton-fill" style="width:${b2p}%;background:var(--green-600)"></div></div>
+          <div class="baton-hint">左侧超卖与极寒冰点探针</div>
+        </div>
+        <div class="baton-item">
+          <div class="baton-top"><span class="baton-name">三棒 · 右侧反转</span><span class="baton-score tnum">${esc(s.baton3_lit || '--')}</span></div>
+          <div class="baton-track"><div class="baton-fill" style="width:${b3p}%;background:var(--red-600)"></div></div>
+          <div class="baton-hint">宽度 ${esc(s.width_pct || '--')} · TRIN ${esc(s.trin_val || '--')}</div>
+        </div>
+      </div>
+
+      <div class="meta-pills">${metaPills.join('')}</div>
+    </div>
+
+    ${reviewHtml}
+  `;
+}
+
+function selectTodaySession(sessKey) {
+  STATE.activeSession = sessKey;
+  renderDayDashboard(STATE.dayCache[STATE.activeDate], sessKey, 'todayRoot', false);
+}
+
+/* Calendar Logic */
+function renderCalendar() {
+  const y = STATE.calYear, m = STATE.calMonth;
+  document.getElementById('calMonthLabel').innerText = `${y}年${String(m).padStart(2, '0')}月`;
+
+  const dayMap = {};
+  let cS1 = 0, cS2 = 0, cS3 = 0;
+  const prefix = `${y}-${String(m).padStart(2, '0')}-`;
+  (STATE.historyIndex.days || []).forEach(d => {
+    dayMap[d.date] = d;
+    if (d.date.startsWith(prefix)) {
+      if (d.weather_code === 'S1') cS1++;
+      else if (d.weather_code === 'S2') cS2++;
+      else if (d.weather_code === 'S3') cS3++;
+    }
+  });
+
+  document.getElementById('calMonthStats').innerHTML = `
+    <span class="stat-chip stat-s1 tnum">🟠 S1 防守 ${cS1}天</span>
+    <span class="stat-chip stat-s2 tnum">🔵 S2 试水 ${cS2}天</span>
+    <span class="stat-chip stat-s3 tnum">🔴 S3 进攻 ${cS3}天</span>
+  `;
+
+  const firstDay = new Date(y, m - 1, 1);
+  const startOffset = (firstDay.getDay() + 6) % 7; // Mon=0..Sun=6
+  const daysInMonth = new Date(y, m, 0).getDate();
+  const cells = [];
+  for (let i = 0; i < startOffset; i++) cells.push('<div class="cal-cell empty"></div>');
+
+  for (let d = 1; d <= daysInMonth; d++) {
+    const ds = `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    const rec = dayMap[ds];
+    const isSel = (ds === STATE.calSelectedDate);
+    if (rec) {
+      cells.push(`
+        <div class="cal-cell has-data ${isSel ? 'selected' : ''}" onclick="selectCalendarDate('${ds}')">
+          <div class="cal-day-num"><span>${d}</span><span>${rec.is_locked ? '🔒' : '🟢'}</span></div>
+          <div>
+            <span class="cal-badge ${esc(rec.weather_code)}">${esc(rec.weather_code)}</span>
+            <div class="cal-red-txt tnum">红 ${esc(rec.red_ratio || '--')}</div>
+          </div>
+        </div>`);
+    } else {
+      cells.push(`<div class="cal-cell"><div class="cal-day-num">${d}</div></div>`);
+    }
+  }
+  document.getElementById('calGrid').innerHTML = cells.join('');
+}
+
+function shiftMonth(delta) {
+  STATE.calMonth += delta;
+  if (STATE.calMonth > 12) { STATE.calMonth = 1; STATE.calYear++; }
+  if (STATE.calMonth < 1) { STATE.calMonth = 12; STATE.calYear--; }
+  renderCalendar();
+}
+
+function jumpLatestMonth() {
+  const ds = STATE.activeDate || '2026-12-25';
+  const [y, m] = ds.split('-').map(Number);
+  STATE.calYear = y;
+  STATE.calMonth = m;
+  STATE.calSelectedDate = ds;
+  renderCalendar();
+  renderCalendarDetail();
+}
+
+async function selectCalendarDate(dateStr) {
+  STATE.calSelectedDate = dateStr;
+  STATE.calSelectedSession = '';
+  renderCalendar();
+  await renderCalendarDetail();
+}
+
+function selectCalSession(dateStr, sessKey) {
+  STATE.calSelectedSession = sessKey;
+  renderDayDashboard(STATE.dayCache[dateStr], sessKey, 'calDetailRoot', true);
+}
+
+async function renderCalendarDetail() {
+  const root = document.getElementById('calDetailRoot');
+  root.innerHTML = '<div class="card" style="text-align:center;color:var(--ink-500);">正在加载历史归档...</div>';
+  const dayObj = await loadDayArchive(STATE.calSelectedDate);
+  if (!dayObj) {
+    root.innerHTML = `<div class="card">暂未找到 ${esc(STATE.calSelectedDate)} 的归档文件。</div>`;
+    return;
+  }
+  renderDayDashboard(dayObj, STATE.calSelectedSession, 'calDetailRoot', true);
+}
+
+/* Crisp Custom Vector Diagrams for the 3 Pinned Strategy Posts */
+function getDiagramSvg(id) {
+  if (id === 'diagram-blueprint') {
+    return `<svg viewBox="0 0 860 310" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+        </marker>
+      </defs>
+      <!-- Top Gate -->
+      <rect x="20" y="14" width="820" height="72" rx="12" fill="#0E1B31"/>
+      <text x="42" y="42" fill="#DFB772" font-size="13" font-weight="800">LAYER 01 · 宏观与三棒天气总闸门（先定调，再决定出不出门）</text>
+      <rect x="42" y="52" width="236" height="24" rx="6" fill="rgba(217,119,6,0.25)"/>
+      <text x="160" y="68" text-anchor="middle" fill="#FDE68A" font-size="12" font-weight="700">S1 寻底防守 · 右侧 0% 锁仓</text>
+      <rect x="312" y="52" width="236" height="24" rx="6" fill="rgba(37,99,235,0.25)"/>
+      <text x="430" y="68" text-anchor="middle" fill="#BFDBFE" font-size="12" font-weight="700">S2 磨底试水 · 非熊市允许开火</text>
+      <rect x="582" y="52" width="236" height="24" rx="6" fill="rgba(220,38,38,0.28)"/>
+      <text x="700" y="68" text-anchor="middle" fill="#FECACA" font-size="12" font-weight="700">S3 右侧进攻 · 双舱协同主升</text>
+
+      <!-- Connectors -->
+      <path d="M 430 86 L 430 104 M 220 104 L 640 104 M 220 104 L 220 120 M 640 104 L 640 120" stroke="#94A3B8" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+
+      <!-- Left Cabin -->
+      <rect x="20" y="122" width="388" height="172" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+      <rect x="20" y="122" width="388" height="36" rx="14" fill="#059669"/>
+      <rect x="20" y="146" width="388" height="12" fill="#059669"/>
+      <text x="214" y="145" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">左侧低吸舱 · 均值回归（只做宽基/高股息）</text>
+      <text x="40" y="184" fill="#065F46" font-size="13" font-weight="700">① 左五右三 U 型控仓（下跌总仓 ≤ 50%）</text>
+      <text x="40" y="210" fill="#065F46" font-size="13" font-weight="700">② 60 日区间 0%~15% 挂 4:6 鱼脖子埋伏单</text>
+      <text x="40" y="236" fill="#065F46" font-size="13" font-weight="700">③ 弱市 S1 脉冲快 T 降本 · 见底买二卖一</text>
+      <rect x="40" y="252" width="348" height="28" rx="7" fill="#FFFFFF"/>
+      <text x="214" y="270" text-anchor="middle" fill="#059669" font-size="12" font-weight="700">核心心法：手里永远留 ≥3 份现金，越跌越从容</text>
+
+      <!-- Strict Isolation Divider -->
+      <line x1="430" y1="126" x2="430" y2="290" stroke="#DC2626" stroke-width="2" stroke-dasharray="5,5"/>
+      <rect x="394" y="192" width="72" height="28" rx="14" fill="#DC2626"/>
+      <text x="430" y="210" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">严禁串台</text>
+
+      <!-- Right Cabin -->
+      <rect x="452" y="122" width="388" height="172" rx="14" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.5"/>
+      <rect x="452" y="122" width="388" height="36" rx="14" fill="#DC2626"/>
+      <rect x="452" y="146" width="388" height="12" fill="#DC2626"/>
+      <text x="646" y="145" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">右侧趋势舱 · 资金共振（截断亏损跑利润）</text>
+      <text x="472" y="184" fill="#991B1B" font-size="13" font-weight="700">① Bear 熊市 / S1 强制 0% 锁仓休眠</text>
+      <text x="472" y="210" fill="#991B1B" font-size="13" font-weight="700">② 4 槽等权（单槽 25% × -7% = 1.75% 封顶）</text>
+      <text x="472" y="236" fill="#991B1B" font-size="13" font-weight="700">③ T+1 隔夜 ≤+3% · 云端 -7%损 / +8%保 / +20%盈</text>
+      <rect x="472" y="252" width="348" height="28" rx="7" fill="#FFFFFF"/>
+      <text x="646" y="270" text-anchor="middle" fill="#DC2626" font-size="12" font-weight="700">核心心法：盘后挂完条件单，盘中彻底解放双眼</text>
+    </svg>`;
+  }
+  if (id === 'diagram-left') {
+    return `<svg viewBox="0 0 860 280" xmlns="http://www.w3.org/2000/svg">
+      <!-- Left Half: U-Curve Position Model -->
+      <rect x="14" y="12" width="410" height="256" rx="14" fill="#FFFFFF" stroke="#E5E9F2" stroke-width="1.5"/>
+      <text x="34" y="38" fill="#0F172A" font-size="14" font-weight="800">「左五右三」U 型仓位模型</text>
+      <path d="M 48 64 Q 218 168 388 64" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4,4"/>
+      <path d="M 48 64 Q 145 148 218 148" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 218 148 Q 295 148 388 64" fill="none" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="218" cy="148" r="6" fill="#D97706" stroke="#fff" stroke-width="2"/>
+      <rect x="136" y="66" width="154" height="24" rx="12" fill="#FEF2F2" stroke="#FECACA"/>
+      <text x="213" y="82" text-anchor="middle" fill="#DC2626" font-size="11.5" font-weight="700">严禁半山腰打光子弹</text>
+
+      <!-- Bars: Left 5 vs Right 3 -->
+      <rect x="46"  y="206" width="24" height="22" rx="4" fill="#6EE7B7"/>
+      <rect x="76"  y="198" width="24" height="30" rx="4" fill="#34D399"/>
+      <rect x="106" y="188" width="24" height="40" rx="4" fill="#10B981"/>
+      <rect x="136" y="178" width="24" height="50" rx="4" fill="#059669"/>
+      <rect x="166" y="168" width="24" height="60" rx="4" fill="#047857"/>
+      <text x="118" y="248" text-anchor="middle" fill="#065F46" font-size="12" font-weight="800">左侧最多投 5 份（≤50%）</text>
+
+      <rect x="266" y="194" width="32" height="34" rx="4" fill="#FCA5A5"/>
+      <rect x="306" y="182" width="32" height="46" rx="4" fill="#F87171"/>
+      <rect x="346" y="170" width="32" height="58" rx="4" fill="#DC2626"/>
+      <text x="322" y="248" text-anchor="middle" fill="#991B1B" font-size="12" font-weight="800">永留 ≥3 份压舱石现金</text>
+
+      <!-- Right Half: 60-Day Ruler & 4:6 Ambush -->
+      <rect x="438" y="12" width="408" height="256" rx="14" fill="#FFFFFF" stroke="#E5E9F2" stroke-width="1.5"/>
+      <text x="458" y="38" fill="#0F172A" font-size="14" font-weight="800">60 日区间尺 &amp; 4:6 鱼脖子埋伏单</text>
+      <!-- Ruler -->
+      <rect x="462" y="66" width="360" height="24" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <rect x="462" y="66" width="66" height="24" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="1.5"/>
+      <rect x="760" y="66" width="62" height="24" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+      <circle cx="492" cy="78" r="6" fill="#059669"/>
+      <text x="462" y="108" fill="#059669" font-size="11.5" font-weight="800">0% 谷底</text>
+      <text x="528" y="108" fill="#059669" font-size="11.5" font-weight="800">15% 警戒</text>
+      <text x="642" y="108" text-anchor="middle" fill="#64748B" font-size="11.5">观望 / 网格巡航区</text>
+      <text x="760" y="108" fill="#DC2626" font-size="11.5" font-weight="800">85%</text>
+      <text x="822" y="108" text-anchor="end" fill="#DC2626" font-size="11.5" font-weight="800">100%</text>
+
+      <!-- 4:6 Boxes -->
+      <rect x="462" y="130" width="360" height="52" rx="10" fill="#ECFDF5" stroke="#A7F3D0"/>
+      <text x="478" y="152" fill="#065F46" font-size="13" font-weight="800">一档 · 强承接支撑位</text>
+      <text x="478" y="171" fill="#475569" font-size="11.5">筹码密集区上沿，防急跌踏空先接第一脚</text>
+      <rect x="734" y="143" width="74" height="26" rx="13" fill="#059669"/>
+      <text x="771" y="160" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">挂 4 成</text>
+
+      <rect x="462" y="194" width="360" height="52" rx="10" fill="#FFFBEB" stroke="#FDE68A"/>
+      <text x="478" y="216" fill="#92400E" font-size="13" font-weight="800">二档 · 黄金深坑位</text>
+      <text x="478" y="235" fill="#475569" font-size="11.5">恐慌急跌极致低位，重拳拉低整体持仓均价</text>
+      <rect x="734" y="207" width="74" height="26" rx="13" fill="#D97706"/>
+      <text x="771" y="224" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">挂 6 成</text>
+    </svg>`;
+  }
+  return `<svg viewBox="0 0 860 280" xmlns="http://www.w3.org/2000/svg">
+    <!-- Left: 1.75% Risk Formula -->
+    <rect x="14" y="12" width="380" height="256" rx="14" fill="#FFFFFF" stroke="#E5E9F2" stroke-width="1.5"/>
+    <text x="34" y="38" fill="#0F172A" font-size="14" font-weight="800">心态不崩的底层风控数学</text>
+    <rect x="34" y="54" width="76" height="56" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="72" y="79" text-anchor="middle" fill="#DC2626" font-size="16" font-weight="900">25%</text>
+    <text x="72" y="98" text-anchor="middle" fill="#991B1B" font-size="10.5" font-weight="700">槽1 · 损-7%</text>
+    <rect x="122" y="54" width="76" height="56" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="160" y="84" text-anchor="middle" fill="#334155" font-size="15" font-weight="800">25%</text>
+    <rect x="210" y="54" width="76" height="56" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="248" y="84" text-anchor="middle" fill="#334155" font-size="15" font-weight="800">25%</text>
+    <rect x="298" y="54" width="76" height="56" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="336" y="84" text-anchor="middle" fill="#334155" font-size="15" font-weight="800">25%</text>
+
+    <rect x="34" y="126" width="340" height="56" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="204" y="152" text-anchor="middle" fill="#0F172A" font-size="17" font-weight="900">单槽 25% × 硬损 -7% = <tspan fill="#DC2626">1.75%</tspan></text>
+    <text x="204" y="172" text-anchor="middle" fill="#64748B" font-size="11.5">单笔看错对右侧总资金最大伤害死死锁在 1.75%</text>
+
+    <!-- Safety bar -->
+    <rect x="34" y="200" width="340" height="22" rx="6" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <rect x="34" y="200" width="16" height="22" rx="4" fill="#DC2626"/>
+    <text x="212" y="215" text-anchor="middle" fill="#065F46" font-size="11.5" font-weight="800">剩余 98.25% 本金完好无损，随时可反击</text>
+    <text x="34" y="242" fill="#DC2626" font-size="11" font-weight="700">▲ 1.75% 单笔封顶回撤</text>
+
+    <!-- Right: Cloud Order 4 Tracks -->
+    <rect x="408" y="12" width="438" height="256" rx="14" fill="#FFFFFF" stroke="#E5E9F2" stroke-width="1.5"/>
+    <text x="428" y="38" fill="#0F172A" font-size="14" font-weight="800">券商云端三件套价格轨道（成交 30 秒设完）</text>
+
+    <rect x="426" y="122" width="76" height="52" rx="10" fill="#0E1B31"/>
+    <text x="464" y="144" text-anchor="middle" fill="#94A3B8" font-size="11">买入成交</text>
+    <text x="464" y="164" text-anchor="middle" fill="#DFB772" font-size="15" font-weight="900">0%</text>
+
+    <path d="M 502 142 C 535 120, 540 72, 575 72" stroke="#DC2626" stroke-width="2.5" fill="none"/>
+    <path d="M 502 146 C 535 138, 540 124, 575 124" stroke="#D97706" stroke-width="2.5" fill="none"/>
+    <path d="M 502 152 C 535 158, 540 176, 575 176" stroke="#64748B" stroke-width="2" stroke-dasharray="4,4" fill="none"/>
+    <path d="M 502 156 C 535 180, 540 228, 575 228" stroke="#059669" stroke-width="2.5" fill="none"/>
+
+    <rect x="578" y="52" width="248" height="40" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="590" y="70" fill="#DC2626" font-size="12.5" font-weight="800">+20% 云端止盈 / 回撤 8% 移盈</text>
+    <text x="590" y="85" fill="#64748B" font-size="10.5">吃足主升浪，不卖飞也不坐过山车</text>
+
+    <rect x="578" y="104" width="248" height="40" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="590" y="122" fill="#D97706" font-size="12.5" font-weight="800">摸 +8% 保本开关 · 移至成本线</text>
+    <text x="590" y="137" fill="#64748B" font-size="10.5">瞬间变身“最差不亏钱”的免死金牌</text>
+
+    <rect x="578" y="156" width="248" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="590" y="174" fill="#334155" font-size="12.5" font-weight="800">3~4 日滞涨换仓（涨幅 ≤ +0.5%）</text>
+    <text x="590" y="189" fill="#64748B" font-size="10.5">主动换仓，绝不浪费时间成本</text>
+
+    <rect x="578" y="208" width="248" height="40" rx="8" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="590" y="226" fill="#059669" font-size="12.5" font-weight="800">-7% 云端硬止损 · 自动市价出局</text>
+    <text x="590" y="241" fill="#64748B" font-size="10.5">绝不幻想、绝不补仓摊平</text>
+  </svg>`;
+}
+
+function renderAcademy() {
+  const arts = (STATE.guides && STATE.guides.articles) || [];
+  const navItems = [
+    { id: 'all', label: '全部 3 篇置顶体系' },
+    ...arts.map(a => ({ id: a.id, label: `${a.chapter} · ${a.tag.replace(/^置顶\s*[①②③]\s*·\s*/, '')}` }))
+  ];
+  document.getElementById('academyNav').innerHTML = navItems.map(n => `
+    <button class="chap-pill ${STATE.activeChapter === n.id ? 'active' : ''}" onclick="STATE.activeChapter='${n.id}';renderAcademy();">
+      <span>${n.id === 'all' ? '📚' : '📘'}</span>${esc(n.label)}
+    </button>
+  `).join('');
+
+  const list = STATE.activeChapter === 'all' ? arts : arts.filter(a => a.id === STATE.activeChapter);
+  document.getElementById('academyRoot').innerHTML = list.map(a => `
+    <article class="guide-article" id="${esc(a.id)}">
+      <div class="guide-hero ${esc(a.accent || '')}">
+        <div class="guide-tag">${esc(a.tag)} · ${esc(a.read_time)}</div>
+        <h2 class="guide-h2">${esc(a.title)}</h2>
+        <div class="guide-sub">${esc(a.subtitle)}</div>
+      </div>
+      <div class="guide-body">
+        <p class="guide-lead">${esc(a.lead)}</p>
+        <div class="diagram-frame">${getDiagramSvg(a.diagram_id)}</div>
+        <div class="guide-sections">
+          ${(a.sections || []).map(sec => `
+            <div class="gsec">
+              <h3>${esc(sec.heading)}</h3>
+              <ul>${(sec.points || []).map(pt => `<li>${esc(pt)}</li>`).join('')}</ul>
+            </div>`).join('')}
+        </div>
+        ${a.tool_callout ? `
+          <div class="tool-callout">
+            <span class="tc-badge">${esc(a.tool_callout.badge)}</span>
+            <p>${esc(a.tool_callout.text)}</p>
+          </div>` : ''}
+      </div>
+    </article>
+  `).join('');
+}
+
+async function bootstrap() {
+  // 1. Instant initial render using embedded seed (zero flicker, works even offline via file://)
+  renderDayDashboard(STATE.dayCache[STATE.activeDate], STATE.activeSession, 'todayRoot', false);
+  renderAcademy();
+  document.getElementById('navLiveText').innerText = `${STATE.latest.date_str} · ${STATE.latest.session_tag}`;
+
+  // 2. Hydrate live JSONs when hosted on GitHub Pages
+  const [liveLatest, liveIdx, liveGuides] = await Promise.all([
+    fetchJson('latest.json'),
+    fetchJson('history/index.json'),
+    fetchJson('guides.json')
+  ]);
+
+  if (liveGuides && liveGuides.articles) {
+    STATE.guides = liveGuides;
+    renderAcademy();
+  }
+  if (liveIdx && Array.isArray(liveIdx.days) && liveIdx.days.length) {
+    STATE.historyIndex = liveIdx;
+  }
+  if (liveLatest && liveLatest.date_str) {
+    STATE.latest = liveLatest;
+    STATE.activeDate = liveLatest.date_str;
+    STATE.activeSession = liveLatest.session_key || '';
+    const [y, m] = liveLatest.date_str.split('-').map(Number);
+    if (y && m) { STATE.calYear = y; STATE.calMonth = m; }
+    STATE.calSelectedDate = liveLatest.date_str;
+    document.getElementById('navLiveText').innerText = `${liveLatest.date_str} · ${liveLatest.session_tag || ''}`;
+
+    const dayObj = await loadDayArchive(liveLatest.date_str);
+    if (dayObj) {
+      renderDayDashboard(dayObj, STATE.activeSession, 'todayRoot', false);
+    }
+  }
+}
+
+bootstrap();
+</script>
 </body>
 </html>
