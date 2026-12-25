@@ -618,6 +618,131 @@
     border-top: 1px solid var(--border);
   }
 
+
+  /* V3 Institutional Terminal Enhancements */
+  .hero-idx-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .hidx-cell {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 9px;
+    padding: 7px 10px;
+  }
+  .hidx-nm { font-size: 11px; color: #94A3B8; font-weight: 600; }
+  .hidx-row { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; margin-top: 2px; }
+  .hidx-val { font-size: 15px; font-weight: 800; color: #fff; }
+  .hidx-chg { font-size: 11.5px; font-weight: 700; }
+  .hidx-chg.up { color: #F87171; background: none; padding: 0; }
+  .hidx-chg.down { color: #34D399; background: none; padding: 0; }
+
+  .charts-2col {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  .chart-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+  }
+  .chart-svg-box {
+    background: #FAFCFF;
+    border: 1px solid #E5E9F2;
+    border-radius: 12px;
+    padding: 8px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+  .chart-svg-box svg { width: 100%; height: auto; display: block; }
+  .chart-foot-note {
+    margin-top: 8px;
+    font-size: 11.8px;
+    color: var(--ink-500);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  /* P2-Style 10-Metric Gauge Matrix */
+  .gauge-groups { display: grid; gap: 14px; }
+  .gauge-grp-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--navy-900);
+  }
+  .gauge-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .gauge-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .gauge-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .gtile {
+    background: #FAFCFF;
+    border: 1px solid #E5ECF5;
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .gtile-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; margin-bottom: 7px; }
+  .gtile-nm { font-size: 12px; font-weight: 700; color: var(--ink-700); }
+  .gtile-val { font-family: var(--font-mono); font-size: 13.5px; font-weight: 800; color: var(--ink-900); }
+  .gtile-bar { position: relative; height: 6px; background: #E2E8F0; border-radius: 999px; margin-bottom: 7px; }
+  .gtile-zone { position: absolute; top: 0; height: 100%; background: #FECACA; border-radius: 999px; }
+  .gtile-tick { position: absolute; top: -2px; width: 1.5px; height: 10px; background: #DC2626; opacity: 0.75; }
+  .gtile-dot {
+    position: absolute; top: 50%; width: 10px; height: 10px;
+    border: 2px solid #fff; border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, .35);
+  }
+  .gtile-bot { display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--ink-500); }
+  .gst-ok { color: var(--red-600); font-weight: 800; }
+  .gst-no { color: var(--green-600); font-weight: 800; }
+  .gst-ref { color: var(--ink-500); font-weight: 600; }
+
+  /* P3-Style Industry Prosperity Dual Bars */
+  .ind-dual-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .ind-box { background: #FAFCFF; border: 1px solid #E5ECF5; border-radius: 12px; padding: 12px 14px; }
+  .ind-box-hd { font-size: 12.5px; font-weight: 800; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px dashed var(--border); }
+  .ind-bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; }
+  .ind-bar-row:last-child { margin-bottom: 0; }
+  .ind-bar-nm { width: 96px; font-weight: 700; color: var(--ink-700); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ind-bar-trk { flex: 1; height: 7px; background: #E2E8F0; border-radius: 999px; overflow: hidden; }
+  .ind-bar-fl { height: 100%; border-radius: 999px; }
+  .ind-bar-sc { width: 40px; text-align: right; font-family: var(--font-mono); font-weight: 800; font-size: 12px; }
+
+  /* P5-Style Simulated Benchmark Strip */
+  .bench-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 10px; }
+  .bench-box {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 13px 15px;
+    text-align: center;
+  }
+  .bench-lbl { font-size: 12px; color: var(--ink-500); font-weight: 600; }
+  .bench-val { font-family: var(--font-mono); font-size: 22px; font-weight: 900; margin: 4px 0 2px; color: var(--ink-900); }
+  .bench-sub { font-size: 11.5px; color: var(--ink-500); }
+
+  @media (max-width: 860px) {
+    .hero-idx-strip { grid-template-columns: repeat(2, 1fr); }
+    .charts-2col, .ind-dual-grid { grid-template-columns: 1fr; }
+    .gauge-grid-4, .gauge-grid-3, .bench-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
   /* Responsive */
   @media (max-width: 860px) {
     .hero-deck { grid-template-columns: 1fr; padding: 20px; }
@@ -693,7 +818,7 @@
 </footer>
 
 <script>
-const FALLBACK_BUNDLE = {"latest": {"date_str": "2026-12-25", "run_time": "2026-12-25 16:40:00", "session_tag": "盘后定稿", "session_key": "close", "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "weather_code": "S1", "regime_code": "Bear", "est_amount": "5,567", "prev_est_amount": 0, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "12.25复盘｜散户在抖长钱在捡"}, "historyIndex": {"updated_at": "2026-12-25 16:40:00", "days": [{"date": "2026-12-25", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "12.25复盘｜散户在抖长钱在捡", "sessions": ["late", "close"]}]}, "daySeed": {"date_str": "2026-12-25", "latest_session": "close", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "left_buy_mult": "1.15", "left_sell_mult": "0.90", "left_max_pos": "50%", "right_max_pos": "0%", "est_amount": "5,567", "prev_est_amount": 0, "sessions": {"midday": null, "late": {"session_key": "late", "session_label": "尾盘快报", "run_time": "2026-12-25 15:37:15", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 预览 · 寻底防守", "weather_desc": "S1 预览 · Bear熊市降级锁（仅观察不开新仓）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "32.0%", "median_chg": "-0.88%", "est_amount": "5,567", "vol_trend_note": "", "baton_mode": "8项实时预览", "baton1_lit": "0/2", "baton2_lit": "1/3", "baton3_lit": "0/3", "baton_total_lit": "1/8", "baton_details": ["一棒地基(0/2)：高换手>5% 4.6%[未达标] | 60日净新高 -8.7%[未达标]", "二棒极值(1/3)：情绪60水位 30.3%[未达标] | 定价权C 9.8[已达标] | P20分位 39.5%[未达标]", "三棒反转(0/3)：量能宽度 43.7%[未达标] | 中期MCL -38.4[未达标] | TRIN 1.17[未达标]"], "pb_val": "3.20x", "p60_val": "34.1%", "p250_val": "22.1%", "macro_season": "🍂 秋季·滞胀承压", "macro_liq": "💧 宽货币托底(低利率)", "title": "三棒只亮1/8，熊市锁仓别手痒", "card_pulse": "红盘率32.0%，折算成交5567亿，三棒仅亮1/8，情绪未至冰点，地基与反转全未达标。", "card_action": "二号舱休眠锁，右侧不开新仓只观察；左侧网格按节奏分批，不抢反弹不追跌。", "body_takeaway": "指数全绿，核心池红盘率32.0%，中位涨幅-0.88%，成交5567亿。三棒只亮1/8，定价权C是唯一亮点，其余全未达标。熊市锁仓期，手痒是最大成本，等信号不猜底。"}, "close": {"session_key": "close", "session_label": "盘后定稿", "run_time": "2026-12-25 16:40:00", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 定稿 · 寻底防守", "weather_desc": "S1 盘后定稿 · Bear冰水熊市锁仓（双空共振防守）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "26%", "median_chg": "-1.57%", "est_amount": "5,567", "vol_trend_note": "", "etf_idx": "82.41", "baton_mode": "10项全量收盘体检", "baton1_lit": "1/4", "baton2_lit": "0/3", "baton3_lit": "0/3", "baton_total_lit": "1/10", "width_pct": "43.7%", "mcl_val": "-38.4", "trin_val": "1.19", "trin_diff": "-3.6%", "net_high": "-8.7%", "turn5": "4.6%", "basis_val": "-22.9%", "pb_val": "3.20x", "iv_val": "18.0%", "cvar_cap": "69%", "tail_risk": "-2.90%", "mom_tier": "0/4档", "mom_detail": "20日↓/60日↓/120日↓/250日↓", "grid_mode": "⚪ 震荡均衡巡航", "macro_season": "🍂 秋季·滞胀承压 (增长↓/通胀↑)", "macro_liq": "💧 宽货币托底(低利率)", "macro_warn": "⚠️估值实体背离(PB 3.20x vs PMI 49.4)", "margin_date": "2026-12-24", "margin_bal": "21,846亿", "margin_5d": "-0.9%", "margin_heat": "0.73x", "margin_state": "⚖️杠杆平稳", "ledger_line": "已结案:10笔(均-4.64%) | 持仓中:26笔(浮盈胜率50%/均+1.16%) | 待成交:17笔", "deltas": ["全池红盘率：56% → 26%（-30个百分点）", "三棒全量体检：4/10 → 1/10（-3项）", "中期宽度与趋势：宽度 47.5% → 43.7% | MCL -8.5 → -38.4", "动量与筹码反差：动量 1/4档 → 0/4档 | 宽基ETF加仓指 81.55 → 82.41（+0.86）"], "title": "12.25复盘｜散户在抖长钱在捡", "opening_hook": "今天盘面冷得挺直观，手里票飘绿的多。但翻到资金那页，这冷热差让复盘变得有点意思。", "sec1_plain": "二棒还掐在0，说明底下没到真正的极寒冰点，现在是半山腰往下滑。急吼吼抄底，大概率接的是下跌途中的筹码。", "sec2_divergence": "散户在抖，长线ETF的手却挺稳。滞胀底色下杠杆没慌，宽基加仓指逆势抬，这背离说明有人不急着等最低点。", "closing_mindset": "别让今天的绿盘替你决定仓位。关了软件去泡杯热的，等它自己把位置走清楚，比手痒乱动强。", "pinned_question": "今天这波下跌，你是想割还是想抄？"}}}, "guides": {"version": "V69.5", "updated_at": "2026-12-25", "disclaimer": "内容为纯交易纪律与仓位数学框架分享，仅作个人量化复盘交流，不构成任何投资建议，市场有风险，决策需独立。", "articles": [{"id": "master-blueprint", "chapter": "01", "tag": "置顶 ① · 系统总纲", "title": "普通人怎么搭一套自己的双舱交易系统？", "subtitle": "先看天吃饭 → 再双舱物理隔离 → 最后机械挂单，把情绪锁进笼子", "read_time": "3 分钟精读", "accent": "gold", "lead": "在市场里待久了就会发现，真正能让人长期稳住心态的，不是预测明天涨跌的水晶球，而是一套写死在纸上、经得起震荡考验的【交易纪律与仓位图纸】。把反复打磨 60 多个版本的本地量化体系，拆成零代码也能直接照抄的三层闭环。", "diagram_id": "diagram-blueprint", "sections": [{"heading": "第一层：先看「天气开关」，决定今天出不出门", "points": ["根据大盘体制与【底部地基、短期冰点、右侧反转】三组客观指标，每天定调为 S1（寻底防守）/ S2（磨底试水）/ S3（右侧进攻）。", "天气不对（Bear 熊市或 S1），管住手就是赚，绝不拿真金白银去赌小概率逆势突破。"]}, {"heading": "第二层：资金物理隔离，严禁左右串台", "points": ["🕸️ 左侧低吸舱：专吃好资产恐慌错杀的均值回归，靠「左五右三」U 型控仓 + 60 日区间 4:6 鱼脖子埋伏单，越跌越从容。", "🛸 右侧趋势舱：专吃资金共振的主升浪，靠「熊市 0% 锁仓」+「4 槽等权分仓」+「券商云端三件套」，截断亏损、让利润奔跑。", "⚠️ 散户深度套牢的最大元凶，就是拿右侧追高的短线票去做左侧死扛补仓——两条线的资金与纪律必须彻底物理隔离。"]}, {"heading": "第三层：盘后冷静算账，盘中机械执行", "points": ["收盘后用图纸算好精确股数、埋伏价与止损止盈线，直接填进券商条件单。", "盘中少看一眼分时，少犯十次多巴胺驱动的情绪错。"]}], "tool_callout": {"badge": "零代码落地 · 本地双舱火控工具", "text": "搭配本站每日刷新的【双舱气象码】，支持一键复制粘贴联动：自动刷新全盘红绿灯开关、左侧防守步长与右侧锁仓状态；填入预算与自选标的区间，1 秒生成 100 股取整手数、4:6 埋伏价、阶梯网格表与云端三件套点位。"}}, {"id": "left-cabin", "chapter": "02", "tag": "置顶 ② · 左侧低吸法则", "title": "告别一买就套：我的「左五右三」网格打法", "subtitle": "拒绝半山腰打光子弹，用 60 日区间尺与动态止盈越跌越从容", "read_time": "4 分钟精读", "accent": "emerald", "lead": "做左侧低吸最怕什么？不是买完又跌了，而是【在半山腰就把子弹打光】，真跌到黄金坑时只剩满仓干瞪眼。这套左侧 4 步法无需代码，套到你自己看好的核心宽基 ETF 或高股息稳健资产上就能直接用。", "diagram_id": "diagram-left", "sections": [{"heading": "铁律 1：选对土壤，从根源防归零", "points": ["✅ 允许做左侧：核心宽基 ETF（自带新陈代谢永不退市）、高股息稳健资产、基本面扎实的行业龙头。", "🚫 严禁左侧补仓：纯题材情绪妖股、ST / 退市风险股、成交冷清的僵尸小票（无业绩支撑，越补越深无底洞）。"]}, {"heading": "铁律 2：「左五右三」U 型控仓模型", "points": ["下跌寻底途中（左侧绿柱区），最多只动用左侧预算的 5 份资金，总仓位上限死死压在 ≤50%，绝不在半山腰打满仓。", "永远留出 ≥3 份压舱石现金（右侧红柱区），留给大盘真正企稳放量反转时再顺势加码。手里有现金，市场砸盘时你才不会慌。"]}, {"heading": "铁律 3：用「60 日区间尺」画 4:6 鱼脖子埋伏单", "points": ["公式：区间坐标 = (现价 − 60日最低价) ÷ (60日最高价 − 60日最低价) × 100%。", "只在 0%～15% 的深坑警戒区内挂埋伏单，高于 15% 一律管住手不追高。", "单笔计划资金按【4 成 : 6 成】拆成两档限价单：一档挂强承接支撑位（4 成防踏空），二档挂更深黄金坑（6 成大幅拉低均价），挂完关软件让价格自己跌下来成交。"]}, {"heading": "铁律 4：看大盘脸色切换「止盈节奏」", "points": ["弱势 / S1 防守期：启动「脉冲防守」（补仓步长×1.15 防接飞刀，止盈步长×0.90），每反弹一格就【全额高抛】落袋，不断磨低底仓成本。", "共振见底转强后：切换为【买二卖一】留半仓模式，一边做 T 降本，一边留足筹码吃后续主升浪。", "参考步长：低波稳健型（跌2.5%/涨2.5%+）、中波均衡型（跌3.0%/涨3.2%+）、高波弹性型（跌4.0%/涨4.5%+）。"]}], "tool_callout": {"badge": "避坑打卡", "text": "以前做网格或抄底时，最容易踩的两个坑：一是半山腰买成满仓，二是弱市反弹一格没舍得卖又坐过山车。把 S1 脉冲防守系数写死在规则里，就能专治这两种心态。"}}, {"id": "right-cabin", "chapter": "03", "tag": "置顶 ③ · 右侧趋势法则", "title": "熊市躲坑秘籍：4 槽等权分仓 + 云端三件套", "subtitle": "单笔最大伤害锁死在 1.75%，截断亏损、让利润奔跑", "read_time": "4 分钟精读", "accent": "crimson", "lead": "做趋势交易的人，十个里有九个亏在两件事：一是熊市管不住手，专吃假突破闷棍；二是赚 5% 慌着跑、亏 15% 舍不得割，硬把短线熬成长线股东。右侧体系的核心就八个字：截断亏损，让利润奔跑。", "diagram_id": "diagram-right", "sections": [{"heading": "第一关：生死总闸门（Bear / S1 强制 0% 锁仓）", "points": ["只要大盘处于 Bear 熊市或 S1 寻底天气，右侧舱直接亮红灯【0% 锁仓休眠】，图形再漂亮也只放观察池，严禁开新仓。", "这一条纪律就能直接躲掉全年 80% 以上的普跌大面；等非熊市 + S2/S3 转强再按规则顺风开火。"]}, {"heading": "第二关：心态不崩的底层数学——1.75% 铁律", "points": ["4 槽等权分仓：把右侧专用预算严格均分成 4 份（每槽上限 25%），分散在不同赛道，最多同时持 4 只。", "底层风控公式：单槽 25% × 硬止损 -7% = 1.75%！哪怕某笔看走眼触发止损，对右侧总资金的最大伤害死死锁在 1.75% 以内。亏得起才敢严格执行纪律，就算极端连损 3 笔总回撤也仅约 5%，抓住 1 笔 +20% 就能全数赚回。"]}, {"heading": "第三关：隔夜限价 + 券商云端三件套（30 秒设完解放双眼）", "points": ["🎯 买点红线（T+1 隔夜限价 ≤+3%）：盘后挂好次日限价单，次日高开超 +3% 说明盈亏比已坏，直接放弃绝不追高。", "🛑 下轨硬止损（-7%）：跌破买入价 7% 自动市价出局，绝不幻想、绝不补仓摊平。", "🛡️ 中轨保本开关（摸 +8%）：浮盈一触及 +8%，立刻把止损线上移至成本价附近，瞬间变身“最差不亏钱”的不败单。", "🔥 上轨止盈与时间换仓（+20% / 回撤 8% 移盈）：拿住趋势主升浪；若买入后 3～4 个交易日横盘滞涨（≤+0.5%），主动换仓绝不耗时间成本。"]}], "tool_callout": {"badge": "纪律自测 · 四条红线", "text": "对照四条铁律自检最容易破戒的一条：A. 熊市管不住手 ｜ B. 追高超 +3% ｜ C. 跌破 -7% 舍不得割 ｜ D. 赚一点就拿不住。成交后 30 秒把条件单交由券商服务器托管，彻底剔除盘中人性弱点。"}}]}};
+const FALLBACK_BUNDLE = {"latest": {"date_str": "2026-12-25", "run_time": "2026-12-25 16:40:00", "session_tag": "盘后定稿", "session_key": "close", "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "weather_code": "S1", "regime_code": "Bear", "est_amount": "5,567", "prev_est_amount": 0, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "散户在抖长钱在捡"}, "historyIndex": {"updated_at": "2026-12-25 16:40:00", "days": [{"date": "2026-12-25", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "散户在抖长钱在捡", "sessions": ["late", "close"]}]}, "daySeed": {"date_str": "2026-12-25", "latest_session": "close", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "left_buy_mult": "1.15", "left_sell_mult": "0.90", "left_max_pos": "50%", "right_max_pos": "0%", "est_amount": "5,567", "prev_est_amount": 0, "sessions": {"midday": null, "late": {"session_key": "late", "session_label": "尾盘快报", "run_time": "2026-12-25 15:37:15", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 预览 · 寻底防守", "weather_desc": "Bear 冰水熊市降级锁 · 仅观察不开新仓", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "32.0%", "median_chg": "-0.88%", "est_amount": "5,567", "vol_trend_note": "", "baton_mode": "8项实时预览", "baton1_lit": "0/2", "baton2_lit": "1/3", "baton3_lit": "0/3", "baton_total_lit": "1/8", "pb_val": "3.20x", "p60_val": "34.1%", "p250_val": "22.1%", "width_pct": "43.7%", "mcl_val": "-38.4", "trin_val": "1.17", "turn5": "4.6%", "macro_season": "🍂 秋季·滞胀承压", "macro_liq": "💧 宽货币托底(低利率)", "title": "三棒只亮1/8，熊市锁仓别手痒", "card_pulse": "红盘率32.0%，折算成交5567亿，三棒仅亮1/8，情绪未至冰点，地基与反转全未达标。", "card_action": "二号舱休眠锁，右侧不开新仓只观察；左侧网格按节奏分批，不抢反弹不追跌。", "body_takeaway": "指数全绿，核心池红盘率32.0%，中位涨幅-0.88%，成交5567亿。三棒只亮1/8，定价权C是唯一亮点，其余全未达标。熊市锁仓期，手痒是最大成本，等信号不猜底。"}, "close": {"session_key": "close", "session_label": "盘后定稿", "run_time": "2026-12-25 16:40:00", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 定稿 · 寻底防守", "weather_desc": "Bear 冰水熊市锁仓（双空共振防守）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "26%", "median_chg": "-1.57%", "est_amount": "5,567", "vol_trend_note": "", "etf_idx": "82.41", "baton_mode": "10项全量收盘体检", "baton1_lit": "1/4", "baton2_lit": "0/3", "baton3_lit": "0/3", "baton_total_lit": "1/10", "width_pct": "43.7%", "mcl_val": "-38.4", "trin_val": "1.19", "trin_diff": "-3.6%", "net_high": "-8.7%", "turn5": "4.6%", "basis_val": "-22.9%", "pb_val": "3.20x", "iv_val": "18.0%", "cvar_cap": "69%", "tail_risk": "-2.90%", "mom_tier": "0/4档", "mom_detail": "20日↓/60日↓/120日↓/250日↓", "grid_mode": "⚪ 震荡均衡巡航", "macro_season": "🍂 秋季·滞胀承压 (增长↓/通胀↑)", "macro_liq": "💧 宽货币托底(低利率)", "macro_warn": "⚠️估值实体背离(PB 3.20x vs PMI 49.4)", "margin_date": "2026-12-24", "margin_bal": "21,846亿", "margin_5d": "-0.9%", "margin_heat": "0.73x", "margin_state": "⚖️杠杆平稳", "ledger_line": "已结案:10笔(均-4.64%) | 持仓中:26笔(浮盈胜率50%/均+1.16%) | 待成交:17笔", "deltas": ["全池红盘率：56% → 26%（-30个百分点）", "三棒全量体检：4/10 → 1/10（-3项）", "中期宽度与趋势：宽度 47.5% → 43.7% | MCL -8.5 → -38.4", "动量与筹码反差：动量 1/4档 → 0/4档 | 宽基ETF加仓指 81.55 → 82.41（+0.86）"], "title": "散户在抖长钱在捡", "opening_hook": "今天盘面冷得挺直观，手里票飘绿的多。但翻到资金那页，这冷热差让复盘变得有点意思。", "sec1_plain": "二棒还掐在0，说明底下没到真正的极寒冰点，现在是半山腰往下滑。急吼吼抄底，大概率接的是下跌途中的筹码。", "sec2_divergence": "散户在抖，长线ETF的手却挺稳。滞胀底色下杠杆没慌，宽基加仓指逆势抬，这背离说明有人不急着等最低点。", "closing_mindset": "别让今天的绿盘替你决定仓位。关了软件去泡杯热的，等它自己把位置走清楚，比手痒乱动强。", "pinned_question": "今天这波下跌，你是想割还是想抄？", "v70_charts": {"comp_score": {"total": 40.8, "tag": "中性", "breadth": 28.5, "fund": 51.2, "val": 42.7}, "wf_acc5": 73.3, "gauges": {"turn5": 4.6, "nh60": -8.7, "fut_basis": -22.9, "insider_red": 31.0, "emo_r": 16.1, "sys_c": 52.1, "p20_pct": 31.0, "p250_pct": 16.0, "breadth": 43.7, "mcl": -38.4, "trin": 1.19, "trin_vol": 1.09, "spread": -3.6, "pb": 3.2, "iv": 18.0, "pcr300": 0.61}, "knn_adj": {"1": {"win_rate": 45.0, "median": 0.0, "q25": -1.1, "q75": 0.9}, "3": {"win_rate": 37.0, "median": -0.6, "q25": -2.1, "q75": 0.7}, "5": {"win_rate": 46.0, "median": -0.5, "q25": -2.6, "q75": 1.1}, "10": {"win_rate": 25.0, "median": -1.4, "q25": -4.2, "q75": 0.4}, "20": {"win_rate": 22.0, "median": -3.6, "q25": -5.6, "q75": -1.4}}, "etf_series": [{"date": "2026-12-11", "norm": 76.2}, {"date": "2026-12-12", "norm": 76.85}, {"date": "2026-12-15", "norm": 77.4}, {"date": "2026-12-16", "norm": 77.95}, {"date": "2026-12-17", "norm": 78.6}, {"date": "2026-12-18", "norm": 79.1}, {"date": "2026-12-19", "norm": 79.55}, {"date": "2026-12-22", "norm": 80.06}, {"date": "2026-12-23", "norm": 80.93}, {"date": "2026-12-24", "norm": 81.55}, {"date": "2026-12-25", "norm": 82.41}], "etf_total_yi": 5669.6, "industry_top4": [{"name": "计算机通信电子", "score": 10.0}, {"name": "交运航天装备", "score": 7.4}, {"name": "仪器仪表制造", "score": 6.8}, {"name": "油气开采", "score": 5.9}], "industry_bot4": [{"name": "非金属矿物", "score": -10.0}, {"name": "煤炭开采洗选", "score": -9.4}, {"name": "木材竹藤加工", "score": -7.8}, {"name": "黑色金属冶炼", "score": -6.5}], "ledger_summary": {"holding_cnt": 26, "hold_win_rate": 50.0, "hold_avg_ret": 1.16, "closed_cnt": 10, "win_rate": 10.0, "rr_ratio": 1.35, "avg_ret": -4.64}}}}}, "guides": {"version": "V69.5", "updated_at": "2026-12-25", "disclaimer": "内容为纯交易纪律与仓位数学框架分享，仅作个人量化复盘交流，不构成任何投资建议，市场有风险，决策需独立。", "articles": [{"id": "master-blueprint", "chapter": "01", "tag": "置顶 ① · 系统总纲", "title": "普通人怎么搭一套自己的双舱交易系统？", "subtitle": "先看天吃饭 → 再双舱物理隔离 → 最后机械挂单，把情绪锁进笼子", "read_time": "3 分钟精读", "accent": "gold", "lead": "在市场里待久了就会发现，真正能让人长期稳住心态的，不是预测明天涨跌的水晶球，而是一套写死在纸上、经得起震荡考验的【交易纪律与仓位图纸】。把反复打磨 60 多个版本的本地量化体系，拆成零代码也能直接照抄的三层闭环。", "diagram_id": "diagram-blueprint", "sections": [{"heading": "第一层：先看「天气开关」，决定今天出不出门", "points": ["根据大盘体制与【底部地基、短期冰点、右侧反转】三组客观指标，每天定调为 S1（寻底防守）/ S2（磨底试水）/ S3（右侧进攻）。", "天气不对（Bear 熊市或 S1），管住手就是赚，绝不拿真金白银去赌小概率逆势突破。"]}, {"heading": "第二层：资金物理隔离，严禁左右串台", "points": ["🕸️ 左侧低吸舱：专吃好资产恐慌错杀的均值回归，靠「左五右三」U 型控仓 + 60 日区间 4:6 鱼脖子埋伏单，越跌越从容。", "🛸 右侧趋势舱：专吃资金共振的主升浪，靠「熊市 0% 锁仓」+「4 槽等权分仓」+「券商云端三件套」，截断亏损、让利润奔跑。", "⚠️ 散户深度套牢的最大元凶，就是拿右侧追高的短线票去做左侧死扛补仓——两条线的资金与纪律必须彻底物理隔离。"]}, {"heading": "第三层：盘后冷静算账，盘中机械执行", "points": ["收盘后用图纸算好精确股数、埋伏价与止损止盈线，直接填进券商条件单。", "盘中少看一眼分时，少犯十次多巴胺驱动的情绪错。"]}], "tool_callout": {"badge": "零代码落地 · 本地双舱火控工具", "text": "搭配本站每日刷新的【双舱气象码】，支持一键复制粘贴联动：自动刷新全盘红绿灯开关、左侧防守步长与右侧锁仓状态；填入预算与自选标的区间，1 秒生成 100 股取整手数、4:6 埋伏价、阶梯网格表与云端三件套点位。"}}, {"id": "left-cabin", "chapter": "02", "tag": "置顶 ② · 左侧低吸法则", "title": "告别一买就套：我的「左五右三」网格打法", "subtitle": "拒绝半山腰打光子弹，用 60 日区间尺与动态止盈越跌越从容", "read_time": "4 分钟精读", "accent": "emerald", "lead": "做左侧低吸最怕什么？不是买完又跌了，而是【在半山腰就把子弹打光】，真跌到黄金坑时只剩满仓干瞪眼。这套左侧 4 步法无需代码，套到你自己看好的核心宽基 ETF 或高股息稳健资产上就能直接用。", "diagram_id": "diagram-left", "sections": [{"heading": "铁律 1：选对土壤，从根源防归零", "points": ["✅ 允许做左侧：核心宽基 ETF（自带新陈代谢永不退市）、高股息稳健资产、基本面扎实的行业龙头。", "🚫 严禁左侧补仓：纯题材情绪妖股、ST / 退市风险股、成交冷清的僵尸小票（无业绩支撑，越补越深无底洞）。"]}, {"heading": "铁律 2：「左五右三」U 型控仓模型", "points": ["下跌寻底途中（左侧绿柱区），最多只动用左侧预算的 5 份资金，总仓位上限死死压在 ≤50%，绝不在半山腰打满仓。", "永远留出 ≥3 份压舱石现金（右侧红柱区），留给大盘真正企稳放量反转时再顺势加码。手里有现金，市场砸盘时你才不会慌。"]}, {"heading": "铁律 3：用「60 日区间尺」画 4:6 鱼脖子埋伏单", "points": ["公式：区间坐标 = (现价 − 60日最低价) ÷ (60日最高价 − 60日最低价) × 100%。", "只在 0%～15% 的深坑警戒区内挂埋伏单，高于 15% 一律管住手不追高。", "单笔计划资金按【4 成 : 6 成】拆成两档限价单：一档挂强承接支撑位（4 成防踏空），二档挂更深黄金坑（6 成大幅拉低均价），挂完关软件让价格自己跌下来成交。"]}, {"heading": "铁律 4：看大盘脸色切换「止盈节奏」", "points": ["弱势 / S1 防守期：启动「脉冲防守」（补仓步长×1.15 防接飞刀，止盈步长×0.90），每反弹一格就【全额高抛】落袋，不断磨低底仓成本。", "共振见底转强后：切换为【买二卖一】留半仓模式，一边做 T 降本，一边留足筹码吃后续主升浪。", "参考步长：低波稳健型（跌2.5%/涨2.5%+）、中波均衡型（跌3.0%/涨3.2%+）、高波弹性型（跌4.0%/涨4.5%+）。"]}], "tool_callout": {"badge": "避坑打卡", "text": "以前做网格或抄底时，最容易踩的两个坑：一是半山腰买成满仓，二是弱市反弹一格没舍得卖又坐过山车。把 S1 脉冲防守系数写死在规则里，就能专治这两种心态。"}}, {"id": "right-cabin", "chapter": "03", "tag": "置顶 ③ · 右侧趋势法则", "title": "熊市躲坑秘籍：4 槽等权分仓 + 云端三件套", "subtitle": "单笔最大伤害锁死在 1.75%，截断亏损、让利润奔跑", "read_time": "4 分钟精读", "accent": "crimson", "lead": "做趋势交易的人，十个里有九个亏在两件事：一是熊市管不住手，专吃假突破闷棍；二是赚 5% 慌着跑、亏 15% 舍不得割，硬把短线熬成长线股东。右侧体系的核心就八个字：截断亏损，让利润奔跑。", "diagram_id": "diagram-right", "sections": [{"heading": "第一关：生死总闸门（Bear / S1 强制 0% 锁仓）", "points": ["只要大盘处于 Bear 熊市或 S1 寻底天气，右侧舱直接亮红灯【0% 锁仓休眠】，图形再漂亮也只放观察池，严禁开新仓。", "这一条纪律就能直接躲掉全年 80% 以上的普跌大面；等非熊市 + S2/S3 转强再按规则顺风开火。"]}, {"heading": "第二关：心态不崩的底层数学——1.75% 铁律", "points": ["4 槽等权分仓：把右侧专用预算严格均分成 4 份（每槽上限 25%），分散在不同赛道，最多同时持 4 只。", "底层风控公式：单槽 25% × 硬止损 -7% = 1.75%！哪怕某笔看走眼触发止损，对右侧总资金的最大伤害死死锁在 1.75% 以内。亏得起才敢严格执行纪律，就算极端连损 3 笔总回撤也仅约 5%，抓住 1 笔 +20% 就能全数赚回。"]}, {"heading": "第三关：隔夜限价 + 券商云端三件套（30 秒设完解放双眼）", "points": ["🎯 买点红线（T+1 隔夜限价 ≤+3%）：盘后挂好次日限价单，次日高开超 +3% 说明盈亏比已坏，直接放弃绝不追高。", "🛑 下轨硬止损（-7%）：跌破买入价 7% 自动市价出局，绝不幻想、绝不补仓摊平。", "🛡️ 中轨保本开关（摸 +8%）：浮盈一触及 +8%，立刻把止损线上移至成本价附近，瞬间变身“最差不亏钱”的不败单。", "🔥 上轨止盈与时间换仓（+20% / 回撤 8% 移盈）：拿住趋势主升浪；若买入后 3～4 个交易日横盘滞涨（≤+0.5%），主动换仓绝不耗时间成本。"]}], "tool_callout": {"badge": "纪律自测 · 四条红线", "text": "对照四条铁律自检最容易破戒的一条：A. 熊市管不住手 ｜ B. 追高超 +3% ｜ C. 跌破 -7% 舍不得割 ｜ D. 赚一点就拿不住。成交后 30 秒把条件单交由券商服务器托管，彻底剔除盘中人性弱点。"}}]}};
 
 const STATE = {
   latest: FALLBACK_BUNDLE.latest,
@@ -810,6 +935,256 @@ function getBestSessionKey(dayObj, preferred) {
     if (s[k]) return k;
   }
   return 'close';
+}
+
+
+function buildKnnSvg(knnAdj) {
+  const horizons = ['1', '3', '5', '10', '20'];
+  const labels = ['今日', 'T+1', 'T+3', 'T+5', 'T+10', 'T+20'];
+  const meds = [0], q75s = [0], q25s = [0], wins = [null];
+  horizons.forEach(h => {
+    const o = (knnAdj && knnAdj[h]) || {};
+    const m = Number(o.median || 0);
+    meds.push(m);
+    q75s.push(Math.max(m, Number(o.q75 !== undefined ? o.q75 : m)));
+    q25s.push(Math.min(m, Number(o.q25 !== undefined ? o.q25 : m)));
+    wins.push(Math.round(Number(o.win_rate !== undefined ? o.win_rate : 50)));
+  });
+  const allV = meds.concat(q75s, q25s);
+  const rawSpan = Math.max(...allV) - Math.min(...allV);
+  let yMin = Math.min(...allV) - Math.max(1.2, rawSpan * 0.22);
+  let yMax = Math.max(...allV) + Math.max(1.4, rawSpan * 0.26);
+  if (yMax - yMin < 4) { const mid = (yMax + yMin) / 2; yMin = mid - 2; yMax = mid + 2; }
+
+  const W = 480, H = 206, padL = 38, padR = 72, padT = 26, padB = 42;
+  const pw = W - padL - padR, ph = H - padT - padB;
+  const xy = (i, v) => [+(padL + (i / 5) * pw).toFixed(1), +(padT + ((yMax - v) / (yMax - yMin)) * ph).toFixed(1)];
+
+  const mPts = meds.map((v, i) => xy(i, v));
+  const uPts = q75s.map((v, i) => xy(i, v));
+  const dPts = q25s.map((v, i) => xy(i, v));
+  const y0 = xy(0, 0)[1];
+  const poly = pts => pts.map(p => p.join(',')).join(' ');
+  const fan = poly(uPts) + ' ' + poly(dPts.slice().reverse());
+
+  let segs = '';
+  for (let i = 0; i < mPts.length - 1; i++) {
+    const col = (meds[i + 1] - meds[i]) >= 0 ? '#DC2626' : '#059669';
+    segs += `<line x1="${mPts[i][0]}" y1="${mPts[i][1]}" x2="${mPts[i+1][0]}" y2="${mPts[i+1][1]}" stroke="${col}" stroke-width="2.4" stroke-dasharray="5,3"/>`;
+  }
+  let dots = '';
+  mPts.forEach((p, i) => {
+    const col = meds[i] >= 0 ? '#DC2626' : '#059669';
+    dots += `<circle cx="${p[0]}" cy="${p[1]}" r="${i === 0 ? 4.2 : 3.8}" fill="${i === 0 ? '#0E1B31' : '#fff'}" stroke="${i === 0 ? '#DFB772' : col}" stroke-width="2"/>`;
+    if (i > 0 && i < 5) {
+      dots += `<text x="${p[0]}" y="${p[1] - 9}" text-anchor="middle" font-size="10" font-weight="800" fill="${col}">${meds[i] >= 0 ? '+' : ''}${meds[i].toFixed(1)}%</text>`;
+    }
+    dots += `<text x="${p[0]}" y="${H - 22}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">${labels[i]}</text>`;
+    if (wins[i] !== null) {
+      const wc = wins[i] >= 50 ? '#DC2626' : '#059669';
+      dots += `<text x="${p[0]}" y="${H - 8}" text-anchor="middle" font-size="9.5" font-weight="700" fill="${wc}">看涨${wins[i]}%</text>`;
+    }
+  });
+
+  // Right-side T+20 labels with anti-overlap spacing
+  let [lyU, lyM, lyD] = [uPts[5][1], mPts[5][1], dPts[5][1]];
+  if (lyM - lyU < 13) { const m = (lyU + lyM) / 2; lyU = m - 6.5; lyM = m + 6.5; }
+  if (lyD - lyM < 13) lyD = lyM + 13;
+  const tx = mPts[5][0] + 8;
+  const endLbls = `
+    <circle cx="${uPts[5][0]}" cy="${uPts[5][1]}" r="2.8" fill="#EF4444"/>
+    <circle cx="${dPts[5][0]}" cy="${dPts[5][1]}" r="2.8" fill="#10B981"/>
+    <text x="${tx}" y="${lyU + 3}" font-size="9.8" font-weight="800" fill="#DC2626">乐观 ${q75s[5] >= 0 ? '+' : ''}${q75s[5].toFixed(1)}%</text>
+    <text x="${tx}" y="${lyM + 3}" font-size="9.8" font-weight="800" fill="${meds[5] >= 0 ? '#DC2626' : '#059669'}">中位 ${meds[5] >= 0 ? '+' : ''}${meds[5].toFixed(1)}%</text>
+    <text x="${tx}" y="${lyD + 3}" font-size="9.8" font-weight="800" fill="#059669">悲观 ${q25s[5] >= 0 ? '+' : ''}${q25s[5].toFixed(1)}%</text>
+  `;
+
+  return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    <text x="10" y="14" font-size="9.8" fill="#64748B" font-weight="600">基于历史最相似 15 个交易日反距离加权推演（今日基准=0%）</text>
+    <polygon points="${fan}" fill="#93C5FD" opacity="0.22"/>
+    <line x1="${padL}" y1="${y0}" x2="${W - padR}" y2="${y0}" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="${padL - 6}" y="${y0 + 3.5}" text-anchor="end" font-size="10" fill="#64748B">0%</text>
+    <polyline fill="none" stroke="#EF4444" stroke-width="1.3" stroke-dasharray="3,3" opacity="0.8" points="${poly(uPts)}"/>
+    <polyline fill="none" stroke="#10B981" stroke-width="1.3" stroke-dasharray="3,3" opacity="0.8" points="${poly(dPts)}"/>
+    ${segs}${dots}${endLbls}
+  </svg>`;
+}
+
+function buildEtfSvg(series) {
+  const W = 480, H = 206, padL = 38, padR = 20, padT = 22, padB = 26;
+  const pw = W - padL - padR, ph = H - padT - padB;
+  if (!series || !series.length) return '<div style="padding:36px;color:#94A3B8;font-size:12px;">暂无 ETF 份额历史序列</div>';
+  const vals = series.map(d => Number(d.norm || 0));
+  const refPts = vals.slice();
+  if (Math.min(...vals) <= 85) refPts.push(70);
+  const lo = Math.min(...refPts), hi = Math.max(...refPts);
+  const span = Math.max(hi - lo, 3.0);
+  const yMin = Math.max(0, lo - span * 0.25), yMax = Math.min(105, hi + span * 0.28);
+  const yOf = v => +(padT + ((yMax - v) / (yMax - yMin)) * ph).toFixed(1);
+  const pts = series.map((d, i) => [+(padL + (series.length > 1 ? i / (series.length - 1) : 0.5) * pw).toFixed(1), yOf(Number(d.norm))]);
+  const poly = pts.map(p => p.join(',')).join(' ');
+  const area = `${pts[0][0]},${H - padB} ${poly} ${pts[pts.length - 1][0]},${H - padB}`;
+  const last = pts[pts.length - 1];
+  const lastVal = vals[vals.length - 1];
+
+  let line70 = '';
+  if (yMin <= 70 && 70 <= yMax) {
+    const y70 = yOf(70);
+    line70 = `
+      <rect x="${padL}" y="${padT}" width="${pw}" height="${Math.max(1, y70 - padT)}" fill="#FEF2F2" opacity="0.55"/>
+      <line x1="${padL}" y1="${y70}" x2="${W - padR}" y2="${y70}" stroke="#DC2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+      <text x="${padL - 5}" y="${y70 + 3.5}" text-anchor="end" font-size="10" font-weight="800" fill="#DC2626">70</text>
+      <text x="${padL + 6}" y="${Math.max(padT + 12, y70 - 5)}" font-size="10" font-weight="700" fill="#DC2626">上轨 70 · 大资金大幅加仓区</text>
+    `;
+  }
+  return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="etfGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1E3A5F" stop-opacity="0.22"/><stop offset="100%" stop-color="#1E3A5F" stop-opacity="0.01"/></linearGradient></defs>
+    ${line70}
+    <text x="${padL - 5}" y="${padT + 6}" text-anchor="end" font-size="9.5" fill="#94A3B8">${yMax.toFixed(1)}</text>
+    <text x="${padL - 5}" y="${H - padB + 2}" text-anchor="end" font-size="9.5" fill="#94A3B8">${yMin.toFixed(1)}</text>
+    <polygon points="${area}" fill="url(#etfGrad)"/>
+    <polyline fill="none" stroke="#0E1B31" stroke-width="2.4" points="${poly}"/>
+    <circle cx="${last[0]}" cy="${last[1]}" r="4.8" fill="#DC2626" stroke="#fff" stroke-width="1.8"/>
+    <text x="${last[0] - 8}" y="${Math.max(padT + 12, last[1] - 8)}" text-anchor="end" font-size="12" font-weight="900" fill="#DC2626">${lastVal.toFixed(2)}</text>
+    <text x="${padL}" y="${H - 7}" font-size="10" fill="#64748B">${esc(series[0].date)}</text>
+    <text x="${W - padR}" y="${H - 7}" text-anchor="end" font-size="10" fill="#64748B">${esc(series[series.length - 1].date)}</text>
+  </svg>`;
+}
+
+function buildGaugeTile(name, valStr, num, minV, maxV, thresh, op, okFlag, hint) {
+  const span = Math.max(maxV - minV, 1e-6);
+  let zone = '';
+  if (op === 'le' && thresh != null) {
+    const p = Math.max(2, Math.min(98, ((thresh - minV) / span) * 100));
+    zone = `<div class="gtile-zone" style="left:0;width:${p.toFixed(1)}%"></div><div class="gtile-tick" style="left:${p.toFixed(1)}%"></div>`;
+  } else if (op === 'ge' && thresh != null) {
+    const p = Math.max(2, Math.min(98, ((thresh - minV) / span) * 100));
+    zone = `<div class="gtile-zone" style="left:${p.toFixed(1)}%;width:${(100 - p).toFixed(1)}%"></div><div class="gtile-tick" style="left:${p.toFixed(1)}%"></div>`;
+  } else if (op === 'range' && Array.isArray(thresh)) {
+    const l = Math.max(2, Math.min(96, ((thresh[0] - minV) / span) * 100));
+    const r = Math.max(4, Math.min(98, ((thresh[1] - minV) / span) * 100));
+    zone = `<div class="gtile-zone" style="left:${l.toFixed(1)}%;width:${Math.max(2, r - l).toFixed(1)}%"></div><div class="gtile-tick" style="left:${l.toFixed(1)}%"></div><div class="gtile-tick" style="left:${r.toFixed(1)}%"></div>`;
+  }
+  let dot = '';
+  if (num !== null && num !== undefined && !isNaN(num)) {
+    const pos = Math.max(3, Math.min(97, ((num - minV) / span) * 100));
+    const col = okFlag === true ? '#DC2626' : (okFlag === false ? '#059669' : '#475569');
+    dot = `<div class="gtile-dot" style="left:${pos.toFixed(1)}%;background:${col}"></div>`;
+  }
+  const st = okFlag === true ? '<span class="gst-ok">● 达标</span>' : (okFlag === false ? '<span class="gst-no">○ 未稳</span>' : '<span class="gst-ref">· 参考</span>');
+  return `<div class="gtile"><div class="gtile-top"><span class="gtile-nm">${esc(name)}</span><span class="gtile-val">${esc(valStr)}</span></div><div class="gtile-bar">${zone}${dot}</div><div class="gtile-bot"><span>${esc(hint)}</span>${st}</div></div>`;
+}
+
+function buildV3ChartsSection(s, dayObj) {
+  const c = s.v70_charts;
+  if (!c) return '';
+  const g = c.gauges || {};
+  const led = c.ledger_summary || {};
+  const top4 = c.industry_top4 || [];
+  const bot4 = c.industry_bot4 || [];
+
+  const s1Tiles = [
+    buildGaugeTile('高换手占比', `${Number(g.turn5 || 0).toFixed(1)}%`, g.turn5, 0, 25, 3.8, 'le', g.turn5 <= 3.8, '≤3.8% 浮筹洗净'),
+    buildGaugeTile('60日净新高', `${Number(g.nh60 || 0) >= 0 ? '+' : ''}${Number(g.nh60 || 0).toFixed(1)}%`, g.nh60, -40, 20, -8, 'ge', g.nh60 > -8, '>-8% 新低止血'),
+    buildGaugeTile('期指年化基差', g.fut_basis != null ? `${Number(g.fut_basis).toFixed(1)}%` : '未采集', g.fut_basis, -25, 5, -4.5, 'ge', g.fut_basis != null && g.fut_basis >= -4.5, '≥-4.5% 空头回补'),
+    buildGaugeTile('主力/股东派发', g.insider_red != null ? `${Number(g.insider_red).toFixed(0)}%` : '未采集', g.insider_red, 10, 85, 48, 'le', g.insider_red != null && g.insider_red <= 48, '≤48% 抛压衰竭')
+  ].join('');
+
+  const s2Tiles = [
+    buildGaugeTile('情绪60日水位', `${Number(g.emo_r || 0).toFixed(1)}%`, g.emo_r, 0, 100, 12, 'le', g.emo_r <= 12, '≤12% 冰点扳机'),
+    buildGaugeTile('定价权系统C', `${Number(g.sys_c || 0).toFixed(1)}`, g.sys_c, 0, 100, 16, 'le', g.sys_c <= 16, '≤16 港A共振探底'),
+    buildGaugeTile('均线分位 P20/年线', `P20 ${Number(g.p20_pct || 0).toFixed(0)}% · 年${Number(g.p250_pct || 0).toFixed(0)}%`, g.p20_pct, 0, 100, 28, 'le', g.p20_pct <= 28, 'P20≤28% 超卖区')
+  ].join('');
+
+  const s3Tiles = [
+    buildGaugeTile('量能市场宽度', `${Number(g.breadth || 0).toFixed(1)}%`, g.breadth, 15, 75, 45, 'ge', g.breadth >= 45, '≥45% 多头健康'),
+    buildGaugeTile('中期动能 MCL', `${Number(g.mcl || 0) >= 0 ? '+' : ''}${Number(g.mcl || 0).toFixed(1)}`, g.mcl, -150, 100, 0, 'ge', g.mcl > 0, '>0轴 转入多头'),
+    buildGaugeTile('阿姆士 TRIN', `额 ${Number(g.trin || 1).toFixed(2)} · 量 ${Number(g.trin_vol || 1).toFixed(2)}`, g.trin, 0.3, 1.8, [0.72, 1.15], 'range', g.trin <= 1.15 && Math.abs(g.spread || 0) < 12, `额差 ${Number(g.spread || 0) >= 0 ? '+' : ''}${Number(g.spread || 0).toFixed(1)}%`)
+  ].join('');
+
+  const indBars = (arr, isPos) => arr.map(it => {
+    const w = Math.min(100, Math.max(10, (Math.abs(it.score) / 10) * 100));
+    const col = isPos ? '#DC2626' : '#059669';
+    return `<div class="ind-bar-row"><span class="ind-bar-nm">${esc(it.name)}</span><div class="ind-bar-trk"><div class="ind-bar-fl" style="width:${w.toFixed(0)}%;background:${col}"></div></div><span class="ind-bar-sc" style="color:${col}">${it.score >= 0 ? '+' : ''}${Number(it.score).toFixed(1)}</span></div>`;
+  }).join('');
+
+  return `
+    <div class="charts-2col">
+      <div class="chart-card">
+        <div class="sec-hdr" style="margin-bottom:10px;">
+          <div class="sec-title" style="font-size:15.5px;"><span class="sec-num">图1</span>走势三路径历史推演</div>
+          <span class="sec-badge tnum">5日盲测准度 ${esc(c.wf_acc5 || '--')}%</span>
+        </div>
+        <div class="chart-svg-box">${buildKnnSvg(c.knn_adj)}</div>
+        <div class="chart-foot-note">
+          <span>综合体检 <strong>${esc((c.comp_score || {}).total || '--')}分 (${esc((c.comp_score || {}).tag || '')})</strong></span>
+          <span>历史统计示意，不代表未来点位</span>
+        </div>
+      </div>
+
+      <div class="chart-card">
+        <div class="sec-hdr" style="margin-bottom:10px;">
+          <div class="sec-title" style="font-size:15.5px;"><span class="sec-num">图2</span>19只宽基 ETF 份额归一化</div>
+          <span class="sec-badge tnum" style="color:var(--red-600);">当前 ${esc(s.etf_idx || '--')}</span>
+        </div>
+        <div class="chart-svg-box">${buildEtfSvg(c.etf_series)}</div>
+        <div class="chart-foot-note">
+          <span>总份额 <strong>${esc(c.etf_total_yi || '--')} 亿份</strong>（滞后1日）</span>
+          <span>≥70 为大资金大幅加仓区</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-hdr">
+        <div class="sec-title"><span class="sec-num">图3</span>三维量化体检刻度尺矩阵（浅红=达标区间 · 圆点=今日落位）</div>
+        <span class="sec-badge tnum">等权PB ${Number(g.pb || 0).toFixed(2)}x · IV ${Number(g.iv || 0).toFixed(1)}%${g.pcr300 != null ? ' · PCR ' + Number(g.pcr300).toFixed(2) : ''}</span>
+      </div>
+      <div class="gauge-groups">
+        <div>
+          <div class="gauge-grp-hdr"><span>一棒 · 中期先行地基</span><span class="tnum">达标 ${esc(s.baton1_lit || '--')}</span></div>
+          <div class="gauge-grid-4">${s1Tiles}</div>
+        </div>
+        <div>
+          <div class="gauge-grp-hdr"><span>二棒 · 短期极值扳机</span><span class="tnum">达标 ${esc(s.baton2_lit || '--')}</span></div>
+          <div class="gauge-grid-3">${s2Tiles}</div>
+        </div>
+        <div>
+          <div class="gauge-grp-hdr"><span>三棒 · 右侧反转确认</span><span class="tnum">达标 ${esc(s.baton3_lit || '--')}</span></div>
+          <div class="gauge-grid-3">${s3Tiles}</div>
+        </div>
+      </div>
+    </div>
+
+    ${(top4.length || bot4.length) ? `
+    <div class="card">
+      <div class="sec-hdr">
+        <div class="sec-title"><span class="sec-num">图4</span>统计局行业四维景气红黑榜</div>
+        <span class="sec-badge">利润 / 工增 / PPI / 投资</span>
+      </div>
+      <div class="ind-dual-grid">
+        <div class="ind-box"><div class="ind-box-hd" style="color:var(--red-600);">🔥 高景气领跑 Top 4</div>${indBars(top4, true)}</div>
+        <div class="ind-box"><div class="ind-box-hd" style="color:var(--green-600);">🧊 景气承压 Bottom 4</div>${indBars(bot4, false)}</div>
+      </div>
+    </div>` : ''}
+
+    ${(led.holding_cnt || led.closed_cnt) ? `
+    <div class="card">
+      <div class="sec-hdr">
+        <div class="sec-title"><span class="sec-num">图5</span>右侧算法模拟追踪基准（已脱敏）</div>
+        <span class="sec-badge">等权无限子弹 · 扣0.15%摩擦</span>
+      </div>
+      <div class="bench-grid">
+        <div class="bench-box"><div class="bench-lbl">追踪持仓</div><div class="bench-val">${esc(led.holding_cnt || 0)}笔</div><div class="bench-sub">浮盈胜率 ${Number(led.hold_win_rate || 0).toFixed(0)}%</div></div>
+        <div class="bench-box"><div class="bench-lbl">持仓均浮盈</div><div class="bench-val" style="color:${Number(led.hold_avg_ret || 0) >= 0 ? 'var(--red-600)' : 'var(--green-600)'}">${Number(led.hold_avg_ret || 0) >= 0 ? '+' : ''}${Number(led.hold_avg_ret || 0).toFixed(2)}%</div><div class="bench-sub">趋势奔跑中</div></div>
+        <div class="bench-box"><div class="bench-lbl">累计结案</div><div class="bench-val">${esc(led.closed_cnt || 0)}笔</div><div class="bench-sub">破位快损 / 移盈</div></div>
+        <div class="bench-box"><div class="bench-lbl">历史盈亏比</div><div class="bench-val">${Number(led.rr_ratio || 0).toFixed(2)}x</div><div class="bench-sub">截断亏损 · 放开利润</div></div>
+      </div>
+      <div style="font-size:12px;color:var(--ink-500);line-height:1.55;">
+        💡 基准说明：本模块仅按等权模拟口径自动统计历史策略盈亏比与纪律有效性，标的已彻底脱敏，非实盘持仓亦不构成任何跟单建议。
+      </div>
+    </div>` : ''}
+  `;
 }
 
 function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
@@ -983,6 +1358,10 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
             </div>
           </div>
         </div>
+        ${indices.length ? `<div class="hero-idx-strip">${indices.map(idx => {
+          const isUp = !String(idx.chg || '').startsWith('-');
+          return `<div class="hidx-cell"><div class="hidx-nm">${esc(idx.name)}</div><div class="hidx-row"><span class="hidx-val tnum">${esc(idx.val)}</span><span class="hidx-chg tnum ${isUp ? 'up' : 'down'}">${esc(idx.chg)}</span></div></div>`;
+        }).join('')}</div>` : ''}
       </div>
       <div class="token-dock">
         <div class="token-label">
@@ -1005,7 +1384,7 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
       <div class="stepper">${stepperHtml}</div>
     </div>
 
-    ${idxHtml ? `<div class="indices-grid">${idxHtml}</div>` : ''}
+    
 
     <div class="card">
       <div class="sec-hdr">
@@ -1055,6 +1434,7 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
       <div class="meta-pills">${metaPills.join('')}</div>
     </div>
 
+    ${buildV3ChartsSection(s, dayObj)}
     ${reviewHtml}
   `;
 }
