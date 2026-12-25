@@ -166,7 +166,7 @@
     border: 1px solid rgba(201, 154, 78, 0.28);
     margin-bottom: 18px;
     display: grid;
-    grid-template-columns: 1.25fr 1fr;
+    grid-template-columns: 1.34fr 0.96fr;
     gap: 24px;
     align-items: center;
   }
@@ -203,7 +203,7 @@
   }
   .lock-chip.locked { background: rgba(220, 38, 38, 0.22); color: #FCA5A5; border: 1px solid rgba(248, 113, 113, 0.4); }
   .lock-chip.open { background: rgba(16, 185, 129, 0.22); color: #6EE7B7; border: 1px solid rgba(52, 211, 153, 0.4); }
-  .hero-title { font-size: 21px; font-weight: 800; line-height: 1.3; margin-bottom: 6px; }
+  .hero-title { font-size: 19px; font-weight: 800; line-height: 1.35; margin-bottom: 6px; text-wrap: balance; }
   .hero-sub { font-size: 13px; color: #94A3B8; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
   .hero-learn-link {
     color: var(--gold-400);
@@ -235,7 +235,7 @@
     margin-bottom: 10px;
   }
   .token-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
-  .token-params { font-size: 12px; color: #94A3B8; }
+  .token-params { font-size: 11.5px; color: #94A3B8; }
   .btn-gold {
     background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
     color: var(--navy-950);
@@ -370,6 +370,9 @@
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
   .kpi-lbl { font-size: 12px; color: var(--ink-500); font-weight: 600; }
   .kpi-val { font-size: 22px; font-weight: 800; margin: 4px 0 4px; color: var(--ink-900); }
@@ -401,7 +404,7 @@
   }
   .mpill.warn { background: var(--amber-50); border-color: var(--amber-200); color: #92400E; }
 
-  /* DeepSeek Editorial Review */
+  /* Editorial Market Review */
   .review-headline { font-size: 19px; font-weight: 800; color: var(--ink-900); margin-bottom: 8px; }
   .review-hook {
     font-size: 14.5px;
@@ -414,13 +417,17 @@
   }
   .delta-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 16px; }
   .delta-pill {
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 600;
     background: var(--surface-subtle);
     border: 1px solid var(--border);
     border-radius: 9px;
     padding: 8px 12px;
     color: var(--ink-700);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1.45;
   }
   .review-blocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
   .rblock {
@@ -431,6 +438,26 @@
   }
   .rblock h4 { font-size: 13.5px; font-weight: 800; color: var(--navy-900); margin-bottom: 6px; }
   .rblock p { font-size: 13.5px; color: var(--ink-700); line-height: 1.65; }
+  .rblock-disc { display: grid; gap: 7px; font-size: 13px; color: var(--ink-700); line-height: 1.55; }
+  .rblock-row { display: flex; align-items: baseline; gap: 6px; }
+  .rtag {
+    flex-shrink: 0;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 1px 6px;
+    border-radius: 5px;
+  }
+  .rtag.right-lock { background: var(--red-50); color: var(--red-600); border: 1px solid var(--red-200); }
+  .rtag.right-open { background: var(--green-50); color: var(--green-600); border: 1px solid var(--green-200); }
+  .rtag.left-tag { background: #EEF2FF; color: #3730A3; border: 1px solid #C7D2FE; }
+  .ledger-foot {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border-strong);
+    font-size: 11.8px;
+    color: var(--ink-500);
+    line-height: 1.5;
+  }
   .mindset-bar {
     background: var(--navy-900);
     color: #E2E8F0;
@@ -666,7 +693,7 @@
 </footer>
 
 <script>
-const FALLBACK_BUNDLE = {"latest": {"date_str": "2026-12-25", "run_time": "2026-12-25 16:40:00", "session_tag": "盘后定稿", "session_key": "close", "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "weather_code": "S1", "regime_code": "Bear", "est_amount": "5,567", "prev_est_amount": 0, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "12.25复盘｜散户在抖长钱在捡"}, "historyIndex": {"updated_at": "2026-12-25 16:40:00", "days": [{"date": "2026-12-25", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "12.25复盘｜散户在抖长钱在捡", "sessions": ["late", "close"]}]}, "daySeed": {"date_str": "2026-12-25", "latest_session": "close", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "left_buy_mult": "1.15", "left_sell_mult": "0.90", "left_max_pos": "50%", "right_max_pos": "0%", "est_amount": "5,567", "prev_est_amount": 0, "sessions": {"midday": null, "late": {"session_key": "late", "session_label": "尾盘快报", "run_time": "2026-12-25 15:37:15", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 预览 · 寻底防守", "weather_desc": "S1 预览 · Bear熊市降级锁（仅观察不开新仓）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "32.0%", "median_chg": "-0.88%", "est_amount": "5,567", "vol_trend_note": "", "baton_mode": "8项实时预览", "baton1_lit": "0/2", "baton2_lit": "1/3", "baton3_lit": "0/3", "baton_total_lit": "1/8", "baton_details": ["一棒地基(0/2)：高换手>5% 4.6%[未达标] | 60日净新高 -8.7%[未达标]", "二棒极值(1/3)：情绪60水位 30.3%[未达标] | 定价权C 9.8[已达标] | P20分位 39.5%[未达标]", "三棒反转(0/3)：量能宽度 43.7%[未达标] | 中期MCL -38.4[未达标] | TRIN 1.17[未达标]"], "pb_val": "3.20x", "p60_val": "34.1%", "p250_val": "22.1%", "macro_season": "🍂 秋季·滞胀承压", "macro_liq": "💧 宽货币托底(低利率)", "ai_engine": "DeepSeek-Flash (官方API)", "title": "三棒只亮1/8，熊市锁仓别手痒", "card_pulse": "红盘率32.0%，折算成交5567亿，三棒仅亮1/8，情绪未至冰点，地基与反转全未达标。", "card_action": "二号舱休眠锁，右侧不开新仓只观察；左侧网格按节奏分批，不抢反弹不追跌。", "body_takeaway": "指数全绿，核心池红盘率32.0%，中位涨幅-0.88%，成交5567亿。三棒只亮1/8，定价权C是唯一亮点，其余全未达标。熊市锁仓期，手痒是最大成本，等信号不猜底。"}, "close": {"session_key": "close", "session_label": "盘后定稿", "run_time": "2026-12-25 16:40:00", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 定稿 · 寻底防守", "weather_desc": "S1 盘后定稿 · Bear冰水熊市锁仓（双空共振防守）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "26%", "median_chg": "-1.57%", "est_amount": "5,567", "vol_trend_note": "", "etf_idx": "82.41", "baton_mode": "10项全量收盘体检", "baton1_lit": "1/4", "baton2_lit": "0/3", "baton3_lit": "0/3", "baton_total_lit": "1/10", "width_pct": "43.7%", "mcl_val": "-38.4", "trin_val": "1.19", "trin_diff": "-3.6%", "net_high": "-8.7%", "turn5": "4.6%", "basis_val": "-22.9%", "pb_val": "3.20x", "iv_val": "18.0%", "cvar_cap": "69%", "tail_risk": "-2.90%", "mom_tier": "0/4档", "mom_detail": "20日↓/60日↓/120日↓/250日↓", "grid_mode": "⚪ 震荡均衡巡航", "macro_season": "🍂 秋季·滞胀承压 (增长↓/通胀↑)", "macro_liq": "💧 宽货币托底(低利率)", "macro_warn": "⚠️估值实体背离(PB 3.20x vs PMI 49.4)", "margin_date": "2026-12-24", "margin_bal": "21,846亿", "margin_5d": "-0.9%", "margin_heat": "0.73x", "margin_state": "⚖️杠杆平稳", "ledger_line": "已结案:10笔(均-4.64%) | 持仓中:26笔(浮盈胜率50%/均+1.16%) | 待成交:17笔", "deltas": ["全池红盘率：56% → 26%（-30个百分点）", "三棒全量体检：4/10 → 1/10（-3项）", "中期宽度与趋势：宽度 47.5% → 43.7% | MCL -8.5 → -38.4", "动量与筹码反差：动量 1/4档 → 0/4档 | 宽基ETF加仓指 81.55 → 82.41（+0.86）"], "ai_engine": "DeepSeek-V4-Pro (Low Think)", "title": "12.25复盘｜散户在抖长钱在捡", "opening_hook": "今天盘面冷得挺直观，手里票飘绿的多。但翻到资金那页，这冷热差让复盘变得有点意思。", "sec1_plain": "二棒还掐在0，说明底下没到真正的极寒冰点，现在是半山腰往下滑。急吼吼抄底，大概率接的是下跌途中的筹码。", "sec2_divergence": "散户在抖，长线ETF的手却挺稳。滞胀底色下杠杆没慌，宽基加仓指逆势抬，这背离说明有人不急着等最低点。", "closing_mindset": "别让今天的绿盘替你决定仓位。关了软件去泡杯热的，等它自己把位置走清楚，比手痒乱动强。", "pinned_question": "今天这波下跌，你是想割还是想抄？"}}}, "guides": {"version": "V69.5", "updated_at": "2026-12-25", "disclaimer": "内容为纯交易纪律与仓位数学框架分享，仅作个人量化复盘交流，不构成任何投资建议，市场有风险，决策需独立。", "articles": [{"id": "master-blueprint", "chapter": "01", "tag": "置顶 ① · 系统总纲", "title": "普通人怎么搭一套自己的双舱交易系统？", "subtitle": "先看天吃饭 → 再双舱物理隔离 → 最后机械挂单，把情绪锁进笼子", "read_time": "3 分钟精读", "accent": "gold", "lead": "在市场里待久了就会发现，真正能让人长期稳住心态的，不是预测明天涨跌的水晶球，而是一套写死在纸上、经得起震荡考验的【交易纪律与仓位图纸】。把反复打磨 60 多个版本的本地量化体系，拆成零代码也能直接照抄的三层闭环。", "diagram_id": "diagram-blueprint", "sections": [{"heading": "第一层：先看「天气开关」，决定今天出不出门", "points": ["根据大盘体制与【底部地基、短期冰点、右侧反转】三组客观指标，每天定调为 S1（寻底防守）/ S2（磨底试水）/ S3（右侧进攻）。", "天气不对（Bear 熊市或 S1），管住手就是赚，绝不拿真金白银去赌小概率逆势突破。"]}, {"heading": "第二层：资金物理隔离，严禁左右串台", "points": ["🕸️ 左侧低吸舱：专吃好资产恐慌错杀的均值回归，靠「左五右三」U 型控仓 + 60 日区间 4:6 鱼脖子埋伏单，越跌越从容。", "🛸 右侧趋势舱：专吃资金共振的主升浪，靠「熊市 0% 锁仓」+「4 槽等权分仓」+「券商云端三件套」，截断亏损、让利润奔跑。", "⚠️ 散户深度套牢的最大元凶，就是拿右侧追高的短线票去做左侧死扛补仓——两条线的资金与纪律必须彻底物理隔离。"]}, {"heading": "第三层：盘后冷静算账，盘中机械执行", "points": ["收盘后用图纸算好精确股数、埋伏价与止损止盈线，直接填进券商条件单。", "盘中少看一眼分时，少犯十次多巴胺驱动的情绪错。"]}], "tool_callout": {"badge": "零代码落地 · 本地双舱火控工具", "text": "搭配本站每日刷新的【双舱气象码】，支持一键复制粘贴联动：自动刷新全盘红绿灯开关、左侧防守步长与右侧锁仓状态；填入预算与自选标的区间，1 秒生成 100 股取整手数、4:6 埋伏价、阶梯网格表与云端三件套点位。"}}, {"id": "left-cabin", "chapter": "02", "tag": "置顶 ② · 左侧低吸法则", "title": "告别一买就套：我的「左五右三」网格打法", "subtitle": "拒绝半山腰打光子弹，用 60 日区间尺与动态止盈越跌越从容", "read_time": "4 分钟精读", "accent": "emerald", "lead": "做左侧低吸最怕什么？不是买完又跌了，而是【在半山腰就把子弹打光】，真跌到黄金坑时只剩满仓干瞪眼。这套左侧 4 步法无需代码，套到你自己看好的核心宽基 ETF 或高股息稳健资产上就能直接用。", "diagram_id": "diagram-left", "sections": [{"heading": "铁律 1：选对土壤，从根源防归零", "points": ["✅ 允许做左侧：核心宽基 ETF（自带新陈代谢永不退市）、高股息稳健资产、基本面扎实的行业龙头。", "🚫 严禁左侧补仓：纯题材情绪妖股、ST / 退市风险股、成交冷清的僵尸小票（无业绩支撑，越补越深无底洞）。"]}, {"heading": "铁律 2：「左五右三」U 型控仓模型", "points": ["下跌寻底途中（左侧绿柱区），最多只动用左侧预算的 5 份资金，总仓位上限死死压在 ≤50%，绝不在半山腰打满仓。", "永远留出 ≥3 份压舱石现金（右侧红柱区），留给大盘真正企稳放量反转时再顺势加码。手里有现金，市场砸盘时你才不会慌。"]}, {"heading": "铁律 3：用「60 日区间尺」画 4:6 鱼脖子埋伏单", "points": ["公式：区间坐标 = (现价 − 60日最低价) ÷ (60日最高价 − 60日最低价) × 100%。", "只在 0%～15% 的深坑警戒区内挂埋伏单，高于 15% 一律管住手不追高。", "单笔计划资金按【4 成 : 6 成】拆成两档限价单：一档挂强承接支撑位（4 成防踏空），二档挂更深黄金坑（6 成大幅拉低均价），挂完关软件让价格自己跌下来成交。"]}, {"heading": "铁律 4：看大盘脸色切换「止盈节奏」", "points": ["弱势 / S1 防守期：启动「脉冲防守」（补仓步长×1.15 防接飞刀，止盈步长×0.90），每反弹一格就【全额高抛】落袋，不断磨低底仓成本。", "共振见底转强后：切换为【买二卖一】留半仓模式，一边做 T 降本，一边留足筹码吃后续主升浪。", "参考步长：低波稳健型（跌2.5%/涨2.5%+）、中波均衡型（跌3.0%/涨3.2%+）、高波弹性型（跌4.0%/涨4.5%+）。"]}], "tool_callout": {"badge": "避坑打卡", "text": "以前做网格或抄底时，最容易踩的两个坑：一是半山腰买成满仓，二是弱市反弹一格没舍得卖又坐过山车。把 S1 脉冲防守系数写死在规则里，就能专治这两种心态。"}}, {"id": "right-cabin", "chapter": "03", "tag": "置顶 ③ · 右侧趋势法则", "title": "熊市躲坑秘籍：4 槽等权分仓 + 云端三件套", "subtitle": "单笔最大伤害锁死在 1.75%，截断亏损、让利润奔跑", "read_time": "4 分钟精读", "accent": "crimson", "lead": "做趋势交易的人，十个里有九个亏在两件事：一是熊市管不住手，专吃假突破闷棍；二是赚 5% 慌着跑、亏 15% 舍不得割，硬把短线熬成长线股东。右侧体系的核心就八个字：截断亏损，让利润奔跑。", "diagram_id": "diagram-right", "sections": [{"heading": "第一关：生死总闸门（Bear / S1 强制 0% 锁仓）", "points": ["只要大盘处于 Bear 熊市或 S1 寻底天气，右侧舱直接亮红灯【0% 锁仓休眠】，图形再漂亮也只放观察池，严禁开新仓。", "这一条纪律就能直接躲掉全年 80% 以上的普跌大面；等非熊市 + S2/S3 转强再按规则顺风开火。"]}, {"heading": "第二关：心态不崩的底层数学——1.75% 铁律", "points": ["4 槽等权分仓：把右侧专用预算严格均分成 4 份（每槽上限 25%），分散在不同赛道，最多同时持 4 只。", "底层风控公式：单槽 25% × 硬止损 -7% = 1.75%！哪怕某笔看走眼触发止损，对右侧总资金的最大伤害死死锁在 1.75% 以内。亏得起才敢严格执行纪律，就算极端连损 3 笔总回撤也仅约 5%，抓住 1 笔 +20% 就能全数赚回。"]}, {"heading": "第三关：隔夜限价 + 券商云端三件套（30 秒设完解放双眼）", "points": ["🎯 买点红线（T+1 隔夜限价 ≤+3%）：盘后挂好次日限价单，次日高开超 +3% 说明盈亏比已坏，直接放弃绝不追高。", "🛑 下轨硬止损（-7%）：跌破买入价 7% 自动市价出局，绝不幻想、绝不补仓摊平。", "🛡️ 中轨保本开关（摸 +8%）：浮盈一触及 +8%，立刻把止损线上移至成本价附近，瞬间变身“最差不亏钱”的不败单。", "🔥 上轨止盈与时间换仓（+20% / 回撤 8% 移盈）：拿住趋势主升浪；若买入后 3～4 个交易日横盘滞涨（≤+0.5%），主动换仓绝不耗时间成本。"]}], "tool_callout": {"badge": "纪律自测 · 四条红线", "text": "对照四条铁律自检最容易破戒的一条：A. 熊市管不住手 ｜ B. 追高超 +3% ｜ C. 跌破 -7% 舍不得割 ｜ D. 赚一点就拿不住。成交后 30 秒把条件单交由券商服务器托管，彻底剔除盘中人性弱点。"}}]}};
+const FALLBACK_BUNDLE = {"latest": {"date_str": "2026-12-25", "run_time": "2026-12-25 16:40:00", "session_tag": "盘后定稿", "session_key": "close", "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "weather_code": "S1", "regime_code": "Bear", "est_amount": "5,567", "prev_est_amount": 0, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "12.25复盘｜散户在抖长钱在捡"}, "historyIndex": {"updated_at": "2026-12-25 16:40:00", "days": [{"date": "2026-12-25", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "red_ratio": "26%", "median_chg": "-1.57%", "baton_total_lit": "1/10", "etf_idx": "82.41", "title": "12.25复盘｜散户在抖长钱在捡", "sessions": ["late", "close"]}]}, "daySeed": {"date_str": "2026-12-25", "latest_session": "close", "weather_code": "S1", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "left_buy_mult": "1.15", "left_sell_mult": "0.90", "left_max_pos": "50%", "right_max_pos": "0%", "est_amount": "5,567", "prev_est_amount": 0, "sessions": {"midday": null, "late": {"session_key": "late", "session_label": "尾盘快报", "run_time": "2026-12-25 15:37:15", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 预览 · 寻底防守", "weather_desc": "S1 预览 · Bear熊市降级锁（仅观察不开新仓）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "32.0%", "median_chg": "-0.88%", "est_amount": "5,567", "vol_trend_note": "", "baton_mode": "8项实时预览", "baton1_lit": "0/2", "baton2_lit": "1/3", "baton3_lit": "0/3", "baton_total_lit": "1/8", "baton_details": ["一棒地基(0/2)：高换手>5% 4.6%[未达标] | 60日净新高 -8.7%[未达标]", "二棒极值(1/3)：情绪60水位 30.3%[未达标] | 定价权C 9.8[已达标] | P20分位 39.5%[未达标]", "三棒反转(0/3)：量能宽度 43.7%[未达标] | 中期MCL -38.4[未达标] | TRIN 1.17[未达标]"], "pb_val": "3.20x", "p60_val": "34.1%", "p250_val": "22.1%", "macro_season": "🍂 秋季·滞胀承压", "macro_liq": "💧 宽货币托底(低利率)", "title": "三棒只亮1/8，熊市锁仓别手痒", "card_pulse": "红盘率32.0%，折算成交5567亿，三棒仅亮1/8，情绪未至冰点，地基与反转全未达标。", "card_action": "二号舱休眠锁，右侧不开新仓只观察；左侧网格按节奏分批，不抢反弹不追跌。", "body_takeaway": "指数全绿，核心池红盘率32.0%，中位涨幅-0.88%，成交5567亿。三棒只亮1/8，定价权C是唯一亮点，其余全未达标。熊市锁仓期，手痒是最大成本，等信号不猜底。"}, "close": {"session_key": "close", "session_label": "盘后定稿", "run_time": "2026-12-25 16:40:00", "pool_size": "885", "weather_code": "S1", "weather_short": "S1 定稿 · 寻底防守", "weather_desc": "S1 盘后定稿 · Bear冰水熊市锁仓（双空共振防守）", "regime_code": "Bear", "is_locked": true, "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%", "indices": [{"name": "上证指数", "val": "3557.74", "chg": "-0.72%"}, {"name": "深证成指", "val": "10310.05", "chg": "-1.60%"}, {"name": "创业板指", "val": "2189.33", "chg": "-2.18%"}, {"name": "沪深300", "val": "3902.84", "chg": "-0.68%"}], "red_ratio": "26%", "median_chg": "-1.57%", "est_amount": "5,567", "vol_trend_note": "", "etf_idx": "82.41", "baton_mode": "10项全量收盘体检", "baton1_lit": "1/4", "baton2_lit": "0/3", "baton3_lit": "0/3", "baton_total_lit": "1/10", "width_pct": "43.7%", "mcl_val": "-38.4", "trin_val": "1.19", "trin_diff": "-3.6%", "net_high": "-8.7%", "turn5": "4.6%", "basis_val": "-22.9%", "pb_val": "3.20x", "iv_val": "18.0%", "cvar_cap": "69%", "tail_risk": "-2.90%", "mom_tier": "0/4档", "mom_detail": "20日↓/60日↓/120日↓/250日↓", "grid_mode": "⚪ 震荡均衡巡航", "macro_season": "🍂 秋季·滞胀承压 (增长↓/通胀↑)", "macro_liq": "💧 宽货币托底(低利率)", "macro_warn": "⚠️估值实体背离(PB 3.20x vs PMI 49.4)", "margin_date": "2026-12-24", "margin_bal": "21,846亿", "margin_5d": "-0.9%", "margin_heat": "0.73x", "margin_state": "⚖️杠杆平稳", "ledger_line": "已结案:10笔(均-4.64%) | 持仓中:26笔(浮盈胜率50%/均+1.16%) | 待成交:17笔", "deltas": ["全池红盘率：56% → 26%（-30个百分点）", "三棒全量体检：4/10 → 1/10（-3项）", "中期宽度与趋势：宽度 47.5% → 43.7% | MCL -8.5 → -38.4", "动量与筹码反差：动量 1/4档 → 0/4档 | 宽基ETF加仓指 81.55 → 82.41（+0.86）"], "title": "12.25复盘｜散户在抖长钱在捡", "opening_hook": "今天盘面冷得挺直观，手里票飘绿的多。但翻到资金那页，这冷热差让复盘变得有点意思。", "sec1_plain": "二棒还掐在0，说明底下没到真正的极寒冰点，现在是半山腰往下滑。急吼吼抄底，大概率接的是下跌途中的筹码。", "sec2_divergence": "散户在抖，长线ETF的手却挺稳。滞胀底色下杠杆没慌，宽基加仓指逆势抬，这背离说明有人不急着等最低点。", "closing_mindset": "别让今天的绿盘替你决定仓位。关了软件去泡杯热的，等它自己把位置走清楚，比手痒乱动强。", "pinned_question": "今天这波下跌，你是想割还是想抄？"}}}, "guides": {"version": "V69.5", "updated_at": "2026-12-25", "disclaimer": "内容为纯交易纪律与仓位数学框架分享，仅作个人量化复盘交流，不构成任何投资建议，市场有风险，决策需独立。", "articles": [{"id": "master-blueprint", "chapter": "01", "tag": "置顶 ① · 系统总纲", "title": "普通人怎么搭一套自己的双舱交易系统？", "subtitle": "先看天吃饭 → 再双舱物理隔离 → 最后机械挂单，把情绪锁进笼子", "read_time": "3 分钟精读", "accent": "gold", "lead": "在市场里待久了就会发现，真正能让人长期稳住心态的，不是预测明天涨跌的水晶球，而是一套写死在纸上、经得起震荡考验的【交易纪律与仓位图纸】。把反复打磨 60 多个版本的本地量化体系，拆成零代码也能直接照抄的三层闭环。", "diagram_id": "diagram-blueprint", "sections": [{"heading": "第一层：先看「天气开关」，决定今天出不出门", "points": ["根据大盘体制与【底部地基、短期冰点、右侧反转】三组客观指标，每天定调为 S1（寻底防守）/ S2（磨底试水）/ S3（右侧进攻）。", "天气不对（Bear 熊市或 S1），管住手就是赚，绝不拿真金白银去赌小概率逆势突破。"]}, {"heading": "第二层：资金物理隔离，严禁左右串台", "points": ["🕸️ 左侧低吸舱：专吃好资产恐慌错杀的均值回归，靠「左五右三」U 型控仓 + 60 日区间 4:6 鱼脖子埋伏单，越跌越从容。", "🛸 右侧趋势舱：专吃资金共振的主升浪，靠「熊市 0% 锁仓」+「4 槽等权分仓」+「券商云端三件套」，截断亏损、让利润奔跑。", "⚠️ 散户深度套牢的最大元凶，就是拿右侧追高的短线票去做左侧死扛补仓——两条线的资金与纪律必须彻底物理隔离。"]}, {"heading": "第三层：盘后冷静算账，盘中机械执行", "points": ["收盘后用图纸算好精确股数、埋伏价与止损止盈线，直接填进券商条件单。", "盘中少看一眼分时，少犯十次多巴胺驱动的情绪错。"]}], "tool_callout": {"badge": "零代码落地 · 本地双舱火控工具", "text": "搭配本站每日刷新的【双舱气象码】，支持一键复制粘贴联动：自动刷新全盘红绿灯开关、左侧防守步长与右侧锁仓状态；填入预算与自选标的区间，1 秒生成 100 股取整手数、4:6 埋伏价、阶梯网格表与云端三件套点位。"}}, {"id": "left-cabin", "chapter": "02", "tag": "置顶 ② · 左侧低吸法则", "title": "告别一买就套：我的「左五右三」网格打法", "subtitle": "拒绝半山腰打光子弹，用 60 日区间尺与动态止盈越跌越从容", "read_time": "4 分钟精读", "accent": "emerald", "lead": "做左侧低吸最怕什么？不是买完又跌了，而是【在半山腰就把子弹打光】，真跌到黄金坑时只剩满仓干瞪眼。这套左侧 4 步法无需代码，套到你自己看好的核心宽基 ETF 或高股息稳健资产上就能直接用。", "diagram_id": "diagram-left", "sections": [{"heading": "铁律 1：选对土壤，从根源防归零", "points": ["✅ 允许做左侧：核心宽基 ETF（自带新陈代谢永不退市）、高股息稳健资产、基本面扎实的行业龙头。", "🚫 严禁左侧补仓：纯题材情绪妖股、ST / 退市风险股、成交冷清的僵尸小票（无业绩支撑，越补越深无底洞）。"]}, {"heading": "铁律 2：「左五右三」U 型控仓模型", "points": ["下跌寻底途中（左侧绿柱区），最多只动用左侧预算的 5 份资金，总仓位上限死死压在 ≤50%，绝不在半山腰打满仓。", "永远留出 ≥3 份压舱石现金（右侧红柱区），留给大盘真正企稳放量反转时再顺势加码。手里有现金，市场砸盘时你才不会慌。"]}, {"heading": "铁律 3：用「60 日区间尺」画 4:6 鱼脖子埋伏单", "points": ["公式：区间坐标 = (现价 − 60日最低价) ÷ (60日最高价 − 60日最低价) × 100%。", "只在 0%～15% 的深坑警戒区内挂埋伏单，高于 15% 一律管住手不追高。", "单笔计划资金按【4 成 : 6 成】拆成两档限价单：一档挂强承接支撑位（4 成防踏空），二档挂更深黄金坑（6 成大幅拉低均价），挂完关软件让价格自己跌下来成交。"]}, {"heading": "铁律 4：看大盘脸色切换「止盈节奏」", "points": ["弱势 / S1 防守期：启动「脉冲防守」（补仓步长×1.15 防接飞刀，止盈步长×0.90），每反弹一格就【全额高抛】落袋，不断磨低底仓成本。", "共振见底转强后：切换为【买二卖一】留半仓模式，一边做 T 降本，一边留足筹码吃后续主升浪。", "参考步长：低波稳健型（跌2.5%/涨2.5%+）、中波均衡型（跌3.0%/涨3.2%+）、高波弹性型（跌4.0%/涨4.5%+）。"]}], "tool_callout": {"badge": "避坑打卡", "text": "以前做网格或抄底时，最容易踩的两个坑：一是半山腰买成满仓，二是弱市反弹一格没舍得卖又坐过山车。把 S1 脉冲防守系数写死在规则里，就能专治这两种心态。"}}, {"id": "right-cabin", "chapter": "03", "tag": "置顶 ③ · 右侧趋势法则", "title": "熊市躲坑秘籍：4 槽等权分仓 + 云端三件套", "subtitle": "单笔最大伤害锁死在 1.75%，截断亏损、让利润奔跑", "read_time": "4 分钟精读", "accent": "crimson", "lead": "做趋势交易的人，十个里有九个亏在两件事：一是熊市管不住手，专吃假突破闷棍；二是赚 5% 慌着跑、亏 15% 舍不得割，硬把短线熬成长线股东。右侧体系的核心就八个字：截断亏损，让利润奔跑。", "diagram_id": "diagram-right", "sections": [{"heading": "第一关：生死总闸门（Bear / S1 强制 0% 锁仓）", "points": ["只要大盘处于 Bear 熊市或 S1 寻底天气，右侧舱直接亮红灯【0% 锁仓休眠】，图形再漂亮也只放观察池，严禁开新仓。", "这一条纪律就能直接躲掉全年 80% 以上的普跌大面；等非熊市 + S2/S3 转强再按规则顺风开火。"]}, {"heading": "第二关：心态不崩的底层数学——1.75% 铁律", "points": ["4 槽等权分仓：把右侧专用预算严格均分成 4 份（每槽上限 25%），分散在不同赛道，最多同时持 4 只。", "底层风控公式：单槽 25% × 硬止损 -7% = 1.75%！哪怕某笔看走眼触发止损，对右侧总资金的最大伤害死死锁在 1.75% 以内。亏得起才敢严格执行纪律，就算极端连损 3 笔总回撤也仅约 5%，抓住 1 笔 +20% 就能全数赚回。"]}, {"heading": "第三关：隔夜限价 + 券商云端三件套（30 秒设完解放双眼）", "points": ["🎯 买点红线（T+1 隔夜限价 ≤+3%）：盘后挂好次日限价单，次日高开超 +3% 说明盈亏比已坏，直接放弃绝不追高。", "🛑 下轨硬止损（-7%）：跌破买入价 7% 自动市价出局，绝不幻想、绝不补仓摊平。", "🛡️ 中轨保本开关（摸 +8%）：浮盈一触及 +8%，立刻把止损线上移至成本价附近，瞬间变身“最差不亏钱”的不败单。", "🔥 上轨止盈与时间换仓（+20% / 回撤 8% 移盈）：拿住趋势主升浪；若买入后 3～4 个交易日横盘滞涨（≤+0.5%），主动换仓绝不耗时间成本。"]}], "tool_callout": {"badge": "纪律自测 · 四条红线", "text": "对照四条铁律自检最容易破戒的一条：A. 熊市管不住手 ｜ B. 追高超 +3% ｜ C. 跌破 -7% 舍不得割 ｜ D. 赚一点就拿不住。成交后 30 秒把条件单交由券商服务器托管，彻底剔除盘中人性弱点。"}}]}};
 
 const STATE = {
   latest: FALLBACK_BUNDLE.latest,
@@ -693,6 +720,29 @@ function parseRatio(litStr) {
   const [a, b] = litStr.split('/').map(Number);
   if (!b || a <= 0) return 0;
   return Math.max(8, Math.min(100, Math.round((a / b) * 100)));
+}
+
+function cleanHeroTitle(raw, weatherShort) {
+  let t = String(raw || weatherShort || '').trim();
+  t = t.replace(/^[🟠🟡🟢🔴🛑\s]+/, '');
+  // Strip redundant "S1 盘后定稿 · " or "S1 预览 · " since badge & emblem already show them
+  t = t.replace(/^S[123]\s*(?:盘后定稿|预览)\s*(?:[·：:\-]\s*)?/, '');
+  t = t.replace(/^[（(](.+)[）)]$/, '$1').trim();
+  return t || String(weatherShort || '');
+}
+
+function cleanReviewTitle(raw) {
+  let t = String(raw || '').trim();
+  t = t.replace(/^\d{1,2}\.\d{1,2}\s*(?:复盘)?\s*[｜|：:]\s*/, '');
+  return t;
+}
+
+function formatDeltaText(d) {
+  let s = String(d || '').trim();
+  if (s.length > 34) {
+    s = s.replace('宽基ETF加仓指', 'ETF指').replace('动量与筹码反差：', '动量与ETF：').replace(/\s*→\s*/g, '→');
+  }
+  return s;
 }
 
 async function fetchJson(url) {
@@ -776,9 +826,9 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
   const isClose = (sKey === 'close');
 
   const sessMeta = [
-    { key: 'midday', clock: '11:32', title: '午盘快报', desc: '云端雷达 · 8项实时预览' },
-    { key: 'late',   clock: '14:45', title: '尾盘定调', desc: '云端雷达 · 收盘前风控预判' },
-    { key: 'close',  clock: '16:30+', title: '盘后定稿', desc: '本地全量 · 10项三棒 + V4-Pro深评' }
+    { key: 'midday', clock: '11:32', title: '午盘快报', desc: '固定采样 · 8项实时预览' },
+    { key: 'late',   clock: '14:45', title: '尾盘定调', desc: '固定采样 · 尾盘风控预判' },
+    { key: 'close',  clock: '16:30+', title: '盘后定稿', desc: '全量终版 · 10项三棒复盘' }
   ];
 
   const stepperHtml = sessMeta.map(m => {
@@ -789,6 +839,9 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
       ? `selectCalSession('${dayObj.date_str}','${m.key}')`
       : `selectTodaySession('${m.key}')`;
     const timeLabel = has && data.run_time ? data.run_time.slice(11, 16) : m.clock;
+    const liveSummary = has
+      ? `${data.weather_code || dayObj.weather_code} · 红盘 ${data.red_ratio || '--'} · 三棒 ${data.baton_total_lit || '--'}`
+      : m.desc;
     return `
       <button class="step-btn ${isAct ? 'active' : ''}" ${has ? '' : 'disabled'} onclick="${fnCall}">
         <div class="step-row">
@@ -796,7 +849,7 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
           <span class="step-status ${has ? 'done' : 'wait'}">${has ? '✓ 已发布' : '待刷新'}</span>
         </div>
         <div class="step-name">${m.title}</div>
-        <div class="step-desc">${has ? esc(data.ai_engine || m.desc) : m.desc}</div>
+        <div class="step-desc tnum">${esc(liveSummary)}</div>
       </button>`;
   }).join('');
 
@@ -816,9 +869,11 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
   const etfNum = parseFloat(s.etf_idx || '0') || 0;
   const fourthKpi = isClose && s.etf_idx
     ? `<div class="kpi-box">
-         <div class="kpi-lbl">宽基 ETF 加仓指（≥70加仓区）</div>
-         <div class="kpi-val tnum" style="color:${etfNum >= 70 ? 'var(--red-600)' : 'var(--ink-900)'}">${esc(s.etf_idx)}</div>
-         <div class="kpi-sub">${etfNum >= 70 ? '大资金稳在 70 以上加仓区' : '中性观望区间'}</div>
+         <div>
+           <div class="kpi-lbl">宽基 ETF 加仓指（≥70加仓区）</div>
+           <div class="kpi-val tnum" style="color:${etfNum >= 70 ? 'var(--red-600)' : 'var(--ink-900)'}">${esc(s.etf_idx)}</div>
+           <div class="kpi-sub">${etfNum >= 70 ? '大资金稳在 70 以上加仓区' : '中性观望区间'}</div>
+         </div>
          <div class="mini-bar">
            <div class="mini-bar-fill" style="width:${Math.min(100, etfNum)}%;background:${etfNum >= 70 ? 'var(--red-600)' : 'var(--gold-500)'}"></div>
            <div class="mini-bar-mark" style="left:70%"></div>
@@ -847,14 +902,15 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
   // Review Section (Close rich layout vs Intraday compact layout)
   let reviewHtml = '';
   if (isClose) {
+    const cleanTitle = cleanReviewTitle(s.title || dayObj.date_str);
     const deltaHtml = (s.deltas && s.deltas.length)
-      ? `<div class="delta-strip">${s.deltas.map(d => `<div class="delta-pill tnum">🔄 ${esc(d)}</div>`).join('')}</div>`
+      ? `<div class="delta-strip">${s.deltas.map(d => `<div class="delta-pill tnum"><span>🔄</span><span>${esc(formatDeltaText(d))}</span></div>`).join('')}</div>`
       : '';
     reviewHtml = `
       <div class="card">
         <div class="sec-hdr">
-          <div class="sec-title"><span class="sec-num">02</span>盘后深度复盘 · ${esc(s.title || dayObj.date_str)}</div>
-          <span class="sec-badge">🤖 ${esc(s.ai_engine || 'DeepSeek-V4-Pro')}</span>
+          <div class="sec-title"><span class="sec-num">02</span>盘后深度复盘 · ${esc(cleanTitle)}</div>
+          <span class="sec-badge">📝 盘后全量纪要</span>
         </div>
         ${s.opening_hook ? `<div class="review-hook">${esc(s.opening_hook)}</div>` : ''}
         ${deltaHtml}
@@ -869,10 +925,11 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
           </div>
           <div class="rblock">
             <h4>3️⃣ 双舱执行纪律与公开追踪</h4>
-            <p><strong>右侧：</strong>${isLocked ? '继续 0% 熊市锁仓，严禁开新仓' : '按 4 槽规则控险试水'}。<br>
-               <strong>左侧：</strong>上限 ${esc(dayObj.left_max_pos || '50%')}（补×${esc(dayObj.left_buy_mult || '1.15')} / 盈×${esc(dayObj.left_sell_mult || '0.90')}）。<br>
-               ${s.ledger_line ? `<span style="color:var(--ink-500);font-size:12.5px;">账本：${esc(s.ledger_line)}</span>` : ''}
-            </p>
+            <div class="rblock-disc">
+              <div class="rblock-row"><span class="rtag ${isLocked ? 'right-lock' : 'right-open'}">右侧</span><span>${isLocked ? '继续 0% 熊市锁仓，严禁开新仓' : '按 4 槽规则控险试水'}</span></div>
+              <div class="rblock-row"><span class="rtag left-tag">左侧</span><span class="tnum">上限 ${esc(dayObj.left_max_pos || '50%')}（补×${esc(dayObj.left_buy_mult || '1.15')} / 盈×${esc(dayObj.left_sell_mult || '0.90')}）</span></div>
+            </div>
+            ${s.ledger_line ? `<div class="ledger-foot tnum">公开追踪：${esc(s.ledger_line)}</div>` : ''}
           </div>
         </div>
         <div class="mindset-bar">
@@ -881,11 +938,12 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
         </div>
       </div>`;
   } else {
+    const cleanTitle = cleanReviewTitle(s.title || '');
     reviewHtml = `
       <div class="card">
         <div class="sec-hdr">
-          <div class="sec-title"><span class="sec-num">02</span>${esc(s.session_label || '实时快报')}速读 · ${esc(s.title || '')}</div>
-          <span class="sec-badge">🤖 ${esc(s.ai_engine || 'DeepSeek-Flash')}</span>
+          <div class="sec-title"><span class="sec-num">02</span>${esc(s.session_label || '实时快报')}速读${cleanTitle ? ' · ' + esc(cleanTitle) : ''}</div>
+          <span class="sec-badge">📡 实时盘面纪要</span>
         </div>
         <div class="review-blocks" style="grid-template-columns:repeat(2,1fr);">
           <div class="rblock">
@@ -917,7 +975,7 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
               <span class="session-chip">${esc(dayObj.date_str)} · ${esc(s.session_label || '盘后定稿')}</span>
               <span class="lock-chip ${isLocked ? 'locked' : 'open'}">${isLocked ? '🛑 右侧 0% 锁仓休眠' : '🟢 允许右侧 4 槽开火'}</span>
             </div>
-            <div class="hero-title">${esc(s.weather_desc || s.weather_short || '')}</div>
+            <div class="hero-title">${esc(cleanHeroTitle(s.weather_desc, s.weather_short))}</div>
             <div class="hero-sub tnum">
               <span>刷新：${esc(s.run_time || '')}</span>
               <span>· 核心宽基 ${esc(s.pool_size || '885')} 只</span>
@@ -956,8 +1014,11 @@ function renderDayDashboard(dayObj, sessionKey, containerId, isArchiveMode) {
       </div>
       <div class="kpi-grid">
         <div class="kpi-box">
-          <div class="kpi-lbl">全池红盘率</div>
-          <div class="kpi-val tnum" style="color:${redNum >= 50 ? 'var(--red-600)' : 'var(--green-600)'}">${esc(s.red_ratio || '--')}</div>
+          <div>
+            <div class="kpi-lbl">全池红盘率</div>
+            <div class="kpi-val tnum" style="color:${redNum >= 50 ? 'var(--red-600)' : 'var(--green-600)'}">${esc(s.red_ratio || '--')}</div>
+            <div class="kpi-sub">${redNum >= 55 ? '多头偏暖 · 赚钱效应佳' : (redNum >= 40 ? '震荡分化 · 均衡巡航' : '盘面偏冷 · 控仓防守')}</div>
+          </div>
           <div class="mini-bar"><div class="mini-bar-fill" style="width:${Math.min(100, redNum)}%;background:${redNum >= 50 ? 'var(--red-600)' : 'var(--green-600)'}"></div></div>
         </div>
         <div class="kpi-box">
