@@ -1,16 +1,15 @@
 {
   "date_str": "2026-12-25",
-  "run_time": "2026-12-25 16:40:00",
-  "session_tag": "盘后定稿",
+  "run_time": "2026-12-25 19:18:04",
+  "session_tag": "尾盘快报",
   "session_key": "close",
   "weather_token": "2026-12-25|Bear|S1|1.15|0.90|50%|0%",
   "weather_code": "S1",
   "regime_code": "Bear",
   "est_amount": "5,567",
   "prev_est_amount": 0,
-  "red_ratio": "26%",
-  "median_chg": "-1.57%",
-  "baton_total_lit": "1/10",
-  "etf_idx": "82.41",
-  "title": "12.25复盘｜散户在抖长钱在捡"
+  "red_ratio": "32.0%",
+  "median_chg": "-0.88%",
+  "baton_total_lit": "1/8",
+  "title": "三棒只亮1/8，二号舱继续锁"
 }
