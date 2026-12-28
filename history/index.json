@@ -1,18 +1,20 @@
 {
-  "updated_at": "2026-12-28 14:44:53",
+  "updated_at": "2026-12-28 20:23:26",
   "days": [
     {
       "date": "2026-12-28",
       "weather_code": "S1",
       "regime_code": "Bear",
       "is_locked": true,
-      "red_ratio": "52.0%",
-      "median_chg": "+0.02%",
-      "baton_total_lit": "4/8",
-      "title": "12/28尾盘丨四棒未齐，二号舱休眠",
+      "red_ratio": "45%",
+      "median_chg": "-0.20%",
+      "baton_total_lit": "4/10",
+      "etf_idx": "82.92",
+      "title": "12/28收盘丨红盘45%，继续锁仓",
       "sessions": [
         "midday",
-        "late"
+        "late",
+        "close"
       ]
     },
     {
