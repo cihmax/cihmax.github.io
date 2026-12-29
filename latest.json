@@ -1,15 +1,16 @@
 {
   "date_str": "2026-12-29",
-  "run_time": "2026-12-29 14:45:30",
-  "session_tag": "尾盘快报",
-  "session_key": "late",
+  "run_time": "2026-12-29 20:31:56",
+  "session_tag": "盘后定稿",
+  "session_key": "close",
   "weather_token": "2026-12-29|Bear|S1|1.15|0.90|50%|0%",
   "weather_code": "S1",
   "regime_code": "Bear",
   "est_amount": "5,596",
   "prev_est_amount": 5504,
-  "red_ratio": "43.5%",
-  "median_chg": "-0.22%",
-  "baton_total_lit": "2/8",
-  "title": "12/29尾盘丨二棒亮2/8，二号舱锁"
+  "red_ratio": "53%",
+  "median_chg": "+0.11%",
+  "baton_total_lit": "3/10",
+  "etf_idx": "84.01",
+  "title": "12/29收盘丨震荡分化拼耐心"
 }
