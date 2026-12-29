@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-29 00:54:38",
+  "updated_at": "2026-12-29 11:32:57",
   "days": [
+    {
+      "date": "2026-12-29",
+      "weather_code": "S1",
+      "regime_code": "Bear",
+      "is_locked": true,
+      "red_ratio": "41.3%",
+      "median_chg": "-0.31%",
+      "baton_total_lit": "2/8",
+      "title": "12/29午盘丨放量不涨，二号舱锁死",
+      "sessions": [
+        "midday"
+      ]
+    },
     {
       "date": "2026-12-28",
       "weather_code": "S1",

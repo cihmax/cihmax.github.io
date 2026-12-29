@@ -1,16 +1,15 @@
 {
-  "date_str": "2026-12-28",
-  "run_time": "2026-12-29 00:54:38",
-  "session_tag": "盘后定稿",
-  "session_key": "close",
-  "weather_token": "2026-12-28|Bear|S1|1.15|0.90|50%|0%",
+  "date_str": "2026-12-29",
+  "run_time": "2026-12-29 11:32:57",
+  "session_tag": "午盘快报",
+  "session_key": "midday",
+  "weather_token": "2026-12-29|Bear|S1|1.15|0.90|50%|0%",
   "weather_code": "S1",
   "regime_code": "Bear",
-  "est_amount": "5,504",
-  "prev_est_amount": 5567,
-  "red_ratio": "45%",
-  "median_chg": "-0.19%",
-  "baton_total_lit": "4/10",
-  "etf_idx": "83.23",
-  "title": "12/28收盘丨四成亮灯，锁仓拼耐心"
+  "est_amount": "6,385",
+  "prev_est_amount": 5504,
+  "red_ratio": "41.3%",
+  "median_chg": "-0.31%",
+  "baton_total_lit": "2/8",
+  "title": "12/29午盘丨放量不涨，二号舱锁死"
 }
