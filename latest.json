@@ -1,15 +1,15 @@
 {
   "date_str": "2026-12-29",
-  "run_time": "2026-12-29 11:32:57",
-  "session_tag": "午盘快报",
-  "session_key": "midday",
+  "run_time": "2026-12-29 14:45:30",
+  "session_tag": "尾盘快报",
+  "session_key": "late",
   "weather_token": "2026-12-29|Bear|S1|1.15|0.90|50%|0%",
   "weather_code": "S1",
   "regime_code": "Bear",
-  "est_amount": "6,385",
+  "est_amount": "5,596",
   "prev_est_amount": 5504,
-  "red_ratio": "41.3%",
-  "median_chg": "-0.31%",
+  "red_ratio": "43.5%",
+  "median_chg": "-0.22%",
   "baton_total_lit": "2/8",
-  "title": "12/29午盘丨放量不涨，二号舱锁死"
+  "title": "12/29尾盘丨二棒亮2/8，二号舱锁"
 }
