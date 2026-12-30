@@ -57,10 +57,65 @@
       "card_action": "Bear冰水熊市，二号舱休眠锁，S1仅观察不开新仓。三棒仅亮2/8，地基与反转均未达标，管住手，等信号。",
       "body_takeaway": "今天最扎眼的是放量713亿却涨不动，权重撑住沪深300，中小盘和创业板却往下走。核心池红盘率不到四成，情绪偏冷但未至冰点，说明抛压还在释放。熊市降级锁下，别被放量骗进场，管住手比什么都重要。"
     },
-    "late": null,
+    "late": {
+      "session_key": "late",
+      "session_label": "尾盘快报",
+      "run_time": "2026-12-30 14:44:44",
+      "pool_size": "885",
+      "weather_code": "S1",
+      "weather_short": "S1 预览 · 寻底防守",
+      "weather_desc": "🟠 S1 预览（Bear熊市降级锁 · 仅观察不开新仓）",
+      "regime_code": "Bear",
+      "is_locked": true,
+      "weather_token": "2026-12-30|Bear|S1|1.15|0.90|50%|0%",
+      "indices": [
+        {
+          "name": "上证指数",
+          "val": "3586.70",
+          "chg": "+0.68%"
+        },
+        {
+          "name": "深证成指",
+          "val": "10334.26",
+          "chg": "+0.16%"
+        },
+        {
+          "name": "创业板指",
+          "val": "2197.20",
+          "chg": "-0.10%"
+        },
+        {
+          "name": "沪深300",
+          "val": "3954.70",
+          "chg": "+1.09%"
+        }
+      ],
+      "red_ratio": "58.2%",
+      "median_chg": "+0.41%",
+      "est_amount": "6,079",
+      "vol_trend_note": "较昨日放量483亿(+8.6%)",
+      "baton_mode": "8项实时预览",
+      "baton1_lit": "1/2",
+      "baton2_lit": "0/3",
+      "baton3_lit": "2/3",
+      "baton_total_lit": "3/8",
+      "pb_val": "3.21x",
+      "p60_val": "38.3%",
+      "p250_val": "22.8%",
+      "turn5": "4.3%",
+      "width_pct": "43.5%",
+      "trin_val": "0.97",
+      "macro_season": "🍂秋季滞胀",
+      "macro_liq": "💧 宽货币托底(低利率)",
+      "ai_engine": "DeepSeek-Flash (官方API)",
+      "title": "12/30尾盘丨三棒3/8，二号舱继续锁",
+      "card_pulse": "指数红盘但情绪偏冷，放量8.6%却未换来宽度，权重独撑、题材失血，三棒仅亮3/8，Bear冰水熊市未改。",
+      "card_action": "二号舱休眠锁死，一舱只守不加，S1仅观察不开新仓；情绪未至冰点，管住手比抄底更值钱。",
+      "body_takeaway": "指数靠权重拉红，成交放量8.6%却没换来赚钱宽度，中位涨幅仅+0.41%，说明资金在少数方向抱团。三棒只亮3/8，Bear冰水熊市里最忌讳把反弹当反转，一舱守纪律，二号舱继续锁。"
+    },
     "close": null
   },
-  "latest_session": "midday",
+  "latest_session": "late",
   "weather_code": "S1",
   "regime_code": "Bear",
   "is_locked": true,
@@ -69,6 +124,6 @@
   "left_sell_mult": "0.90",
   "left_max_pos": "50%",
   "right_max_pos": "0%",
-  "est_amount": "6,309",
+  "est_amount": "6,079",
   "prev_est_amount": 5596
 }
