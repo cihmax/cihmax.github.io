@@ -1,0 +1,74 @@
+{
+  "date_str": "2026-12-30",
+  "sessions": {
+    "midday": {
+      "session_key": "midday",
+      "session_label": "午盘快报",
+      "run_time": "2026-12-30 11:32:52",
+      "pool_size": "885",
+      "weather_code": "S1",
+      "weather_short": "S1 预览 · 寻底防守",
+      "weather_desc": "🟠 S1 预览（Bear熊市降级锁 · 仅观察不开新仓）",
+      "regime_code": "Bear",
+      "is_locked": true,
+      "weather_token": "2026-12-30|Bear|S1|1.15|0.90|50%|0%",
+      "indices": [
+        {
+          "name": "上证指数",
+          "val": "3557.79",
+          "chg": "-0.13%"
+        },
+        {
+          "name": "深证成指",
+          "val": "10232.34",
+          "chg": "-0.83%"
+        },
+        {
+          "name": "创业板指",
+          "val": "2177.28",
+          "chg": "-1.01%"
+        },
+        {
+          "name": "沪深300",
+          "val": "3920.94",
+          "chg": "+0.23%"
+        }
+      ],
+      "red_ratio": "38.7%",
+      "median_chg": "-0.39%",
+      "est_amount": "6,309",
+      "vol_trend_note": "较昨日放量713亿(+12.7%)",
+      "baton_mode": "8项实时预览",
+      "baton1_lit": "0/2",
+      "baton2_lit": "1/3",
+      "baton3_lit": "1/3",
+      "baton_total_lit": "2/8",
+      "pb_val": "3.17x",
+      "p60_val": "35.9%",
+      "p250_val": "22.4%",
+      "turn5": "5.1%",
+      "width_pct": "40.4%",
+      "trin_val": "0.83",
+      "macro_season": "🍂秋季滞胀",
+      "macro_liq": "💧 宽货币托底(低利率)",
+      "ai_engine": "DeepSeek-Flash (官方API)",
+      "title": "12/30午盘丨放量不涨，二号舱锁死",
+      "card_pulse": "指数分化，权重护盘而中小盘走弱。核心池红盘率38.7%，情绪60水位26.6%未至冰点，放量713亿却未换来赚钱效应，属典型放量不涨。",
+      "card_action": "Bear冰水熊市，二号舱休眠锁，S1仅观察不开新仓。三棒仅亮2/8，地基与反转均未达标，管住手，等信号。",
+      "body_takeaway": "今天最扎眼的是放量713亿却涨不动，权重撑住沪深300，中小盘和创业板却往下走。核心池红盘率不到四成，情绪偏冷但未至冰点，说明抛压还在释放。熊市降级锁下，别被放量骗进场，管住手比什么都重要。"
+    },
+    "late": null,
+    "close": null
+  },
+  "latest_session": "midday",
+  "weather_code": "S1",
+  "regime_code": "Bear",
+  "is_locked": true,
+  "weather_token": "2026-12-30|Bear|S1|1.15|0.90|50%|0%",
+  "left_buy_mult": "1.15",
+  "left_sell_mult": "0.90",
+  "left_max_pos": "50%",
+  "right_max_pos": "0%",
+  "est_amount": "6,309",
+  "prev_est_amount": 5596
+}
