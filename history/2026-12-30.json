@@ -1,121 +1,283 @@
 {
   "date_str": "2026-12-30",
   "sessions": {
-    "midday": {
-      "session_key": "midday",
-      "session_label": "午盘快报",
-      "run_time": "2026-12-30 11:32:52",
-      "pool_size": "885",
+    "midday": null,
+    "late": null,
+    "close": {
+      "session_key": "close",
+      "session_label": "盘后定稿",
+      "run_time": "2026-12-30 19:33:28",
+      "pool_size": "907",
       "weather_code": "S1",
-      "weather_short": "S1 预览 · 寻底防守",
-      "weather_desc": "🟠 S1 预览（Bear熊市降级锁 · 仅观察不开新仓）",
+      "weather_short": "S1 定稿 · 寻底防守",
+      "weather_desc": "S1 盘后定稿 · Bear熊市锁仓",
       "regime_code": "Bear",
       "is_locked": true,
       "weather_token": "2026-12-30|Bear|S1|1.15|0.90|50%|0%",
       "indices": [
         {
           "name": "上证指数",
-          "val": "3557.79",
-          "chg": "-0.13%"
+          "val": "3583.57",
+          "chg": "+0.59%"
         },
         {
           "name": "深证成指",
-          "val": "10232.34",
-          "chg": "-0.83%"
+          "val": "10324.18",
+          "chg": "+0.06%"
         },
         {
           "name": "创业板指",
-          "val": "2177.28",
-          "chg": "-1.01%"
+          "val": "2195.34",
+          "chg": "-0.19%"
         },
         {
           "name": "沪深300",
-          "val": "3920.94",
-          "chg": "+0.23%"
+          "val": "3950.52",
+          "chg": "+0.98%"
         }
       ],
-      "red_ratio": "38.7%",
-      "median_chg": "-0.39%",
-      "est_amount": "6,309",
-      "vol_trend_note": "较昨日放量713亿(+12.7%)",
-      "baton_mode": "8项实时预览",
-      "baton1_lit": "0/2",
-      "baton2_lit": "1/3",
-      "baton3_lit": "1/3",
-      "baton_total_lit": "2/8",
-      "pb_val": "3.17x",
-      "p60_val": "35.9%",
-      "p250_val": "22.4%",
-      "turn5": "5.1%",
-      "width_pct": "40.4%",
-      "trin_val": "0.83",
-      "macro_season": "🍂秋季滞胀",
-      "macro_liq": "💧 宽货币托底(低利率)",
-      "ai_engine": "DeepSeek-Flash (官方API)",
-      "title": "12/30午盘丨放量不涨，二号舱锁死",
-      "card_pulse": "指数分化，权重护盘而中小盘走弱。核心池红盘率38.7%，情绪60水位26.6%未至冰点，放量713亿却未换来赚钱效应，属典型放量不涨。",
-      "card_action": "Bear冰水熊市，二号舱休眠锁，S1仅观察不开新仓。三棒仅亮2/8，地基与反转均未达标，管住手，等信号。",
-      "body_takeaway": "今天最扎眼的是放量713亿却涨不动，权重撑住沪深300，中小盘和创业板却往下走。核心池红盘率不到四成，情绪偏冷但未至冰点，说明抛压还在释放。熊市降级锁下，别被放量骗进场，管住手比什么都重要。"
-    },
-    "late": {
-      "session_key": "late",
-      "session_label": "尾盘快报",
-      "run_time": "2026-12-30 14:44:44",
-      "pool_size": "885",
-      "weather_code": "S1",
-      "weather_short": "S1 预览 · 寻底防守",
-      "weather_desc": "🟠 S1 预览（Bear熊市降级锁 · 仅观察不开新仓）",
-      "regime_code": "Bear",
-      "is_locked": true,
-      "weather_token": "2026-12-30|Bear|S1|1.15|0.90|50%|0%",
-      "indices": [
-        {
-          "name": "上证指数",
-          "val": "3586.70",
-          "chg": "+0.68%"
-        },
-        {
-          "name": "深证成指",
-          "val": "10334.26",
-          "chg": "+0.16%"
-        },
-        {
-          "name": "创业板指",
-          "val": "2197.20",
-          "chg": "-0.10%"
-        },
-        {
-          "name": "沪深300",
-          "val": "3954.70",
-          "chg": "+1.09%"
-        }
-      ],
-      "red_ratio": "58.2%",
-      "median_chg": "+0.41%",
-      "est_amount": "6,079",
-      "vol_trend_note": "较昨日放量483亿(+8.6%)",
-      "baton_mode": "8项实时预览",
-      "baton1_lit": "1/2",
+      "red_ratio": "46%",
+      "median_chg": "-0.40%",
+      "est_amount": "--",
+      "vol_trend_note": "",
+      "etf_idx": "84.04",
+      "baton_mode": "10项全量收盘体检",
+      "baton1_lit": "2/4",
       "baton2_lit": "0/3",
       "baton3_lit": "2/3",
-      "baton_total_lit": "3/8",
-      "pb_val": "3.21x",
-      "p60_val": "38.3%",
-      "p250_val": "22.8%",
-      "turn5": "4.3%",
-      "width_pct": "43.5%",
-      "trin_val": "0.97",
-      "macro_season": "🍂秋季滞胀",
+      "baton_total_lit": "4/10",
+      "width_pct": "42.7%",
+      "mcl_val": "+6.2",
+      "trin_val": "0.94",
+      "trin_diff": "+1.5%",
+      "net_high": "-3.4%",
+      "turn5": "4.1%",
+      "basis_val": "-17.1%",
+      "pb_val": "3.17x",
+      "iv_val": "18.0%",
+      "cvar_cap": "70%",
+      "tail_risk": "-2.86%",
+      "mom_tier": "0/4档",
+      "mom_detail": "20日↓/60日↓/120日↓/250日↓",
+      "grid_mode": "⚪ 震荡均衡巡航",
+      "macro_season": "🍂 秋季·滞胀承压 (增长↓/通胀↑)",
       "macro_liq": "💧 宽货币托底(低利率)",
-      "ai_engine": "DeepSeek-Flash (官方API)",
-      "title": "12/30尾盘丨三棒3/8，二号舱继续锁",
-      "card_pulse": "指数红盘但情绪偏冷，放量8.6%却未换来宽度，权重独撑、题材失血，三棒仅亮3/8，Bear冰水熊市未改。",
-      "card_action": "二号舱休眠锁死，一舱只守不加，S1仅观察不开新仓；情绪未至冰点，管住手比抄底更值钱。",
-      "body_takeaway": "指数靠权重拉红，成交放量8.6%却没换来赚钱宽度，中位涨幅仅+0.41%，说明资金在少数方向抱团。三棒只亮3/8，Bear冰水熊市里最忌讳把反弹当反转，一舱守纪律，二号舱继续锁。"
-    },
-    "close": null
+      "macro_warn": "",
+      "margin_date": "2026-12-29",
+      "margin_bal": "21,591亿",
+      "margin_5d": "-1.6%",
+      "margin_heat": "0.80x",
+      "margin_state": "⚖️杠杆平稳",
+      "ledger_line": "已结案:11笔(均-4.90%) | 持仓中:38笔(浮盈胜率55%/均+1.55%) | 待成交:3笔",
+      "deltas": [
+        "全池红盘率：53% → 46%（-7个百分点）",
+        "三棒全量体检：3/10 → 4/10（+1项）",
+        "中期宽度与趋势：宽度 41.2% → 42.7% | MCL -20.2 → +6.2",
+        "动量与筹码反差：动量 0/4档 → 0/4档 | 宽基ETF加仓指 84.01 → 84.04（+0.03）"
+      ],
+      "ai_engine": "DeepSeek-V4-Pro (Low Think)",
+      "title": "12/30收盘丨锁仓熬着，无合力",
+      "opening_hook": "盘面像块拧不出水的毛巾，涨跌各半却谁都不下狠手。最磨人的不是跌，是明知道方向没来还非得盯盘的那股劲。",
+      "sec1_plain": "左侧极值迟迟没亮灯，说明真正的恐慌盘还没杀出来。现在看到的只是阴跌式的消耗，离值得伸手的深水区还差一段距离。",
+      "sec2_divergence": "滞胀压在头上，水龙头虽然开着但没人敢大口喝。杠杆客和ETF加仓都在原地踏步，这说明大钱也在等一个更便宜的位置。",
+      "closing_mindset": "盘磨人时最好的动作就是没动作。把屏幕亮度调低，去楼下买杯热豆浆，回来你会发现K线还是那根K线，但你的手不痒了。",
+      "pinned_question": "这种阴跌磨人的行情，你是空仓看戏还是已经埋伏了？",
+      "v70_charts": {
+        "comp_score": {
+          "total": 46.0,
+          "tag": "中性",
+          "breadth": 36.6,
+          "fund": 65.4,
+          "val": 32.7
+        },
+        "wf_acc5": 75.0,
+        "gauges": {
+          "turn5": 4.1,
+          "nh60": -3.42,
+          "fut_basis": -17.11,
+          "insider_red": 29.8,
+          "emo_r": 17.14276689925748,
+          "sys_c": 45.5,
+          "p20_pct": 38.9,
+          "p250_pct": 16.5,
+          "breadth": 42.7,
+          "mcl": 6.2,
+          "trin": 0.94,
+          "trin_vol": 0.61,
+          "spread": 1.54,
+          "pb": 3.17,
+          "iv": 18.0,
+          "pcr300": 0.83
+        },
+        "knn_adj": {
+          "1": {
+            "win_rate": 46.7,
+            "mean": 0.51,
+            "median": -0.08,
+            "q25": -0.7,
+            "q75": 0.77
+          },
+          "3": {
+            "win_rate": 42.5,
+            "mean": -0.2,
+            "median": -0.72,
+            "q25": -2.87,
+            "q75": 0.33
+          },
+          "5": {
+            "win_rate": 37.7,
+            "mean": 0.93,
+            "median": -0.63,
+            "q25": -2.88,
+            "q75": 0.39
+          },
+          "10": {
+            "win_rate": 34.1,
+            "mean": 1.05,
+            "median": -2.12,
+            "q25": -3.06,
+            "q75": -0.38
+          },
+          "20": {
+            "win_rate": 34.0,
+            "mean": 0.37,
+            "median": -3.82,
+            "q25": -5.14,
+            "q75": -0.26
+          }
+        },
+        "etf_series": [
+          {
+            "date": "2026-12-03",
+            "norm": 73.24
+          },
+          {
+            "date": "2026-12-04",
+            "norm": 74.32
+          },
+          {
+            "date": "2026-12-07",
+            "norm": 74.59
+          },
+          {
+            "date": "2026-12-08",
+            "norm": 75.07
+          },
+          {
+            "date": "2026-12-09",
+            "norm": 75.08
+          },
+          {
+            "date": "2026-12-10",
+            "norm": 75.46
+          },
+          {
+            "date": "2026-12-11",
+            "norm": 75.67
+          },
+          {
+            "date": "2026-12-14",
+            "norm": 77.17
+          },
+          {
+            "date": "2026-12-15",
+            "norm": 77.25
+          },
+          {
+            "date": "2026-12-16",
+            "norm": 77.66
+          },
+          {
+            "date": "2026-12-17",
+            "norm": 78.86
+          },
+          {
+            "date": "2026-12-18",
+            "norm": 79.2
+          },
+          {
+            "date": "2026-12-21",
+            "norm": 79.22
+          },
+          {
+            "date": "2026-12-22",
+            "norm": 80.81
+          },
+          {
+            "date": "2026-12-23",
+            "norm": 80.93
+          },
+          {
+            "date": "2026-12-24",
+            "norm": 81.55
+          },
+          {
+            "date": "2026-12-25",
+            "norm": 82.41
+          },
+          {
+            "date": "2026-12-28",
+            "norm": 82.92
+          },
+          {
+            "date": "2026-12-29",
+            "norm": 84.01
+          },
+          {
+            "date": "2026-12-30",
+            "norm": 84.04
+          }
+        ],
+        "etf_total_yi": 5781.87,
+        "industry_top4": [
+          {
+            "name": "计算机通信电子",
+            "score": 10.0
+          },
+          {
+            "name": "交运航天装备",
+            "score": 7.7
+          },
+          {
+            "name": "开采专业及辅助性…",
+            "score": 6.9
+          },
+          {
+            "name": "油气开采",
+            "score": 6.8
+          }
+        ],
+        "industry_bot4": [
+          {
+            "name": "木材竹藤加工",
+            "score": -10.0
+          },
+          {
+            "name": "非金属矿物",
+            "score": -10.0
+          },
+          {
+            "name": "家具制造业",
+            "score": -10.0
+          },
+          {
+            "name": "非金属矿采选业",
+            "score": -9.3
+          }
+        ],
+        "ledger_summary": {
+          "holding_cnt": 38,
+          "hold_win_rate": 55.3,
+          "hold_avg_ret": 1.55,
+          "closed_cnt": 11,
+          "win_rate": 9.1,
+          "rr_ratio": 1.32,
+          "avg_ret": -4.9
+        }
+      }
+    }
   },
-  "latest_session": "late",
+  "latest_session": "close",
   "weather_code": "S1",
   "regime_code": "Bear",
   "is_locked": true,
@@ -124,6 +286,6 @@
   "left_sell_mult": "0.90",
   "left_max_pos": "50%",
   "right_max_pos": "0%",
-  "est_amount": "6,079",
+  "est_amount": "--",
   "prev_est_amount": 5596
 }
