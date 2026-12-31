@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-31 17:00:20",
+  "updated_at": "2026-12-31 17:18:11",
   "days": [
     {
       "date": "2026-12-31",
-      "weather_code": "S2",
-      "regime_code": "Monkey",
+      "weather_code": "S2+",
+      "regime_code": "Bear",
       "is_locked": false,
-      "rs_max_slots": 4,
+      "rs_max_slots": 2,
       "red_ratio": "82%",
       "median_chg": "+1.42%",
       "baton_total_lit": "5/10",
       "etf_idx": "84.31",
-      "title": "12/31收盘丨右侧满配，别追溢价",
+      "title": "12/31收盘丨回暖别上头，2槽守纪律",
       "sessions": [
         "midday",
         "late",

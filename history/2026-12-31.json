@@ -118,16 +118,16 @@
     "close": {
       "session_key": "close",
       "session_label": "盘后定稿",
-      "run_time": "2026-12-31 17:00:20",
+      "run_time": "2026-12-31 17:18:11",
       "pool_size": "885",
-      "weather_code": "S2",
-      "weather_short": "S2 定稿 · 磨底共振",
-      "weather_desc": "S2 盘后定稿 · W6熊市轻骑兵",
-      "regime_code": "Monkey",
+      "weather_code": "S2+",
+      "weather_short": "S2+ 定稿 · 脉冲防追高",
+      "weather_desc": "S2+ 盘后定稿 · W6熊市轻骑兵(最多2槽·50%预算)",
+      "regime_code": "Bear",
       "is_locked": false,
-      "rs_max_slots": 4,
-      "rs_gear": "W6熊市轻骑兵",
-      "weather_token": "2026-12-31|Monkey|S2|1.00|1.25|70%|50%",
+      "rs_max_slots": 2,
+      "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)",
+      "weather_token": "2026-12-31|Bear|S2+|1.15|0.90|60%|50%",
       "indices": [
         {
           "name": "上证指数",
@@ -190,12 +190,12 @@
         "动量与筹码反差：动量 0/4档 → 0/4档 | 宽基ETF加仓指 84.01 → 84.31（+0.30）"
       ],
       "ai_engine": "DeepSeek-Flash (备援)",
-      "title": "12/31收盘丨右侧满配，别追溢价",
-      "opening_hook": "今天全池红成一片，但二棒还没亮极值灯。这波回暖是右侧加仓的窗口，不是闭眼冲的号角。",
-      "sec1_plain": "红盘铺开、三棒亮过半，说明情绪在修复，但二棒仍空着，左侧极值没亮灯，别把回暖当见底。",
-      "sec2_divergence": "宽货币托底撞上滞胀与估值背离，杠杆平稳但脉冲防守亮灯，大资金在捡，散户别在溢价里追。",
-      "closing_mindset": "满配不等于满仓冲动，按W6纪律走，同细分不超1槽。盘后关掉软件去泡杯茶，手痒时先看挂单是否在深坑。",
-      "pinned_question": "今天红盘这么多，你是按纪律加了，还是看着溢价手痒没敢动？",
+      "title": "12/31收盘丨回暖别上头，2槽守纪律",
+      "opening_hook": "今天满屏红彤彤，体感暖了不少，但别急着喊反转。大周期还在熊市轻骑兵档，2槽上限没松，回暖归回暖，规矩归规矩。",
+      "sec1_plain": "一棒亮了两盏，二棒却一盏没亮，说明跌是缓住了，但左侧极值还没砸出来。三棒全亮，更像修复，不像见底。",
+      "sec2_divergence": "宽货币在托底，可估值和实体还在掰手腕，杠杆也趴着不动。大资金没追，脉冲防守亮灯，深坑才挂单，现价别手痒。",
+      "closing_mindset": "回暖日最容易手痒，别把反弹当反转，2槽上限就是安全带。收盘后把软件关了，去厨房煮碗热汤面，让账户也歇口气。",
+      "pinned_question": "今天这波普涨，你是选择加仓还是继续看戏？",
       "v70_charts": {
         "comp_score": {
           "total": 51.4,
@@ -396,16 +396,16 @@
     }
   },
   "latest_session": "close",
-  "weather_code": "S2",
-  "regime_code": "Monkey",
+  "weather_code": "S2+",
+  "regime_code": "Bear",
   "is_locked": false,
-  "weather_token": "2026-12-31|Monkey|S2|1.00|1.25|70%|50%",
-  "left_buy_mult": "1.00",
-  "left_sell_mult": "1.25",
-  "left_max_pos": "70%",
+  "weather_token": "2026-12-31|Bear|S2+|1.15|0.90|60%|50%",
+  "left_buy_mult": "1.15",
+  "left_sell_mult": "0.90",
+  "left_max_pos": "60%",
   "right_max_pos": "50%",
   "est_amount": "6,510",
   "prev_est_amount": 0,
-  "rs_max_slots": 4,
-  "rs_gear": "W6熊市轻骑兵"
+  "rs_max_slots": 2,
+  "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)"
 }
