@@ -1,16 +1,18 @@
 {
   "date_str": "2026-12-31",
-  "run_time": "2026-12-31 16:34:27",
+  "run_time": "2026-12-31 17:00:20",
   "session_tag": "盘后定稿",
   "session_key": "close",
   "weather_token": "2026-12-31|Monkey|S2|1.00|1.25|70%|50%",
   "weather_code": "S2",
   "regime_code": "Monkey",
+  "rs_max_slots": 4,
+  "rs_gear": "W6熊市轻骑兵",
   "est_amount": "6,510",
   "prev_est_amount": 0,
   "red_ratio": "82%",
   "median_chg": "+1.42%",
   "baton_total_lit": "5/10",
   "etf_idx": "84.31",
-  "title": "12/31收盘丨回暖试水，控险不追"
+  "title": "12/31收盘丨右侧满配，别追溢价"
 }

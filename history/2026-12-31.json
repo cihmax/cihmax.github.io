@@ -118,13 +118,15 @@
     "close": {
       "session_key": "close",
       "session_label": "盘后定稿",
-      "run_time": "2026-12-31 16:34:27",
+      "run_time": "2026-12-31 17:00:20",
       "pool_size": "885",
       "weather_code": "S2",
-      "weather_short": "S2 定稿 · 磨底试水",
+      "weather_short": "S2 定稿 · 磨底共振",
       "weather_desc": "S2 盘后定稿 · W6熊市轻骑兵",
       "regime_code": "Monkey",
       "is_locked": false,
+      "rs_max_slots": 4,
+      "rs_gear": "W6熊市轻骑兵",
       "weather_token": "2026-12-31|Monkey|S2|1.00|1.25|70%|50%",
       "indices": [
         {
@@ -187,13 +189,13 @@
         "中期宽度与趋势：宽度 41.8% → 49.6% | MCL -17.6 → +80.5",
         "动量与筹码反差：动量 0/4档 → 0/4档 | 宽基ETF加仓指 84.01 → 84.31（+0.30）"
       ],
-      "ai_engine": "DeepSeek-V4-Pro (Low Think)",
-      "title": "12/31收盘丨回暖试水，控险不追",
-      "opening_hook": "今天盘面明显暖了，红盘一大片，但底层动量还是没转正。散户在兴奋，大资金只是在托底，这反差得看仔细。",
-      "sec1_plain": "二棒冰点没亮，说明不是极致反转，更像超跌后的集体回血。三棒全亮倒是提示短期结构转强，但别当底部确认。",
-      "sec2_divergence": "宏观还是滞胀的旧账，估值跟实体对不上，宽货币只是兜底。ETF加仓慢吞吞，两融也没兴奋，大资金明显在托而不举。",
-      "closing_mindset": "今天这种暖阳天最容易让人手痒。想追高溢价时，不妨先去把阳台的花浇一遍，回来看看价格还值不值得。",
-      "pinned_question": "今天这波反弹，你手有没有痒想追，还是忍住了？",
+      "ai_engine": "DeepSeek-Flash (备援)",
+      "title": "12/31收盘丨右侧满配，别追溢价",
+      "opening_hook": "今天全池红成一片，但二棒还没亮极值灯。这波回暖是右侧加仓的窗口，不是闭眼冲的号角。",
+      "sec1_plain": "红盘铺开、三棒亮过半，说明情绪在修复，但二棒仍空着，左侧极值没亮灯，别把回暖当见底。",
+      "sec2_divergence": "宽货币托底撞上滞胀与估值背离，杠杆平稳但脉冲防守亮灯，大资金在捡，散户别在溢价里追。",
+      "closing_mindset": "满配不等于满仓冲动，按W6纪律走，同细分不超1槽。盘后关掉软件去泡杯茶，手痒时先看挂单是否在深坑。",
+      "pinned_question": "今天红盘这么多，你是按纪律加了，还是看着溢价手痒没敢动？",
       "v70_charts": {
         "comp_score": {
           "total": 51.4,
@@ -404,6 +406,6 @@
   "right_max_pos": "50%",
   "est_amount": "6,510",
   "prev_est_amount": 0,
-  "rs_max_slots": 2,
-  "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)"
+  "rs_max_slots": 4,
+  "rs_gear": "W6熊市轻骑兵"
 }
