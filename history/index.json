@@ -1,17 +1,19 @@
 {
-  "updated_at": "2026-12-31 11:32:53",
+  "updated_at": "2026-12-31 14:44:44",
   "days": [
     {
       "date": "2026-12-31",
       "weather_code": "S1",
       "regime_code": "Bear",
-      "is_locked": true,
-      "red_ratio": "74.2%",
-      "median_chg": "+0.91%",
+      "is_locked": false,
+      "rs_max_slots": 2,
+      "red_ratio": "78.4%",
+      "median_chg": "+1.17%",
       "baton_total_lit": "3/8",
-      "title": "12/31午盘丨三棒3/8，二号舱锁死",
+      "title": "12/31尾盘丨三棒3/8，右侧限2槽轻",
       "sessions": [
-        "midday"
+        "midday",
+        "late"
       ]
     },
     {

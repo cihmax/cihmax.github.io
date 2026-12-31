@@ -57,18 +57,77 @@
       "card_action": "Bear冰水熊市二号舱休眠锁，S1预览仅观察不开新仓，三棒只亮3/8，管住手等信号补齐。",
       "body_takeaway": "红盘率74.2%看着热闹，可高换手只有6.1%、情绪60水位39.5%，说明涨的是普涨不是真进攻。三棒只亮3/8，二号舱锁着就别手痒，等信号补齐再说。"
     },
-    "late": null,
+    "late": {
+      "session_key": "late",
+      "session_label": "尾盘快报",
+      "run_time": "2026-12-31 14:44:44",
+      "pool_size": "885",
+      "weather_code": "S1",
+      "weather_short": "S1 预览 · 左防右轻骑",
+      "weather_desc": "🟡 S1 预览（W6熊市轻骑兵 · 左侧防守 / 右侧限2槽50%）",
+      "regime_code": "Bear",
+      "is_locked": false,
+      "rs_max_slots": 2,
+      "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)",
+      "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|50%",
+      "indices": [
+        {
+          "name": "上证指数",
+          "val": "3606.82",
+          "chg": "+0.65%"
+        },
+        {
+          "name": "深证成指",
+          "val": "10480.87",
+          "chg": "+1.52%"
+        },
+        {
+          "name": "创业板指",
+          "val": "2222.89",
+          "chg": "+1.25%"
+        },
+        {
+          "name": "沪深300",
+          "val": "3980.54",
+          "chg": "+0.76%"
+        }
+      ],
+      "red_ratio": "78.4%",
+      "median_chg": "+1.17%",
+      "est_amount": "6,510",
+      "vol_trend_note": "",
+      "baton_mode": "8项实时预览",
+      "baton1_lit": "1/2",
+      "baton2_lit": "0/3",
+      "baton3_lit": "2/3",
+      "baton_total_lit": "3/8",
+      "pb_val": "3.27x",
+      "p60_val": "42.0%",
+      "p250_val": "24.3%",
+      "turn5": "4.9%",
+      "width_pct": "49.3%",
+      "trin_val": "1.24",
+      "macro_season": "🍂秋季滞胀",
+      "macro_liq": "💧 宽货币托底(低利率)",
+      "ai_engine": "DeepSeek-Flash (官方API)",
+      "title": "12/31尾盘丨三棒3/8，右侧限2槽轻",
+      "card_pulse": "红盘率78.4%但情绪60水位24.9%未至冰点，一棒地基仅1/2，三棒合计3/8，普涨偏冷。",
+      "card_action": "W6熊市轻骑兵，右侧上限2槽50%不追高，左侧防守为主，管住手等信号。",
+      "body_takeaway": "指数全线飘红、核心池中位涨1.17%，看着热闹，但三棒只亮3/8，情绪水位24.9%未至冰点，地基也不牢。这种普涨更像情绪修复而非趋势启动，右侧限2槽就轻打，别把反弹当反转。"
+    },
     "close": null
   },
-  "latest_session": "midday",
+  "latest_session": "late",
   "weather_code": "S1",
   "regime_code": "Bear",
-  "is_locked": true,
-  "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|0%",
+  "is_locked": false,
+  "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|50%",
   "left_buy_mult": "1.15",
   "left_sell_mult": "0.90",
   "left_max_pos": "50%",
-  "right_max_pos": "0%",
-  "est_amount": "6,853",
-  "prev_est_amount": 0
+  "right_max_pos": "50%",
+  "est_amount": "6,510",
+  "prev_est_amount": 0,
+  "rs_max_slots": 2,
+  "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)"
 }

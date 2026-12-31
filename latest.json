@@ -1,15 +1,17 @@
 {
   "date_str": "2026-12-31",
-  "run_time": "2026-12-31 11:32:53",
-  "session_tag": "午盘快报",
-  "session_key": "midday",
-  "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|0%",
+  "run_time": "2026-12-31 14:44:44",
+  "session_tag": "尾盘快报",
+  "session_key": "late",
+  "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|50%",
   "weather_code": "S1",
   "regime_code": "Bear",
-  "est_amount": "6,853",
+  "rs_max_slots": 2,
+  "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)",
+  "est_amount": "6,510",
   "prev_est_amount": 0,
-  "red_ratio": "74.2%",
-  "median_chg": "+0.91%",
+  "red_ratio": "78.4%",
+  "median_chg": "+1.17%",
   "baton_total_lit": "3/8",
-  "title": "12/31午盘丨三棒3/8，二号舱锁死"
+  "title": "12/31尾盘丨三棒3/8，右侧限2槽轻"
 }
