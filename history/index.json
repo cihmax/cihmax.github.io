@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-30 19:33:28",
+  "updated_at": "2026-12-31 11:32:53",
   "days": [
+    {
+      "date": "2026-12-31",
+      "weather_code": "S1",
+      "regime_code": "Bear",
+      "is_locked": true,
+      "red_ratio": "74.2%",
+      "median_chg": "+0.91%",
+      "baton_total_lit": "3/8",
+      "title": "12/31午盘丨三棒3/8，二号舱锁死",
+      "sessions": [
+        "midday"
+      ]
+    },
     {
       "date": "2026-12-30",
       "weather_code": "S1",

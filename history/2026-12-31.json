@@ -1,0 +1,74 @@
+{
+  "date_str": "2026-12-31",
+  "sessions": {
+    "midday": {
+      "session_key": "midday",
+      "session_label": "午盘快报",
+      "run_time": "2026-12-31 11:32:53",
+      "pool_size": "885",
+      "weather_code": "S1",
+      "weather_short": "S1 预览 · 寻底防守",
+      "weather_desc": "🟠 S1 预览（Bear熊市降级锁 · 仅观察不开新仓）",
+      "regime_code": "Bear",
+      "is_locked": true,
+      "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|0%",
+      "indices": [
+        {
+          "name": "上证指数",
+          "val": "3589.09",
+          "chg": "+0.15%"
+        },
+        {
+          "name": "深证成指",
+          "val": "10423.70",
+          "chg": "+0.96%"
+        },
+        {
+          "name": "创业板指",
+          "val": "2205.60",
+          "chg": "+0.47%"
+        },
+        {
+          "name": "沪深300",
+          "val": "3960.38",
+          "chg": "+0.25%"
+        }
+      ],
+      "red_ratio": "74.2%",
+      "median_chg": "+0.91%",
+      "est_amount": "6,853",
+      "vol_trend_note": "",
+      "baton_mode": "8项实时预览",
+      "baton1_lit": "1/2",
+      "baton2_lit": "0/3",
+      "baton3_lit": "2/3",
+      "baton_total_lit": "3/8",
+      "pb_val": "3.24x",
+      "p60_val": "41.1%",
+      "p250_val": "23.7%",
+      "turn5": "6.1%",
+      "width_pct": "48.3%",
+      "trin_val": "1.18",
+      "macro_season": "🍂秋季滞胀",
+      "macro_liq": "💧 宽货币托底(低利率)",
+      "ai_engine": "DeepSeek-Flash (官方API)",
+      "title": "12/31午盘丨三棒3/8，二号舱锁死",
+      "card_pulse": "核心池红盘率74.2%但情绪60水位仅39.5%，情绪未至冰点，量能宽度48.3%撑住盘面，普涨偏暖但缺高换手。",
+      "card_action": "Bear冰水熊市二号舱休眠锁，S1预览仅观察不开新仓，三棒只亮3/8，管住手等信号补齐。",
+      "body_takeaway": "红盘率74.2%看着热闹，可高换手只有6.1%、情绪60水位39.5%，说明涨的是普涨不是真进攻。三棒只亮3/8，二号舱锁着就别手痒，等信号补齐再说。"
+    },
+    "late": null,
+    "close": null
+  },
+  "latest_session": "midday",
+  "weather_code": "S1",
+  "regime_code": "Bear",
+  "is_locked": true,
+  "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|0%",
+  "left_buy_mult": "1.15",
+  "left_sell_mult": "0.90",
+  "left_max_pos": "50%",
+  "right_max_pos": "0%",
+  "est_amount": "6,853",
+  "prev_est_amount": 0
+}

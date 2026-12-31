@@ -1,16 +1,15 @@
 {
-  "date_str": "2026-12-30",
-  "run_time": "2026-12-30 19:33:28",
-  "session_tag": "盘后定稿",
-  "session_key": "close",
-  "weather_token": "2026-12-30|Bear|S1|1.15|0.90|50%|0%",
+  "date_str": "2026-12-31",
+  "run_time": "2026-12-31 11:32:53",
+  "session_tag": "午盘快报",
+  "session_key": "midday",
+  "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|0%",
   "weather_code": "S1",
   "regime_code": "Bear",
-  "est_amount": "--",
-  "prev_est_amount": 5596,
-  "red_ratio": "46%",
-  "median_chg": "-0.40%",
-  "baton_total_lit": "4/10",
-  "etf_idx": "84.04",
-  "title": "12/30收盘丨锁仓熬着，无合力"
+  "est_amount": "6,853",
+  "prev_est_amount": 0,
+  "red_ratio": "74.2%",
+  "median_chg": "+0.91%",
+  "baton_total_lit": "3/8",
+  "title": "12/31午盘丨三棒3/8，二号舱锁死"
 }
