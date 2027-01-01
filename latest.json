@@ -1,18 +1,17 @@
 {
   "date_str": "2026-12-31",
-  "run_time": "2026-12-31 17:18:11",
-  "session_tag": "盘后定稿",
+  "run_time": "2027-01-01 11:32:43",
+  "session_tag": "午盘快报",
   "session_key": "close",
-  "weather_token": "2026-12-31|Bear|S2+|1.15|0.90|60%|50%",
-  "weather_code": "S2+",
+  "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|50%",
+  "weather_code": "S1",
   "regime_code": "Bear",
   "rs_max_slots": 2,
   "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)",
-  "est_amount": "6,510",
+  "est_amount": "11,956",
   "prev_est_amount": 0,
-  "red_ratio": "82%",
-  "median_chg": "+1.42%",
-  "baton_total_lit": "5/10",
-  "etf_idx": "84.31",
-  "title": "12/31收盘丨回暖别上头，2槽守纪律"
+  "red_ratio": "79.4%",
+  "median_chg": "+1.26%",
+  "baton_total_lit": "4/8",
+  "title": "12/31午盘丨三棒4/8，右侧限2槽"
 }

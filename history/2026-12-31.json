@@ -4,58 +4,60 @@
     "midday": {
       "session_key": "midday",
       "session_label": "午盘快报",
-      "run_time": "2026-12-31 11:32:53",
+      "run_time": "2027-01-01 11:32:43",
       "pool_size": "885",
       "weather_code": "S1",
-      "weather_short": "S1 预览 · 寻底防守",
-      "weather_desc": "🟠 S1 预览（Bear熊市降级锁 · 仅观察不开新仓）",
+      "weather_short": "S1 预览 · 左防右轻骑",
+      "weather_desc": "🟡 S1 预览（W6熊市轻骑兵 · 左侧防守 / 右侧限2槽50%）",
       "regime_code": "Bear",
-      "is_locked": true,
-      "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|0%",
+      "is_locked": false,
+      "rs_max_slots": 2,
+      "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)",
+      "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|50%",
       "indices": [
         {
           "name": "上证指数",
-          "val": "3589.09",
-          "chg": "+0.15%"
+          "val": "3610.97",
+          "chg": "+0.76%"
         },
         {
           "name": "深证成指",
-          "val": "10423.70",
-          "chg": "+0.96%"
+          "val": "10497.77",
+          "chg": "+1.68%"
         },
         {
           "name": "创业板指",
-          "val": "2205.60",
-          "chg": "+0.47%"
+          "val": "2227.20",
+          "chg": "+1.45%"
         },
         {
           "name": "沪深300",
-          "val": "3960.38",
-          "chg": "+0.25%"
+          "val": "3985.80",
+          "chg": "+0.89%"
         }
       ],
-      "red_ratio": "74.2%",
-      "median_chg": "+0.91%",
-      "est_amount": "6,853",
+      "red_ratio": "79.4%",
+      "median_chg": "+1.26%",
+      "est_amount": "11,956",
       "vol_trend_note": "",
       "baton_mode": "8项实时预览",
       "baton1_lit": "1/2",
       "baton2_lit": "0/3",
-      "baton3_lit": "2/3",
-      "baton_total_lit": "3/8",
-      "pb_val": "3.24x",
-      "p60_val": "41.1%",
-      "p250_val": "23.7%",
-      "turn5": "6.1%",
-      "width_pct": "48.3%",
-      "trin_val": "1.18",
+      "baton3_lit": "3/3",
+      "baton_total_lit": "4/8",
+      "pb_val": "3.27x",
+      "p60_val": "42.6%",
+      "p250_val": "24.3%",
+      "turn5": "15.6%",
+      "width_pct": "52.4%",
+      "trin_val": "1.13",
       "macro_season": "🍂秋季滞胀",
       "macro_liq": "💧 宽货币托底(低利率)",
       "ai_engine": "DeepSeek-Flash (官方API)",
-      "title": "12/31午盘丨三棒3/8，二号舱锁死",
-      "card_pulse": "核心池红盘率74.2%但情绪60水位仅39.5%，情绪未至冰点，量能宽度48.3%撑住盘面，普涨偏暖但缺高换手。",
-      "card_action": "Bear冰水熊市二号舱休眠锁，S1预览仅观察不开新仓，三棒只亮3/8，管住手等信号补齐。",
-      "body_takeaway": "红盘率74.2%看着热闹，可高换手只有6.1%、情绪60水位39.5%，说明涨的是普涨不是真进攻。三棒只亮3/8，二号舱锁着就别手痒，等信号补齐再说。"
+      "title": "12/31午盘丨三棒4/8，右侧限2槽",
+      "card_pulse": "核心池红盘率79.4%，中位涨幅+1.26%，三棒亮4/8项，情绪60水位25.4%未至冰点，反转三棒全达标，盘面偏暖但地基未稳。",
+      "card_action": "W6熊市轻骑兵，右侧上限2槽(50%)，不追高；左侧防守为主，三棒未齐不加重仓，管住手等信号。",
+      "body_takeaway": "红盘率近八成、反转三棒全亮，看着热闹，但地基只亮1/2、情绪水位25.4%未至冰点，说明这波是修复不是主升。熊市降档限2槽，别被中位涨幅+1.26%勾着去追高，守住预算比赚快钱重要。"
     },
     "late": {
       "session_key": "late",
@@ -396,15 +398,15 @@
     }
   },
   "latest_session": "close",
-  "weather_code": "S2+",
+  "weather_code": "S1",
   "regime_code": "Bear",
   "is_locked": false,
-  "weather_token": "2026-12-31|Bear|S2+|1.15|0.90|60%|50%",
+  "weather_token": "2026-12-31|Bear|S1|1.15|0.90|50%|50%",
   "left_buy_mult": "1.15",
   "left_sell_mult": "0.90",
-  "left_max_pos": "60%",
+  "left_max_pos": "50%",
   "right_max_pos": "50%",
-  "est_amount": "6,510",
+  "est_amount": "11,956",
   "prev_est_amount": 0,
   "rs_max_slots": 2,
   "rs_gear": "W6熊市轻骑兵(最多2槽·50%预算)"
